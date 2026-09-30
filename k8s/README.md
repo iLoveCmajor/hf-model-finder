@@ -44,7 +44,7 @@ brew install minikube               # one-time
 minikube start --driver=docker --cpus=4 --memory=6g
 
 make k8s-build                      # docker build + minikube image load
-make k8s-apply                      # namespace, secret, configmap, pvc, deployments, services, ingress
+make k8s-apply                      # namespace, secret, configmap, pvc, deployments, services (no ingress)
 ```
 
 Check status any time with `make k8s-status`. Tear everything down with `make k8s-delete`.

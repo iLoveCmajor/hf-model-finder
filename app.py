@@ -11,7 +11,7 @@ import db
 from auth import require_password
 from embedder import Embedder
 from embedding_cache import load_or_build
-from rag_helper import RAGBase, format_count, parse_answer
+from rag_helper import RAGBase, format_count, picked_candidate
 from search_backends import VectorIndexAdapter
 
 st.set_page_config(page_title="HF Model Finder", page_icon="🤗", layout="centered")
@@ -65,7 +65,9 @@ def find_model(rag, question):
 
 
 def render_candidates(result):
-    picked = parse_answer(result["answer"])
+    picked = picked_candidate(result["answer"], result["candidates"])
+    if picked is None:
+        st.warning("The answer doesn't name one of the retrieved models, so its model id may be wrong.")
     label = f"Retrieved candidates — {len(result['candidates'])} models, answered in {result['elapsed']:.1f}s"
 
     with st.expander(label):

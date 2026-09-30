@@ -1,3 +1,5 @@
+import json
+
 import pandas as pd
 import streamlit as st
 
@@ -5,8 +7,17 @@ import db
 from auth import require_password
 from rag_helper import parse_answer
 
+DOCUMENTS_PATH = "data/models.jsonl"
+
 require_password()
 db.init_db()
+
+
+@st.cache_data
+def corpus_ids():
+    with open(DOCUMENTS_PATH) as f:
+        return {json.loads(line)["id"] for line in f}
+
 
 st.title("HF Model Finder - Monitoring Dashboard")
 
@@ -46,7 +57,9 @@ else:
 
     st.subheader("Most recommended model")
 
+    # Only ids that exist in the corpus: a made-up id from the LLM isn't a recommendation.
     models = df["answer"].apply(parse_answer).dropna()
+    models = models[models.isin(corpus_ids())]
     top_models = models.value_counts().head(10)
     st.bar_chart(top_models)
 

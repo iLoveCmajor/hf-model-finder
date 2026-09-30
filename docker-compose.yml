@@ -18,10 +18,11 @@ services:
     pull_policy: never
     ports:
       - "8502:8501"
-    env_file:
-      - .env
+    # Not the whole .env: the dashboard never calls OpenAI, so it gets only
+    # the password (read from .env by Compose, empty if unset).
     environment:
       - DB_PATH=/app/state/monitoring.db
+      - APP_PASSWORD=${APP_PASSWORD:-}
     volumes:
       - monitoring_state:/app/state
     command: ["streamlit", "run", "dashboard.py", "--server.address=0.0.0.0"]

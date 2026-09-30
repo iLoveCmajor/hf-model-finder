@@ -11,3 +11,19 @@ notebook.ipynb
 data/monitoring.db
 data/raw_models.jsonl
 data/raw_cards.jsonl
+
+# Local-only files that must not end up in the image: the monitoring log and
+# any backups of it (past conversations), planning notes, caches and tests.
+data/monitoring*
+*.bak
+PLAN.md
+REPOSITIONING_*.md
+k8s/notes.md
+k8s/backlog.md
+k8s/secret.yaml
+reviews
+docs
+tests
+.pytest_cache
+.ruff_cache
+.DS_Store

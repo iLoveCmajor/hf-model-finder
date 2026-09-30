@@ -33,6 +33,14 @@ def parse_answer(text):
     return match.group(1).strip() if match else None
 
 
+def picked_candidate(answer, candidates):
+    """The answer's model id if it is one of the retrieved candidates, else None.
+    The prompt asks the LLM to copy an id from the candidates, but nothing
+    forces it to, so a made-up or misspelled id is caught here."""
+    picked = parse_answer(answer)
+    return picked if picked in {doc['id'] for doc in candidates} else None
+
+
 def format_count(n):
     if n is None:
         return 'unknown'

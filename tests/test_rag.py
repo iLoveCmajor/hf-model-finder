@@ -1,6 +1,6 @@
 from types import SimpleNamespace
 
-from rag_helper import RAGBase, format_count, format_languages, parse_answer
+from rag_helper import RAGBase, format_count, format_languages, parse_answer, picked_candidate
 
 DOC = {
     "id": "org/german-ner",
@@ -56,6 +56,12 @@ def test_parse_answer():
     assert parse_answer("Because reasons.\n\nANSWER: org/german-ner") == "org/german-ner"
     assert parse_answer("ANSWER:   org/model  \n") == "org/model"
     assert parse_answer("no answer line here") is None
+
+
+def test_picked_candidate():
+    assert picked_candidate("Fits.\nANSWER: org/german-ner", [DOC]) == "org/german-ner"
+    assert picked_candidate("Fits.\nANSWER: org/made-up-model", [DOC]) is None
+    assert picked_candidate("no answer line here", [DOC]) is None
 
 
 def test_build_context_includes_metadata_and_card():
