@@ -56,7 +56,7 @@ Model metadata and model cards arrive through different API calls, so ingestion 
    | re-upload orgs | 130 | accounts that mirror other people's models |
 
    Quantized copies aren't detected from the Hub's own `baseModels.relation` field, because it's unreliable: it labels `sentence-transformers/all-MiniLM-L6-v2` as "quantized".
-3. **Card fetch.** For each of the ~3,960 remaining models, the README is fetched with `ModelCard.load()` on 8 threads, at about 13 cards/s without a token. Each card is appended to `data/raw_cards.jsonl` as it arrives, and a rerun skips ids already saved. Repos with no README (404) are recorded and never retried; network errors are retried on the next run.
+3. **Card fetch.** For each of the 3,830 remaining models, the README is fetched with `ModelCard.load()` on 8 threads, at about 13 cards/s without a token. Each card is appended to `data/raw_cards.jsonl` as it arrives, and a rerun skips ids already saved. Repos with no README (404) are recorded and never retried; network errors are retried on the next run.
 4. **Clean.** The Markdown/HTML is stripped of comments, code blocks, badges, images, tables and URLs, and links are unwrapped. Cards are dropped if they have no README (58), are mostly `[More Information Needed]` placeholders (48), or contain no usable prose at all (111).
 5. **Build.** Tags are split into structured fields: license, languages, datasets, base models, and the remaining topic tags. Two texts are built per model:
    - `card_text`: the cleaned card capped at 2,000 characters, shown to the LLM and in the UI.
@@ -66,7 +66,7 @@ Kept: **3,613 of 10,000**, across 54 tasks. The largest are text generation (912
 
 ### Why a separate `embed_text`
 
-The embedding model (`all-MiniLM-L6-v2`) truncates input at **128 tokens**, about 100 words. A model card's first 100 words are usually a title, badges and links, so embedding the raw card mostly embeds noise. `embed_text` packs the signal into that window instead: a plain-language description of the task, then library, languages, up to 8 topic tags, and the card's first real prose paragraph.
+The embedding model (`all-MiniLM-L6-v2`) truncates input at **128 tokens**, about 70 words of a typical model card. Those first 70 words are usually a title, badges and links, so embedding the raw card mostly embeds noise. `embed_text` packs the signal into that window instead: a plain-language description of the task, then library, languages, up to 8 topic tags, and the card's first real prose paragraph.
 
 The task description matters more than it looks. Bare tag names embed almost identically when they share words, so before this was added, "transcribe English speech to text" retrieved only text-to-speech models. Descriptions that spell out the direction ("transcribes spoken audio into written text", "reads written text aloud") fixed it. Experiment C below measures this.
 
@@ -122,7 +122,7 @@ Vector vs hybrid was then compared end to end in Experiment D.
 | Metadata only (no prose) | 0.180 | 0.115 | 0.770 | 0.647 |
 | Name words + `embed_text` | **0.310** | **0.208** | 0.883 | **0.770** |
 
-- **Beyond noise: raw cards rank the right task first much less often** (task@1 0.683 vs 0.763, 24 queries). Their first 128 tokens are mostly titles and badges.
+- **Beyond noise: raw cards rank the right task first much less often** (task@1 0.683 vs 0.763, 24 queries). Even after cleaning, their first 128 tokens are mostly titles, link labels and release notes rather than what the model does.
 - **Beyond noise: card prose carries most of the signal.** Metadata alone is clearly worst.
 - **Within noise, but consistent: task descriptions vs bare tag names.** They're ahead on every metric, though no single gap clears the band. They ship because they fix a concrete failure: with bare tags, "transcribe English speech to text" retrieved only text-to-speech models.
 - **Within noise: the repo name's words** (+4 queries, with a slightly lower task hit rate), so they aren't shipped.
