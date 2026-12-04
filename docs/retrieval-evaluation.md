@@ -46,3 +46,22 @@ and evaluate absent cases against the answer path's ability to decline.
   acceptance tests before implementation and verify the app path separately.
 - 9. Integrate the selected setup and check startup, constraints and no-match
   behavior on Minikube. Record the measurement and reproduction commands.
+
+## Tasks 7 and 8 · Product acceptance criteria
+
+Process tier **Standard** because the request path changes. Criterion tests are
+written before implementation, and the Streamlit entry point is exercised
+with an independent fixture corpus and a provider stub.
+
+- F1. Apply explicit task, license, language and parameter limits before
+  choosing the top five. A matching model outside the unfiltered list must be
+  eligible. A missing value cannot satisfy an explicit filter.
+- F2. With no eligible models, return no verified match without an API call.
+  In the app, retain the applied filters in a visible summary for that result.
+- F3. A model can explicitly decline even if search returned candidates. A
+  claimed recommendation must be one of the eligible IDs supplied for that
+  request. Reject invalid IDs and record an absent pick in monitoring without
+  counting it as a recommendation.
+- F4. In the normal app path, a verified pick remains linked in the result.
+  A user can submit a subsequent query with different filters and get a
+  separate result.

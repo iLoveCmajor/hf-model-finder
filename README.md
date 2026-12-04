@@ -73,8 +73,8 @@ The task description matters more than it looks. Bare tag names embed almost ide
 ### The rest of the pipeline
 
 - **Embeddings**: [ONNX Runtime](https://onnxruntime.ai/) runs `Xenova/all-MiniLM-L6-v2` locally (`embedder.py`), with no API calls and no cost.
-- **Retrieval**: [minsearch](https://github.com/alexeygrigorev/minsearch)'s `VectorSearch`, an in-memory vector index. It was compared against keyword search, hybrid search and query rewriting; see below.
-- **Answer generation**: `rag_helper.RAGBase` retrieves 5 candidates and builds a prompt from their id, task, library, license, languages, parameter count, downloads and card excerpt. It asks an LLM (`gpt-5.4-mini` via OpenAI) to pick exactly one model and justify it. The answer ends with `ANSWER: <model id>`, copied exactly from the candidates. When none of the candidates fits, the LLM still picks the closest one but has to say so.
+- **Retrieval**: [minsearch](https://github.com/alexeygrigorev/minsearch)'s in-memory keyword and vector indexes. Reciprocal rank fusion combines the rankings and favors the vector result when scores tie. Named repositories benefit from the keyword index without an extra model call.
+- **Answer generation**: [`ModelFinder`](model_finder.py) checks the retrieved candidates against the request and returns a structured recommendation or a no-match result. An explicit task, license, language, or parameter limit applies before the top five are chosen. If no candidate qualifies, the app can return immediately without an LLM call.
 - **Interface**: a Streamlit chat app (`app.py`). Example tasks in the sidebar run with one click. Each answer comes with the retrieved candidates (Hub link, metadata, card excerpt; the picked one is marked) and thumbs up/down feedback.
 - **Monitoring**: every query, answer and response time is logged to SQLite (`db.py`). A separate Streamlit dashboard (`dashboard.py`) shows usage, response times, feedback and the most recommended models.
 
@@ -87,6 +87,8 @@ The corpus is a **curated snapshot of popular models**, not the whole Hub:
 - **Deliberate exclusions.** Gated models, quantized copies and more than 25 models per author are left out. The app recommends an original model; you choose your own quantization.
 
 ## Evaluation
+
+Experiments A–E below document the September 2026 pipeline and its original answer prompt.
 
 All numbers come from `evaluation.ipynb`, run on the 2026-09-24 corpus published as [`ilovecmajor/hf-model-finder-snapshot`](https://huggingface.co/datasets/ilovecmajor/hf-model-finder-snapshot). They were produced fresh for this dataset: results from the anime version of this project were not carried over. To reproduce them, download that corpus with `uv run python ingest.py --from-snapshot` instead of running a fresh ingest. The retrieval numbers then come out exactly the same; the judge and rewrite numbers call an LLM, so they vary slightly between runs.
 
@@ -255,7 +257,7 @@ k8s/                                   - Minikube manifests + design notes
 | Monitoring | `db.py` + `dashboard.py`: user feedback collected, dashboard with 5 charts |
 | Containerization | `docker-compose.yml`: app + dashboard |
 | Reproducibility | `uv.lock` pins dependencies; the evaluated corpus is published as [`ilovecmajor/hf-model-finder-snapshot`](https://huggingface.co/datasets/ilovecmajor/hf-model-finder-snapshot) (`ingest.py --from-snapshot`, pinned to one revision) together with the committed `data/ground_truth.csv`, so the retrieval numbers reproduce exactly; `ingest.py` builds a fresh corpus |
-| Hybrid search | Experiments B and D: evaluated, not shipped (tied end to end, vector is simpler) |
+| Hybrid search | Published Experiments B and D and the follow-up evaluation of vector-first fusion |
 | Query rewriting | Experiment E: evaluated, not shipped (no gain over plain vector, extra LLM call) |
 | Kubernetes deployment | "With Kubernetes": `k8s/` manifests; `make k8s-apply`, then `make k8s-status` and `make k8s-open-app` to verify |
 

@@ -5,40 +5,14 @@ import csv
 import json
 from pathlib import Path
 
-from minsearch import Index, VectorSearch
+from minsearch import VectorSearch
 
 from embedder import Embedder
 from embedding_cache import load_or_build
+from search_backends import build_keyword_index, fuse_rankings
 
 RESULT_DEPTH = 5
 FUSION_DEPTH = 10
-KEYWORD_FIELDS = ["id_text", "task_text", "tags_text", "languages_text", "card_text"]
-
-
-def build_keyword_index(documents):
-    rows = []
-    for doc in documents:
-        model_id = doc["id"].replace("/", " ").replace("-", " ").replace("_", " ").replace(".", " ")
-        rows.append({
-            **doc,
-            "id_text": model_id,
-            "task_text": doc["pipeline_tag"].replace("-", " "),
-            "tags_text": " ".join(doc["topic_tags"]),
-            "languages_text": " ".join(doc["languages"]),
-        })
-    return Index(text_fields=KEYWORD_FIELDS).fit(rows)
-
-
-def fuse_rankings(keyword_ids, vector_ids, *, tie_break, limit=RESULT_DEPTH, k=60):
-    """Fuse two rankings, using the selected backend's order for equal scores."""
-    rankings = {"keyword": (keyword_ids, vector_ids), "vector": (vector_ids, keyword_ids)}
-    scores = {}
-    for ranking in rankings[tie_break]:
-        for rank, model_id in enumerate(ranking, start=1):
-            scores[model_id] = scores.get(model_id, 0.0) + 1 / (k + rank)
-
-    # Python's stable sort preserves insertion order when scores are equal.
-    return sorted(scores, key=scores.__getitem__, reverse=True)[:limit]
 
 
 def load_queries(path, tasks_by_id):

@@ -4,6 +4,8 @@ import argparse
 import json
 from pathlib import Path
 
+from search_backends import CatalogFilters
+
 HOLDOUT_PATH = Path("data/retrieval_holdout.jsonl")
 SLICE_LABELS = {
     "named": {"repo"},
@@ -43,17 +45,6 @@ def load_cases(path):
     return cases
 
 
-def matches_metadata(doc, where):
-    if doc.get("pipeline_tag") != where["task"]:
-        return False
-    if "license" in where and doc.get("license") != where["license"]:
-        return False
-    params = doc.get("params")
-    if "max_params" in where and (params is None or params > where["max_params"]):
-        return False
-    return set(where.get("languages", ())).issubset(doc.get("languages") or ())
-
-
 def verify_labels(cases, documents):
     by_id = {doc["id"]: doc for doc in documents}
     labels = {}
@@ -62,7 +53,8 @@ def verify_labels(cases, documents):
         if "repo" in case:
             model_ids = [case["repo"]] if case["repo"] in by_id else []
         elif "where" in case:
-            model_ids = [doc["id"] for doc in documents if matches_metadata(doc, case["where"])]
+            filters = CatalogFilters(**case["where"])
+            model_ids = [doc["id"] for doc in documents if filters.matches(doc)]
         else:
             model_ids = list(case["evidence"])
             for model_id, phrase in case["evidence"].items():
