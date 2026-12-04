@@ -92,6 +92,21 @@ All numbers come from `evaluation.ipynb`, run on the 2026-09-24 corpus published
 
 **How big a difference counts.** With 300 queries, a hit rate near 0.3 has a standard error of about 0.026, so gaps under ~0.05 (about 15 queries) are treated as noise. For the judge, with 50 answers, the band is about ±0.13 (about 7 answers). This is a rough two-standard-error rule; comparisons on the same queries are somewhat tighter, so it errs on the side of caution. Every verdict below uses it.
 
+To rerun the retrieval comparison without an API key:
+
+```sh
+uv run python download.py
+uv run python ingest.py --from-snapshot
+uv run python -m retrieval_eval --output data/retrieval_results.json
+```
+
+The command prints the four retrieval metrics and writes the ranked model IDs
+for each query. It compares both RRF tie-breaks using the same candidate pools.
+The published notebook uses keyword-first ties. On the same 300 queries,
+vector-first ties retrieve the exact model in 105 top-five lists and rank the
+correct task first on 226 queries, versus 101 and 175 with keyword-first ties.
+Plain vector gets 89 and 229. This comparison measures retrieval.
+
 ### Ground truth (Experiment A)
 
 For 100 randomly sampled models, an LLM wrote 3 search queries each that someone who needs *that* model might type, giving 300 (query, model) pairs. Generation cost $0.08.
