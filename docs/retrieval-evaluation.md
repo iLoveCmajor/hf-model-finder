@@ -34,7 +34,7 @@ The snapshot SHA-256 used for the check was
 Use the original 300 queries to tune retrieval. Report the holdout by slice
 and evaluate absent cases against the answer path's ability to decline.
 
-## Next tasks
+## Remaining tasks after the holdout
 
 - 4. Compare MiniLM with BGE-small and BGE-base at matched input budgets.
   Test cache separation and measure quality, runtime and memory.
@@ -65,3 +65,13 @@ with an independent fixture corpus and a provider stub.
 - F4. In the normal app path, a verified pick remains linked in the result.
   A user can submit a subsequent query with different filters and get a
   separate result.
+
+
+## Completion
+
+Tasks 1–9 were checked on the branch. The [results and replay commands](retrieval-results.md)
+record all six embedding trials, the cached hybrid and rewrite comparisons,
+the paired answer evaluation, and the isolated Minikube smoke. The app uses
+the compact MiniLM hybrid and the structured recommendation path. Local pytest
+and Ruff passed with 63 tests. The smoke cluster used a dummy key and a test
+provider, with the structured provider checked separately against the holdout.

@@ -15,20 +15,34 @@ used the same 512-token window, CLS pooling, query prefix, and input variants.
 Short input was the original `embed_text`. Card input kept the task and
 metadata header and appended the stored cleaned card excerpt.
 
-| Encoder and input | Dimensions | Window | Exact hit@5 | MRR@5 | Right task @1 | ONNX MiB | Matrix MiB | Cold-build peak RSS MiB |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| MiniLM, short | 384 | 128 | 89 | .193 | 229 | 86 | 10.6 | 417 |
-| MiniLM, card | 384 | 256 | 107 | .215 | 238 | 86 | 10.6 | 559 |
-| BGE-small, short | 384 | 512 | 70 | .144 | 202 | 127 | 5.3 | 855 |
-| BGE-small, card | 384 | 512 | 101 | .226 | 221 | 127 | 5.3 | 1,095 |
-| BGE-base, short | 768 | 512 | 90 | .183 | 204 | 416 | 10.6 | 960 |
+| Encoder and input | Dimensions | Window | Exact hit@5 | MRR@5 | Right task @1 | ONNX MiB | Matrix MiB | Cold peak RSS MiB | Query p95 ms |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| MiniLM, short | 384 | 128 | 89 | 0.193 | 229 | 86 | 10.6 | 417 | 20.8 |
+| MiniLM, card | 384 | 256 | 107 | 0.215 | 238 | 86 | 10.6 | 559 | 8.8 |
+| BGE-small, short | 384 | 512 | 70 | 0.144 | 202 | 127 | 5.3 | 855 | 9.4 |
+| BGE-small, card | 384 | 512 | 101 | 0.226 | 221 | 127 | 5.3 | 1,095 | 9.8 |
+| BGE-base, short | 768 | 512 | 90 | 0.183 | 204 | 416 | 10.6 | 960 | 29.5 |
+| BGE-base, card | 768 | 512 | 118 | 0.240 | 224 | 416 | 10.6 | 1,244 | 55.7 |
 
 With the same short input, BGE-base gained 34 exact hits and lost 14 versus
 BGE-small. The paired gain was 6.7 percentage points with a target-grouped
 95% interval of +2.0 to +11.7 points. BGE-base found one more exact model than
 MiniLM overall and had 25 fewer right-task first picks. BGE-base also changes
 the size of the encoder, so this comparison measures the two BGE models at
-their respective output widths. The BGE-base card run is still in progress.
+their respective output widths.
+
+With the card input, BGE-base reached 118 exact hits, versus 101 for BGE-small.
+Its paired gain was +5.7 percentage points with a 95% interval of −0.3 to
++11.7 points. Within BGE-base, switching from short input to card input gained
+28 exact hits and 20 right-task first results. The wider ONNX checkpoint was
+416 MiB and the card embedding build took 21.8 minutes. The peak above is from
+building the corpus on the host. The separate Minikube measurements describe
+the selected MiniLM hybrid app.
+
+Before truncation, the short input had a median of 89 tokens and a 90th
+percentile of 138 tokens. The task header plus card excerpt had a median of
+463 tokens and a 90th percentile of 578. The 512-token BGE window clipped
+1,060 of the 3,613 long inputs.
 
 The trial rebuilt the original MiniLM cache in batches of 16 with four ONNX
 threads. The historical evaluator reuses its earlier cache, which gives MRR
@@ -53,6 +67,14 @@ fewer verified recommendations than either original MiniLM setting.
 | Short, raw plus rewrite, vector-first hybrid | 105 | 229 | 33 |
 | Longer card input, vector | 107 | 238 | 19 |
 | Longer card input, raw plus rewrite, vector-first hybrid | 119 | 233 | 29 |
+| BGE-small card, vector-first hybrid | 120 | 209 | 29 |
+| BGE-small card, raw plus rewrite, vector-first hybrid | 124 | 235 | 29 |
+| BGE-base short, vector-first hybrid | 100 | 214 | 27 |
+| BGE-base short, raw plus rewrite, vector-first hybrid | 105 | 237 | 29 |
+| BGE-base card, vector | 118 | 224 | 23 |
+| BGE-base card, vector-first hybrid | 123 | 224 | 26 |
+| BGE-base card, rewrite-only vector-first hybrid | 120 | 236 | 32 |
+| BGE-base card, raw plus rewrite, vector-first hybrid | 134 | 237 | 30 |
 
 Vector-first hybrid gained 28 exact hits and lost 12 against vector on the
 same original queries. The paired gain was 5.3 percentage points with a
@@ -64,7 +86,7 @@ named-model queries, vector-first hybrid put the exact model in the top five
 Keeping the original query alongside a rewrite improved held-out top-five
 coverage in several settings. For the selected encoder and fusion policy it
 added four hits. The 360 rewrites added 0.76 s at p50 and 1.16 s at p95, with
-an estimated total cost of $0.062. The branch uses the raw query.
+an estimated total cost of $0.062. The best 768d rewrite variant reached 32 of 45 held-out top-five matches. Short MiniLM reached 33 with raw plus rewrite and 29 with the raw query alone. The branch uses the raw query with short MiniLM hybrid, the configuration selected by the paired answer comparison.
 [OpenAI GPT-5.4 mini rates](https://developers.openai.com/api/docs/models/gpt-5.4-mini)
 
 ## Answer outcomes
@@ -102,7 +124,10 @@ The branch's structured flow was checked separately with the selected hybrid
 backend and explicit metadata filters for the constraint cases. It verified
 15 of 15 named cases and 15 of 15 hard-constraint cases. It declined all 15
 absent cases. Eight had no eligible candidates and needed no API request.
-On the natural-language slice, 6 of 15 selections matched the frozen labels.
+On the natural-language slice, 6 of 15 queries returned a frozen-label match.
+Each of the other nine ranked lists lacked a frozen-label match. Three selected
+alternatives had independently verified card evidence, two more remained
+unverified, and four answers declined.
 
 ## Minikube validation
 
@@ -146,6 +171,8 @@ done
 
 uv run python -m retrieval_rewrites --trial minilm --models trial-models --holdout \
   --response-cache data/benchmark_rewrites.json --output data/trial-results/minilm-rewrite.json
+uv run python -m retrieval_rewrites --trial bge-base-card --models trial-models --holdout \
+  --response-cache data/benchmark_rewrites.json --output data/trial-results/bge-base-card-rewrite.json
 uv run python -m retrieval_compare data/trial-results/minilm-rewrite.json \
   data/trial-results/minilm-rewrite.json --challenger-method hybrid_vector_first
 
