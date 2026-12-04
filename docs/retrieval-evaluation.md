@@ -17,11 +17,25 @@ check. Existing CI runs the unit tests and lint on pushes and pull requests.
 - R3. Report aggregate metrics and optionally write each query's ranked model
   IDs. Count empty rankings as misses. The command needs no API credentials.
 
+## Task 3 · Frozen holdout
+
+The 60 queries are split evenly across named models, natural task descriptions,
+hard metadata constraints and cases absent from the pinned snapshot. The
+natural slice has manually verified alternatives with supporting card excerpts.
+Those labels are a lower bound on valid answers. The hard-constraint slice
+matches the full snapshot on the specified task, license, parameter ceiling
+and languages. Unknown sizes or languages cannot satisfy an explicit limit or
+language. Named-model cases require the specified repository.
+
+Verify the labels with `uv run python -m retrieval_holdout`. The CLI is offline
+and expects the corpus from `uv run python ingest.py --from-snapshot`.
+The snapshot SHA-256 used for the check was
+`cf64e68bfb6e4da24a5f2f3233a3863e510b836ba150b46aa4a872a5754382f1`.
+Use the original 300 queries to tune retrieval. Report the holdout by slice
+and evaluate absent cases against the answer path's ability to decline.
+
 ## Next tasks
 
-- 3. Freeze a hand-written holdout for named models, natural-language tasks,
-  hard constraints and absent matches. Verify labels against the pinned
-  snapshot before using it for comparisons.
 - 4. Compare MiniLM with BGE-small and BGE-base at matched input budgets.
   Test cache separation and measure quality, runtime and memory.
 - 5. Compare hybrid and rewrite variants on MiniLM and the best challenger.

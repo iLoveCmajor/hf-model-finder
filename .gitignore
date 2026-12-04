@@ -9,6 +9,7 @@ data_sample.json
 data_sample_random.json
 data/*
 !data/ground_truth.csv
+!data/retrieval_holdout.jsonl
 models/
 PLAN.md
 REPOSITIONING_PLAN.md
