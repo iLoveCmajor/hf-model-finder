@@ -1,0 +1,1384 @@
+{
+  "holdout_rankings": {
+    "named-01": {
+      "shipped": [
+        "jjnhuang/whisper-small-finetuned-iwslt-irish-welsh-curriculum-b-no-frozen-decoder",
+        "tarteel-ai/whisper-base-ar-quran",
+        "typhoon-ai/typhoon-whisper-turbo",
+        "Systran/faster-whisper-large-v3",
+        "arif11/bangla-ASR-v5"
+      ],
+      "minilm-card": [
+        "Chillarmo/whisper-large-v3-turbo-armenian",
+        "tarteel-ai/whisper-base-ar-quran",
+        "vumichien/whisper-medium-jp",
+        "jjnhuang/whisper-small-finetuned-iwslt-irish-welsh-curriculum-b-no-frozen-decoder",
+        "arif11/bangla-ASR-v5"
+      ],
+      "hybrid": [
+        "Chillarmo/whisper-large-v3-turbo-armenian",
+        "jjnhuang/whisper-small-finetuned-iwslt-irish-welsh-curriculum-b-no-frozen-decoder",
+        "openai/whisper-large-v3-turbo",
+        "tarteel-ai/whisper-base-ar-quran",
+        "typhoon-ai/typhoon-whisper-turbo"
+      ]
+    },
+    "named-02": {
+      "shipped": [
+        "naver/MASt3R_ViTLarge_BaseDecoder_512_catmlpdpt_metric",
+        "naver/DUSt3R_ViTLarge_BaseDecoder_512_dpt",
+        "timm/vit_base_patch16_dinov3.lvd1689m",
+        "timm/vit_small_patch16_dinov3.lvd1689m",
+        "camenduru/dinov3-vitl16-pretrain-lvd1689m"
+      ],
+      "minilm-card": [
+        "naver/MASt3R_ViTLarge_BaseDecoder_512_catmlpdpt_metric",
+        "naver/DUSt3R_ViTLarge_BaseDecoder_512_dpt",
+        "PIA-SPACE-LAB/dinov3-vitl-pretrain-lvd1689m",
+        "camenduru/dinov3-vitl16-pretrain-lvd1689m",
+        "helenlu94/NoveltyAdapt-policies"
+      ],
+      "hybrid": [
+        "facebook/dinov2-giant",
+        "naver/MASt3R_ViTLarge_BaseDecoder_512_catmlpdpt_metric",
+        "facebook/dinov2-small",
+        "naver/DUSt3R_ViTLarge_BaseDecoder_512_dpt",
+        "facebook/dinov2-base"
+      ]
+    },
+    "named-03": {
+      "shipped": [
+        "hooman650/bge-m3-onnx-o4",
+        "hmkang/wam_ctxpool_bmethod",
+        "facebook/VGGT-1B",
+        "mlboydaisuke/Qwen2.5-Omni-3B-Audio-CoreAI",
+        "macwiatrak/bacformer-large-masked-complete-genomes"
+      ],
+      "minilm-card": [
+        "suzukimain/AnimeSeg",
+        "macwiatrak/bacformer-large-masked-MAG",
+        "macwiatrak/bacformer-large-masked-complete-genomes",
+        "mlboydaisuke/Qwen2.5-Omni-3B-Audio-CoreAI",
+        "cocktailpeanut/rm"
+      ],
+      "hybrid": [
+        "hooman650/bge-m3-onnx-o4",
+        "BAAI/bge-base-en",
+        "hmkang/wam_ctxpool_bmethod",
+        "BAAI/bge-base-en-v1.5",
+        "facebook/VGGT-1B"
+      ]
+    },
+    "named-04": {
+      "shipped": [
+        "fastino/gliner2.5-small-v1",
+        "fastino/gliner2.5-base-v1",
+        "naver/MASt3R_ViTLarge_BaseDecoder_512_catmlpdpt_metric",
+        "autogluon/chronos-2-small",
+        "MangoGoes/libero4in1_wan2.2vae_latent_cosmos_style"
+      ],
+      "minilm-card": [
+        "Mia-AiLab/GLM-5.3-Flash-EXL3-TR3-4bpw",
+        "google/timesfm-2.5-200m-pytorch",
+        "fastino/gliner2.5-small-v1",
+        "helenlu94/NoveltyAdapt-policies",
+        "fastino/gliner2.5-base-v1"
+      ],
+      "hybrid": [
+        "fastino/gliner2.5-small-v1",
+        "google-t5/t5-small",
+        "fastino/gliner2.5-base-v1",
+        "google-t5/t5-base",
+        "naver/MASt3R_ViTLarge_BaseDecoder_512_catmlpdpt_metric"
+      ]
+    },
+    "named-05": {
+      "shipped": [
+        "philschmid/distilbert-onnx",
+        "distilbert/distilroberta-base",
+        "distilbert/distilbert-base-uncased-distilled-squad",
+        "distilbert/distilbert-base-cased-distilled-squad",
+        "cmarkea/distilcamembert-base"
+      ],
+      "minilm-card": [
+        "distilbert/distilbert-base-cased-distilled-squad",
+        "distilbert/distilbert-base-uncased-distilled-squad",
+        "philschmid/distilbert-onnx",
+        "ostris/krea2_turbo_training_adapter",
+        "distilbert/distilroberta-base"
+      ],
+      "hybrid": [
+        "philschmid/distilbert-onnx",
+        "distilbert/distilbert-base-cased-distilled-squad",
+        "distilbert/distilbert-base-uncased-distilled-squad",
+        "distilbert/distilbert-base-cased",
+        "distilbert/distilbert-base-multilingual-cased"
+      ]
+    },
+    "named-06": {
+      "shipped": [
+        "prince-canuma/Kokoro-82M",
+        "hexgrad/Kokoro-82M",
+        "KORMo-Team/KORMo-10B-base",
+        "zaakirio/kokoro-ru",
+        "Helsinki-NLP/opus-mt-ko-en"
+      ],
+      "minilm-card": [
+        "remsky/kokoro-inno-clone-tuner",
+        "prince-canuma/Kokoro-82M",
+        "hexgrad/Kokoro-82M",
+        "Helsinki-NLP/opus-mt-ko-en",
+        "zaakirio/kokoro-ru"
+      ],
+      "hybrid": [
+        "hexgrad/Kokoro-82M",
+        "prince-canuma/Kokoro-82M",
+        "contextboxai/Kokoro-Vietnamese",
+        "zaakirio/kokoro-ru",
+        "remsky/kokoro-inno-clone-tuner"
+      ]
+    },
+    "named-07": {
+      "shipped": [
+        "microsoft/table-transformer-structure-recognition-v1.1-all",
+        "microsoft/table-transformer-structure-recognition",
+        "microsoft/table-transformer-detection",
+        "TahaDouaji/detr-doc-table-detection",
+        "moojink/openvla-7b-oft-finetuned-libero-spatial"
+      ],
+      "minilm-card": [
+        "microsoft/table-transformer-structure-recognition-v1.1-all",
+        "microsoft/table-transformer-structure-recognition",
+        "microsoft/table-transformer-detection",
+        "LG-AI-Research/EXAONE-Tabular",
+        "Prior-Labs/tabpfn_3"
+      ],
+      "hybrid": [
+        "microsoft/table-transformer-structure-recognition-v1.1-all",
+        "microsoft/table-transformer-structure-recognition",
+        "microsoft/table-transformer-detection",
+        "TahaDouaji/detr-doc-table-detection",
+        "microsoft/tapex-base-finetuned-wikisql"
+      ]
+    },
+    "named-08": {
+      "shipped": [
+        "autogluon/chronos-bolt-small",
+        "autogluon/chronos-bolt-tiny",
+        "autogluon/chronos-bolt-mini",
+        "autogluon/chronos-bolt-base",
+        "amazon/chronos-bolt-small"
+      ],
+      "minilm-card": [
+        "autogluon/chronos-bolt-tiny",
+        "autogluon/chronos-bolt-small",
+        "autogluon/chronos-bolt-mini",
+        "amazon/chronos-bolt-tiny",
+        "amazon/chronos-bolt-mini"
+      ],
+      "hybrid": [
+        "amazon/chronos-bolt-small",
+        "amazon/chronos-bolt-base",
+        "amazon/chronos-bolt-tiny",
+        "autogluon/chronos-bolt-small",
+        "amazon/chronos-bolt-mini"
+      ]
+    },
+    "named-09": {
+      "shipped": [
+        "datalab-to/chandra-ocr-2",
+        "kha-white/manga-ocr-base",
+        "rtr46/meiki.txt.recognition.v0",
+        "datalab-to/chandra",
+        "rtr46/meiki.text.detect.v0"
+      ],
+      "minilm-card": [
+        "kha-white/manga-ocr-base",
+        "datalab-to/chandra",
+        "datalab-to/chandra-ocr-2",
+        "BDRC/tibetan-ocr",
+        "typhoon-ai/typhoon-ocr1.5-2b"
+      ],
+      "hybrid": [
+        "kha-white/manga-ocr-base",
+        "rtr46/meiki.text.detect.v0",
+        "datalab-to/chandra-ocr-2",
+        "agkphysics/wav2vec2-large-xlsr-53-amharic",
+        "rtr46/meiki.txt.recognition.v0"
+      ]
+    },
+    "named-10": {
+      "shipped": [
+        "Hearmeman/minimax-h3-loras",
+        "fbjr/MiniMax-H3-Acc-LoRAs-sidecar",
+        "alibaba-pai/MiniMax-H3-Acc-LoRAs",
+        "aptech0081/MiniMax-H3-Acc-LoRAs-ComfyUI",
+        "alibaba-pai/Wan2.1-Fun-V1.1-1.3B-InP"
+      ],
+      "minilm-card": [
+        "aptech0081/MiniMax-H3-Acc-LoRAs-ComfyUI",
+        "wkcn/TinyCLIP-ViT-39M-16-Text-19M-YFCC15M",
+        "wkcn/TinyCLIP-ViT-8M-16-Text-3M-YFCC15M",
+        "yonigozlan/EdgeTAM-hf",
+        "Hearmeman/minimax-h3-loras"
+      ],
+      "hybrid": [
+        "Hearmeman/minimax-h3-loras",
+        "CIDAS/clipseg-rd64-refined",
+        "fbjr/MiniMax-H3-Acc-LoRAs-sidecar",
+        "CIDAS/clipseg-rd64",
+        "alibaba-pai/MiniMax-H3-Acc-LoRAs"
+      ]
+    },
+    "named-11": {
+      "shipped": [
+        "nomic-ai/nomic-embed-text-v1.5",
+        "cnmoro/nomic-embed-text-v2-moe-distilled-high-quality",
+        "nvidia/Nemotron-3-Embed-8B-BF16",
+        "nvidia/Nemotron-3-Embed-1B-BF16",
+        "mlboydaisuke/Qwen2.5-Omni-3B-Audio-CoreAI"
+      ],
+      "minilm-card": [
+        "nomic-ai/nomic-embed-vision-v1.5",
+        "nomic-ai/nomic-embed-text-v1.5",
+        "nomic-ai/nomic-embed-text-v1",
+        "nomic-ai/nomic-embed-code",
+        "nex-agi/Nex-N2.5-Pro"
+      ],
+      "hybrid": [
+        "nomic-ai/nomic-embed-text-v1.5",
+        "nomic-ai/nomic-embed-vision-v1.5",
+        "cnmoro/nomic-embed-text-v2-moe-distilled-high-quality",
+        "nvidia/Nemotron-3-Embed-8B-BF16",
+        "nomic-ai/nomic-embed-text-v1"
+      ]
+    },
+    "named-12": {
+      "shipped": [
+        "LiquidAI/LFM2.5-Encoder-350M",
+        "LiquidAI/LFM2.5-Encoder-230M",
+        "jhu-clsp/ettin-encoder-150m",
+        "AiLab-IMCS-UL/lv-deberta-base",
+        "dleemiller/ModernCE-base-sts"
+      ],
+      "minilm-card": [
+        "jhu-clsp/ettin-encoder-1b",
+        "openbmb/MiniCPM-o-2_6",
+        "jhu-clsp/ettin-encoder-400m",
+        "jhu-clsp/ettin-encoder-17m",
+        "jhu-clsp/ettin-encoder-150m"
+      ],
+      "hybrid": [
+        "LiquidAI/LFM2.5-Encoder-350M",
+        "cross-encoder/ms-marco-MiniLM-L6-v2",
+        "LiquidAI/LFM2.5-Encoder-230M",
+        "cross-encoder/ms-marco-MiniLM-L12-v2",
+        "jhu-clsp/ettin-encoder-150m"
+      ]
+    },
+    "named-13": {
+      "shipped": [
+        "trohrbaugh/Qwen3.8-27B-heretic-ara",
+        "Qwen/Qwen3.6-27B",
+        "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+        "Qwen/Qwen3.6-35B-A3B",
+        "Qwen/Qwen3.8-27B"
+      ],
+      "minilm-card": [
+        "trohrbaugh/Qwen3.8-27B-heretic-ara",
+        "furiosa-ai/Qwen2.5-0.5B-Instruct",
+        "Qwen/Qwen3.8-27B",
+        "fullmetaljackass/Qwen3.8-27B-Uncensored-NInfer",
+        "nunchaku-ai/nunchaku-qwen-image-edit-2509"
+      ],
+      "hybrid": [
+        "Qwen/Qwen2.5-0.5B-Instruct",
+        "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+        "Qwen/Qwen2.5-3B-Instruct",
+        "trohrbaugh/Qwen3.8-27B-heretic-ara",
+        "Qwen/Qwen2.5-1.5B-Instruct"
+      ]
+    },
+    "named-14": {
+      "shipped": [
+        "zeromodels/grounding_dino_tiny",
+        "IDEA-Research/grounding-dino-tiny",
+        "IDEA-Research/grounding-dino-base",
+        "openmmlab-community/mm_grounding_dino_tiny_o365v1_goldg_v3det",
+        "openmmlab-community/mm_grounding_dino_large_all"
+      ],
+      "minilm-card": [
+        "IDEA-Research/grounding-dino-tiny",
+        "IDEA-Research/grounding-dino-base",
+        "openmmlab-community/mm_grounding_dino_large_all",
+        "openmmlab-community/mm_grounding_dino_tiny_o365v1_goldg_v3det",
+        "zeromodels/grounding_dino_tiny"
+      ],
+      "hybrid": [
+        "IDEA-Research/grounding-dino-tiny",
+        "zeromodels/grounding_dino_tiny",
+        "IDEA-Research/grounding-dino-base",
+        "openmmlab-community/mm_grounding_dino_tiny_o365v1_goldg_v3det",
+        "openmmlab-community/mm_grounding_dino_large_all"
+      ]
+    },
+    "named-15": {
+      "shipped": [
+        "Helsinki-NLP/opus-mt-nl-en",
+        "Helsinki-NLP/opus-mt-it-en",
+        "Helsinki-NLP/opus-mt-ar-en",
+        "Helsinki-NLP/opus-mt-ko-en",
+        "Helsinki-NLP/opus-mt-da-en"
+      ],
+      "minilm-card": [
+        "gsarti/opus-mt-tc-en-pl",
+        "Helsinki-NLP/opus-mt-nl-en",
+        "Helsinki-NLP/opus-mt-it-en",
+        "Helsinki-NLP/opus-mt-ar-en",
+        "Helsinki-NLP/opus-mt-da-en"
+      ],
+      "hybrid": [
+        "Helsinki-NLP/opus-mt-it-en",
+        "Helsinki-NLP/opus-mt-it-es",
+        "Helsinki-NLP/opus-mt-de-en",
+        "Helsinki-NLP/opus-mt-en-ru",
+        "Helsinki-NLP/opus-mt-nl-en"
+      ]
+    },
+    "natural-01": {
+      "shipped": [
+        "autoweeb/Qwen-Image-Edit-2509-Photo-to-Anime",
+        "kha-white/manga-ocr-base",
+        "LiquidAI/LFM2.5-1.2B-JP-202606",
+        "JujoHotaru/lora",
+        "sbintuitions/sarashina2.2-3b-instruct-v0.1"
+      ],
+      "minilm-card": [
+        "kha-white/manga-ocr-base",
+        "LoliRimuru/moeFussion",
+        "LiquidAI/LFM2.5-1.2B-JP-202606",
+        "meituan-longcat/LongCat-Image-Edit-Turbo",
+        "UnicomLLM/Unichat-llama3-Chinese-8B-28K"
+      ],
+      "hybrid": [
+        "abeja/gpt-neox-japanese-2.7b",
+        "autoweeb/Qwen-Image-Edit-2509-Photo-to-Anime",
+        "livekit/turn-detector",
+        "kha-white/manga-ocr-base",
+        "LiquidAI/LFM2.5-1.2B-JP-202606"
+      ]
+    },
+    "natural-02": {
+      "shipped": [
+        "Bencode92/tradepulse-finbert-sentiment",
+        "BinomialTechnologies/binomial-shannon-2",
+        "ahmedrachid/FinancialBERT-Sentiment-Analysis",
+        "StephanAkkerman/FinTwitBERT-sentiment",
+        "tabularisai/ModernFinBERT"
+      ],
+      "minilm-card": [
+        "AnkitAI/FinSense-ModernBERT-Financial-News-Sentiment-Analysis",
+        "ProsusAI/finbert",
+        "ahmedrachid/FinancialBERT-Sentiment-Analysis",
+        "Bencode92/tradepulse-finbert-sentiment",
+        "yiyanghkust/finbert-tone-chinese"
+      ],
+      "hybrid": [
+        "ahmedrachid/FinancialBERT-Sentiment-Analysis",
+        "soleimanian/financial-roberta-large-sentiment",
+        "StephanAkkerman/FinTwitBERT-sentiment",
+        "ProsusAI/finbert",
+        "Bencode92/tradepulse-finbert-sentiment"
+      ]
+    },
+    "natural-03": {
+      "shipped": [
+        "knkarthick/MEETING_SUMMARY",
+        "d0rj/rut5-base-summ",
+        "sshleifer/distilbart-cnn-12-6",
+        "sshleifer/distilbart-cnn-6-6",
+        "sshleifer/distilbart-xsum-12-6"
+      ],
+      "minilm-card": [
+        "knkarthick/MEETING_SUMMARY",
+        "d0rj/rut5-base-summ",
+        "numind/NuExtract-tiny",
+        "cahya/t5-base-indonesian-summarization-cased",
+        "sshleifer/distilbart-cnn-6-6"
+      ],
+      "hybrid": [
+        "knkarthick/MEETING_SUMMARY",
+        "d0rj/rut5-base-summ",
+        "krpraveen/sanskrit-en-custom-transformer",
+        "sshleifer/distilbart-cnn-12-6",
+        "emilyalsentzer/Bio_Discharge_Summary_BERT"
+      ]
+    },
+    "natural-04": {
+      "shipped": [
+        "suno/bark",
+        "suno/bark-small",
+        "moonshotai/Kimi-Audio-7B-Instruct",
+        "firdhokk/speech-emotion-recognition-with-openai-whisper-large-v3",
+        "imvladikon/wav2vec2-xls-r-300m-hebrew"
+      ],
+      "minilm-card": [
+        "IndexTeam/IndexTTS-2",
+        "jakeBland/wav2vec-vm-finetune",
+        "distil-whisper/distil-small.en",
+        "KBLab/kb-whisper-large",
+        "suno/bark"
+      ],
+      "hybrid": [
+        "suno/bark",
+        "iitolstykh/YOLO-Face-Person-Detector",
+        "suno/bark-small",
+        "q-future/one-align",
+        "moonshotai/Kimi-Audio-7B-Instruct"
+      ]
+    },
+    "natural-05": {
+      "shipped": [
+        "moonshotai/Kimi-VL-A3B-Thinking",
+        "NOVAglow646/Monet-7B",
+        "VLM2Vec/VLM2Vec-V2.0",
+        "opendatalab/MinerU2.5-2509-1.2B",
+        "Barding-Defense/Qwen3.8-27B-huihui-abliterated-groupwise-int-NInfer"
+      ],
+      "minilm-card": [
+        "NOVAglow646/Monet-7B",
+        "wraps/moondream-caption",
+        "DavidAU/gemma-3-4b-it-vl-Heretic-4-Horsemen-Uncensored",
+        "stablediffusionapi/chilloutmix",
+        "huihui-ai/Qwen2.5-VL-7B-Instruct-abliterated"
+      ],
+      "hybrid": [
+        "moonshotai/Kimi-VL-A3B-Thinking",
+        "dangvantuan/sentence-camembert-large",
+        "NOVAglow646/Monet-7B",
+        "dangvantuan/sentence-camembert-base",
+        "VLM2Vec/VLM2Vec-V2.0"
+      ]
+    },
+    "natural-06": {
+      "shipped": [
+        "impira/layoutlm-invoices",
+        "RedHatAI/Qwen3.5-9B-quantized.w4a16",
+        "RedHatAI/Qwen3.5-4B-quantized.w4a16",
+        "GSAI-ML/LLaDA-V",
+        "RedHatAI/Qwen2.5-VL-7B-Instruct-quantized.w8a8"
+      ],
+      "minilm-card": [
+        "Skywork/Skywork-R1V-38B",
+        "vikhyatk/moondream2",
+        "MaziyarPanahi/Topxtral-4x7B-v0.1",
+        "typhoon-ai/typhoon-ocr-3b",
+        "impira/layoutlm-document-qa"
+      ],
+      "hybrid": [
+        "impira/layoutlm-invoices",
+        "sjrhuschlee/flan-t5-base-squad2",
+        "RedHatAI/Qwen3.5-9B-quantized.w4a16",
+        "tau/splinter-base",
+        "RedHatAI/Qwen3.5-4B-quantized.w4a16"
+      ]
+    },
+    "natural-07": {
+      "shipped": [
+        "cross-encoder/ms-marco-electra-base",
+        "jinaai/jina-reranker-v3.5",
+        "cross-encoder/ms-marco-TinyBERT-L2",
+        "cross-encoder/ms-marco-TinyBERT-L2-v2",
+        "cross-encoder/ms-marco-MiniLM-L12-v2"
+      ],
+      "minilm-card": [
+        "antoinelouis/crossencoder-distilcamembert-mmarcoFR",
+        "cross-encoder/ms-marco-electra-base",
+        "pipizhao/SkillRouter-Reranker-0.6B",
+        "cross-encoder/ms-marco-TinyBERT-L2-v2",
+        "cross-encoder/ms-marco-MiniLM-L6-v2"
+      ],
+      "hybrid": [
+        "cross-encoder/ms-marco-electra-base",
+        "zhiyuanyou/DeQA-Score-Mix3",
+        "jinaai/jina-reranker-v3.5",
+        "huanngzh/mv-adapter",
+        "cross-encoder/ms-marco-TinyBERT-L2"
+      ]
+    },
+    "natural-08": {
+      "shipped": [
+        "microsoft/table-transformer-structure-recognition-v1.1-all",
+        "microsoft/table-transformer-detection",
+        "microsoft/table-transformer-structure-recognition",
+        "TahaDouaji/detr-doc-table-detection",
+        "LG-AI-Research/EXAONE-Tabular"
+      ],
+      "minilm-card": [
+        "microsoft/table-transformer-structure-recognition",
+        "microsoft/table-transformer-structure-recognition-v1.1-all",
+        "microsoft/table-transformer-detection",
+        "cagliostrolab/animagine-xl-3.1",
+        "ibm-granite/granite-vision-3.3-2b"
+      ],
+      "hybrid": [
+        "microsoft/table-transformer-structure-recognition",
+        "microsoft/table-transformer-structure-recognition-v1.1-all",
+        "microsoft/table-transformer-detection",
+        "prs-eth/marigold-normals-v1-1",
+        "microsoft/tapex-base-finetuned-wikisql"
+      ]
+    },
+    "natural-09": {
+      "shipped": [
+        "nvidia/NVIDIA-Nemotron-Parse-v1.1",
+        "nvidia/NVIDIA-Nemotron-Parse-2.0",
+        "RoyRud1902/yolo11n-text",
+        "zhao-liying/blip-image-captioning-base",
+        "stepfun-ai/GOT-OCR2_0"
+      ],
+      "minilm-card": [
+        "nvidia/NVIDIA-Nemotron-Parse-v1.1",
+        "ydshieh/vit-gpt2-coco-en",
+        "alibaba-damo/mgp-str-base",
+        "sayeed99/segformer_b3_clothes",
+        "sayeed99/segformer-b3-fashion"
+      ],
+      "hybrid": [
+        "RoyRud1902/yolo11n-text",
+        "nvidia/NVIDIA-Nemotron-Parse-v1.1",
+        "nvidia/NVIDIA-Nemotron-Parse-2.0",
+        "prithivMLmods/Qwen-Image-Edit-2511-Object-Adder",
+        "prithivMLmods/Qwen-Image-Edit-2511-Object-Remover"
+      ]
+    },
+    "natural-10": {
+      "shipped": [
+        "NX-AI/TiRex",
+        "ibm-granite/granite-timeseries-ttm-r2",
+        "NX-AI/TiRex-1.1-gifteval",
+        "Salesforce/moirai-moe-1.0-R-small",
+        "NX-AI/TiRex-2"
+      ],
+      "minilm-card": [
+        "Salesforce/moirai-2.0-R-small",
+        "NeoQuasar/Kronos-small",
+        "AutonLab/MOMENT-1-small",
+        "NeoQuasar/Kronos-base",
+        "NeoQuasar/Kronos-mini"
+      ],
+      "hybrid": [
+        "NX-AI/TiRex",
+        "ibm-research/patchtst-fm-r1",
+        "ibm-granite/granite-timeseries-ttm-r2",
+        "Datadog/Toto-Open-Base-1.0",
+        "NX-AI/TiRex-1.1-gifteval"
+      ]
+    },
+    "natural-11": {
+      "shipped": [
+        "Davlan/xlm-roberta-large-ner-hrl",
+        "flair/ner-french",
+        "Davlan/xlm-roberta-base-ner-hrl",
+        "flair/ner-english-large",
+        "flair/ner-english-fast"
+      ],
+      "minilm-card": [
+        "tomaarsen/span-marker-mbert-base-multinerd",
+        "urchade/gliner_medium-v2.1",
+        "urchade/gliner_small-v2.1",
+        "Davlan/xlm-roberta-base-ner-hrl",
+        "Davlan/xlm-roberta-large-ner-hrl"
+      ],
+      "hybrid": [
+        "Davlan/xlm-roberta-large-ner-hrl",
+        "segment-any-text/sat-3l",
+        "flair/ner-french",
+        "segment-any-text/sat-3l-sm",
+        "Davlan/xlm-roberta-base-ner-hrl"
+      ]
+    },
+    "natural-12": {
+      "shipped": [
+        "cross-encoder/qnli-electra-base",
+        "cross-encoder/qnli-distilroberta-base",
+        "cross-encoder/stsb-TinyBERT-L4",
+        "cross-encoder/stsb-distilroberta-base",
+        "cross-encoder/stsb-roberta-base"
+      ],
+      "minilm-card": [
+        "openai-community/gpt2",
+        "Voicelab/vlt5-base-keywords",
+        "sshleifer/distilbart-cnn-6-6",
+        "sshleifer/distilbart-cnn-12-6",
+        "sshleifer/distilbart-xsum-12-6"
+      ],
+      "hybrid": [
+        "tau/splinter-base",
+        "cross-encoder/qnli-electra-base",
+        "sjrhuschlee/flan-t5-base-squad2",
+        "cross-encoder/qnli-distilroberta-base",
+        "cross-encoder/stsb-TinyBERT-L4"
+      ]
+    },
+    "natural-13": {
+      "shipped": [
+        "contextboxai/Kokoro-Vietnamese",
+        "istupakov/silero-vad-onnx",
+        "NeuML/ljspeech-jets-onnx",
+        "videosdk-live/Namo-Turn-Detector-v1-Korean",
+        "istupakov/parakeet-tdt-0.6b-v3-onnx"
+      ],
+      "minilm-card": [
+        "NeuML/ljspeech-jets-onnx",
+        "istupakov/silero-vad-onnx",
+        "contextboxai/Kokoro-Vietnamese",
+        "Xenova/whisper-base.en",
+        "Xenova/whisper-base"
+      ],
+      "hybrid": [
+        "istupakov/silero-vad-onnx",
+        "istupakov/parakeet-tdt-0.6b-v3-onnx",
+        "NeuML/ljspeech-jets-onnx",
+        "contextboxai/Kokoro-Vietnamese",
+        "braindecode/signal-jepa_without-chans"
+      ]
+    },
+    "natural-14": {
+      "shipped": [
+        "valentinafevu/yolos-fashionpedia",
+        "thinkingmachines/Inkling-Small",
+        "dots-studio/dots.ocr",
+        "thinkingmachines/Inkling",
+        "keremberke/yolov5m-license-plate"
+      ],
+      "minilm-card": [
+        "valentinafevu/yolos-fashionpedia",
+        "stepfun-ai/GOT-OCR2_0",
+        "OpenGVLab/InternVL-Chat-V1-5",
+        "IDEA-Research/ChatRex-7B",
+        "keremberke/yolov5m-license-plate"
+      ],
+      "hybrid": [
+        "valentinafevu/yolos-fashionpedia",
+        "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1",
+        "thinkingmachines/Inkling-Small",
+        "prs-eth/marigold-normals-v1-1",
+        "dots-studio/dots.ocr"
+      ]
+    },
+    "natural-15": {
+      "shipped": [
+        "gberton/MegaLoc",
+        "yainage90/fashion-object-detection",
+        "timm/vit_base_patch14_reg4_dinov2.lvd142m",
+        "timm/vit_small_patch14_reg4_dinov2.lvd142m",
+        "magic-leap-community/superpoint"
+      ],
+      "minilm-card": [
+        "magic-leap-community/superpoint",
+        "gberton/MegaLoc",
+        "ETH-CVG/lightglue_superpoint",
+        "ZhengPeng7/BiRefNet",
+        "ZhengPeng7/BiRefNet_lite"
+      ],
+      "hybrid": [
+        "gberton/MegaLoc",
+        "OpenMOSS-Team/MOSS-TTS-Local-Transformer-v1.5",
+        "yainage90/fashion-object-detection",
+        "OpenMOSS-Team/MOSS-TTS-Local-Transformer",
+        "timm/vit_base_patch14_reg4_dinov2.lvd142m"
+      ]
+    },
+    "constraints-01": {
+      "shipped": [
+        "bclavie/JaColBERTv2",
+        "IFM/K2-Horizon-MoVA-36B-A4B",
+        "IFM/K2-Horizon-375B-A23B",
+        "hotchpotch/bekko-embedding-v1-a25m",
+        "meituan-longcat/LongCat-Flash-Lite"
+      ],
+      "minilm-card": [
+        "lightonai/Reason-ModernColBERT",
+        "hkunlp/instructor-xl",
+        "hkunlp/instructor-base",
+        "hkunlp/instructor-large",
+        "AITeamVN/Vietnamese_Embedding_v2"
+      ],
+      "hybrid": [
+        "AITeamVN/Vietnamese_Embedding_v2",
+        "AITeamVN/Vietnamese_Embedding",
+        "bclavie/JaColBERTv2",
+        "ibm-granite/granite-embedding-30m-english",
+        "IFM/K2-Horizon-MoVA-36B-A4B"
+      ]
+    },
+    "constraints-02": {
+      "shipped": [
+        "sail/poolformer_s12",
+        "google/vit-base-patch16-224",
+        "q-future/one-align",
+        "Xrenya/pvt-tiny-224",
+        "zeromodels/vit_large_patch16_224_augreg_in21k_ft_in1k"
+      ],
+      "minilm-card": [
+        "timm/vit_small_patch16_224.augreg_in21k_ft_in1k",
+        "umairrkhn/fine-tuned-nsfw-classification",
+        "amunchet/rorshark-vit-base",
+        "LukeJacob2023/nsfw-image-detector",
+        "sharmajai901/UL_base_classification"
+      ],
+      "hybrid": [
+        "sail/poolformer_s12",
+        "InstantX/Qwen-Image-ControlNet-Inpainting",
+        "google/vit-base-patch16-224",
+        "joyfox/Qwen-Image-Edit-2509-Upscale2K",
+        "q-future/one-align"
+      ]
+    },
+    "constraints-03": {
+      "shipped": [
+        "xingyang1/Distill-Any-Depth-Large-hf",
+        "depth-anything/Depth-Anything-V2-Small-hf",
+        "depth-anything/Depth-Anything-V2-Large-hf",
+        "depth-anything/Depth-Anything-V2-Base-hf",
+        "depth-anything/Depth-Anything-V2-Small"
+      ],
+      "minilm-card": [
+        "depth-anything/Depth-Anything-V2-Large",
+        "depth-anything/Depth-Anything-V2-Base",
+        "depth-anything/Depth-Anything-V2-Small",
+        "depth-anything/DA3NESTED-GIANT-LARGE-1.1",
+        "tencent/DepthCrafter"
+      ],
+      "hybrid": [
+        "depth-anything/Depth-Anything-V2-Base-hf",
+        "depth-anything/DA3-SMALL",
+        "depth-anything/DA3NESTED-GIANT-LARGE-1.1",
+        "depth-anything/DA3NESTED-GIANT-LARGE",
+        "xingyang1/Distill-Any-Depth-Large-hf"
+      ]
+    },
+    "constraints-04": {
+      "shipped": [
+        "google-bert/bert-large-uncased-whole-word-masking-finetuned-squad",
+        "google-bert/bert-large-cased-whole-word-masking-finetuned-squad",
+        "deepset/bert-large-uncased-whole-word-masking-squad2",
+        "microsoft/tapex-base-finetuned-wikisql",
+        "deepset/deberta-v3-base-squad2"
+      ],
+      "minilm-card": [
+        "deepset/bert-base-cased-squad2",
+        "PM-AI/bi-encoder_msmarco_bert-base_german",
+        "deepset/minilm-uncased-squad2",
+        "deepset/xlm-roberta-large-squad2",
+        "deepset/bert-large-uncased-whole-word-masking-squad2"
+      ],
+      "hybrid": [
+        "microsoft/tapex-base-finetuned-wikisql",
+        "deepset/bert-large-uncased-whole-word-masking-squad2",
+        "deepset/deberta-v3-base-squad2",
+        "tau/splinter-base",
+        "deepset/deberta-v3-large-squad2"
+      ]
+    },
+    "constraints-05": {
+      "shipped": [
+        "ibm-granite/granite-timeseries-ttm-r2",
+        "thuml/sundial-base-128m",
+        "Salesforce/moirai-1.1-R-small",
+        "Maple728/TimeMoE-50M",
+        "Salesforce/moirai-1.1-R-base"
+      ],
+      "minilm-card": [
+        "ibm-granite/granite-timeseries-ttm-r2",
+        "thuml/sundial-base-128m",
+        "Salesforce/moirai-2.0-R-small",
+        "Datadog/Toto-2.0-313m",
+        "Datadog/Toto-2.0-22m"
+      ],
+      "hybrid": [
+        "ibm-granite/granite-timeseries-ttm-r2",
+        "hitachi-nlp/citras-fm",
+        "thuml/sundial-base-128m",
+        "google/timesfm-3.0-pytorch",
+        "Salesforce/moirai-1.1-R-small"
+      ]
+    },
+    "constraints-06": {
+      "shipped": [
+        "vumichien/wav2vec2-large-xlsr-japanese-hiragana",
+        "jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
+        "NextFire/mms-300m-ForcedAligner-karaoke-ja-Latn",
+        "kotoba-tech/kotoba-whisper-v2.2",
+        "neosophie/Qwen3-ASR-1.7B-JA"
+      ],
+      "minilm-card": [
+        "vumichien/wav2vec2-large-xlsr-japanese-hiragana",
+        "jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
+        "NextFire/mms-300m-ForcedAligner-karaoke-ja-Latn",
+        "yky-h/japanese-hubert-base",
+        "neosophie/Qwen3-ASR-1.7B-JA"
+      ],
+      "hybrid": [
+        "vumichien/wav2vec2-large-xlsr-japanese-hiragana",
+        "neosophie/Qwen3-ASR-1.7B-JA",
+        "jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
+        "NextFire/mms-300m-ForcedAligner-karaoke-ja-Latn",
+        "HumeAI/tada-1b"
+      ]
+    },
+    "constraints-07": {
+      "shipped": [
+        "typhoon-ai/typhoon-ocr1.5-2b",
+        "jinaai/jina-embeddings-v4-vllm-retrieval",
+        "lightonai/LightOnOCR-1B-1025",
+        "infly/Infinity-Parser2-Flash",
+        "infly/Infinity-Parser2-Pro"
+      ],
+      "minilm-card": [
+        "jinaai/jina-embeddings-v4-vllm-retrieval",
+        "typhoon-ai/typhoon-ocr1.5-2b",
+        "lightonai/LightOnOCR-2-1B",
+        "tsystems/colqwen2.5-3b-multilingual-v1.0",
+        "nlpai-lab/KoE5"
+      ],
+      "hybrid": [
+        "jinaai/jina-embeddings-v4-vllm-retrieval",
+        "typhoon-ai/typhoon-ocr1.5-2b",
+        "tsystems/colqwen2.5-3b-multilingual-v1.0",
+        "jinaai/jina-embeddings-v4",
+        "lightonai/LightOnOCR-1B-1025"
+      ]
+    },
+    "constraints-08": {
+      "shipped": [
+        "jinaai/jina-reranker-v3.5",
+        "hotchpotch/japanese-reranker-cross-encoder-xsmall-v1",
+        "hotchpotch/japanese-reranker-cross-encoder-small-v1",
+        "Omartificial-Intelligence-Space/ARA-Reranker-V1",
+        "nvidia/llama-nemotron-rerank-1b-v2"
+      ],
+      "minilm-card": [
+        "zeroentropy/zerank-1-small-reranker",
+        "hotchpotch/japanese-reranker-cross-encoder-small-v1",
+        "hotchpotch/japanese-reranker-cross-encoder-xsmall-v1",
+        "mixedbread-ai/mxbai-rerank-base-v2",
+        "cl-nagoya/ruri-reranker-small"
+      ],
+      "hybrid": [
+        "jinaai/jina-reranker-v3.5",
+        "jinaai/jina-reranker-v2-base-multilingual",
+        "jinaai/jina-reranker-v3",
+        "hotchpotch/japanese-reranker-cross-encoder-xsmall-v1",
+        "hotchpotch/japanese-reranker-cross-encoder-small-v1"
+      ]
+    },
+    "constraints-09": {
+      "shipped": [
+        "knkarthick/MEETING_SUMMARY",
+        "csebuetnlp/mT5_multilingual_XLSum",
+        "facebook/bart-large-cnn",
+        "d0rj/rut5-base-summ",
+        "sshleifer/distilbart-cnn-12-6"
+      ],
+      "minilm-card": [
+        "knkarthick/MEETING_SUMMARY",
+        "tiiuae/falcon-40b",
+        "Falconsai/text_summarization",
+        "tiiuae/falcon-7b",
+        "csebuetnlp/mT5_multilingual_XLSum"
+      ],
+      "hybrid": [
+        "facebook/bart-large-cnn",
+        "d0rj/rut5-base-summ",
+        "knkarthick/MEETING_SUMMARY",
+        "csebuetnlp/mT5_multilingual_XLSum",
+        "Falconsai/text_summarization"
+      ]
+    },
+    "constraints-10": {
+      "shipped": [
+        "openvla/openvla-7b-finetuned-libero-spatial",
+        "google/owlv2-base-patch16-ensemble",
+        "Open-Bee/Bee-8B-RL",
+        "iSEE-Laboratory/llmdet_base",
+        "infly/Infinity-Parser2-Pro"
+      ],
+      "minilm-card": [
+        "openvla/openvla-7b-finetuned-libero-spatial",
+        "Fuyucchi/yolov8_animeface",
+        "MoritzLaurer/xtremedistil-l6-h256-zeroshot-v1.1-all-33",
+        "MoritzLaurer/deberta-v3-xsmall-zeroshot-v1.1-all-33",
+        "infly/Infinity-Parser2-Pro"
+      ],
+      "hybrid": [
+        "openvla/openvla-7b-finetuned-libero-spatial",
+        "NbAiLab/nb-bert-large",
+        "google/owlv2-base-patch16-ensemble",
+        "NbAiLab/nb-sbert-base",
+        "Open-Bee/Bee-8B-RL"
+      ]
+    },
+    "constraints-11": {
+      "shipped": [
+        "Helsinki-NLP/opus-mt-ROMANCE-en",
+        "gsarti/opus-mt-tc-en-pl",
+        "google-t5/t5-11b",
+        "google-t5/t5-3b",
+        "Helsinki-NLP/opus-mt-en-de"
+      ],
+      "minilm-card": [
+        "Helsinki-NLP/opus-mt-mul-en",
+        "Helsinki-NLP/opus-mt-fr-en",
+        "Helsinki-NLP/opus-mt-en-fr",
+        "Helsinki-NLP/opus-mt-fr-es",
+        "Helsinki-NLP/opus-mt-de-en"
+      ],
+      "hybrid": [
+        "Helsinki-NLP/opus-mt-ROMANCE-en",
+        "flair/ner-french",
+        "gsarti/opus-mt-tc-en-pl",
+        "jonatasgrosman/wav2vec2-large-xlsr-53-french",
+        "google-t5/t5-11b"
+      ]
+    },
+    "constraints-12": {
+      "shipped": [
+        "deepset/xlm-roberta-large-squad2",
+        "deepset/roberta-large-squad2",
+        "deepset/deberta-v3-large-squad2",
+        "deepset/roberta-base-squad2",
+        "deepset/roberta-base-squad2-distilled"
+      ],
+      "minilm-card": [
+        "deepset/xlm-roberta-large-squad2",
+        "deepset/xlm-roberta-base-squad2",
+        "tiiuae/falcon-7b",
+        "deepset/roberta-base-squad2-distilled",
+        "deepset/minilm-uncased-squad2"
+      ],
+      "hybrid": [
+        "deepset/deberta-v3-large-squad2",
+        "deepset/roberta-large-squad2",
+        "deepset/roberta-base-squad2",
+        "sjrhuschlee/flan-t5-base-squad2",
+        "deepset/deberta-v3-base-squad2"
+      ]
+    },
+    "constraints-13": {
+      "shipped": [
+        "autogluon/mitra-regressor-2",
+        "autogluon/mitra-regressor",
+        "stable-ai/LimiX-2",
+        "Synthefy/Nori-30M",
+        "Synthefy/Nori-100M"
+      ],
+      "minilm-card": [
+        "autogluon/mitra-regressor",
+        "Prior-Labs/tabpfn_2_5",
+        "autogluon/mitra-regressor-2",
+        "stable-ai/LimiX-2",
+        "Synthefy/Nori"
+      ],
+      "hybrid": [
+        "autogluon/mitra-regressor-2",
+        "autogluon/mitra-regressor",
+        "Synthefy/Nori-100M",
+        "Synthefy/Nori-30M",
+        "LG-AI-Research/EXAONE-Tabular"
+      ]
+    },
+    "constraints-14": {
+      "shipped": [
+        "openbmb/MiniCPM-V-2",
+        "stepfun-ai/Step-3.7-Flash",
+        "openbmb/MiniCPM-V-4",
+        "openbmb/MiniCPM-Llama3-V-2_5",
+        "openvla/openvla-7b-finetuned-libero-spatial"
+      ],
+      "minilm-card": [
+        "CohereLabs/command-a-plus-05-2026-bf16",
+        "timm/convnext_base.fb_in22k_ft_in1k",
+        "MoritzLaurer/deberta-v3-xsmall-zeroshot-v1.1-all-33",
+        "timm/vit_large_patch14_dinov2.lvd142m",
+        "CohereLabs/North-Micro-Vision-Instruct"
+      ],
+      "hybrid": [
+        "openbmb/MiniCPM-V-2",
+        "tsystems/colqwen2.5-3b-multilingual-v1.0",
+        "stepfun-ai/Step-3.7-Flash",
+        "jinaai/jina-embeddings-v4",
+        "openbmb/MiniCPM-V-4"
+      ]
+    },
+    "constraints-15": {
+      "shipped": [
+        "FluidInference/silero-vad-coreml",
+        "livekit/turn-detector",
+        "aufklarer/Silero-VAD-v5-CoreML",
+        "FluidInference/speaker-diarization-coreml",
+        "DrishtiSharma/wav2vec2-large-xls-r-300m-bg-d2"
+      ],
+      "minilm-card": [
+        "aufklarer/Silero-VAD-v5-CoreML",
+        "istupakov/silero-vad-onnx",
+        "jakeBland/wav2vec-vm-finetune",
+        "livekit/turn-detector",
+        "saattrupdan/wav2vec2-xls-r-300m-ftspeech"
+      ],
+      "hybrid": [
+        "FluidInference/silero-vad-coreml",
+        "FluidInference/speaker-diarization-coreml",
+        "videosdk-live/Namo-Turn-Detector-v1-Korean",
+        "aufklarer/Silero-VAD-v5-CoreML",
+        "istupakov/silero-vad-onnx"
+      ]
+    },
+    "absent-01": {
+      "shipped": [
+        "huggyllama/llama-7b",
+        "sophosympatheia/Midnight-Miqu-70B-v1.5",
+        "llama-moe/LLaMA-MoE-v1-3_0B-2_16",
+        "yahma/llama-7b-hf",
+        "jartine/phi-2-llamafile"
+      ],
+      "minilm-card": [
+        "jartine/phi-2-llamafile",
+        "hfl/llama-3-chinese-8b-instruct",
+        "yahma/llama-7b-hf",
+        "shenzhi-wang/Llama3-8B-Chinese-Chat",
+        "codellama/CodeLlama-7b-Instruct-hf"
+      ],
+      "hybrid": [
+        "huggyllama/llama-7b",
+        "yahma/llama-7b-hf",
+        "Featherless-Chat-Models/llama2-13b-chat-hf",
+        "NousResearch/Llama-2-7b-chat-hf",
+        "sophosympatheia/Midnight-Miqu-70B-v1.5"
+      ]
+    },
+    "absent-02": {
+      "shipped": [
+        "xtuner/llava-llama-3-8b-v1_1-transformers",
+        "MaziyarPanahi/Llama-3-8B-Instruct-v0.10",
+        "Magpie-Align/Llama-3-8B-Magpie-Align-v0.3",
+        "heman10x/rlcd-modernbert-151m",
+        "TroyDoesAI/Llama-3.1-8B-Instruct"
+      ],
+      "minilm-card": [
+        "hfl/llama-3-chinese-8b-instruct-v3",
+        "MaziyarPanahi/Llama-3-8B-Instruct-v0.8",
+        "MaziyarPanahi/Llama-3-8B-Instruct-v0.9",
+        "MaziyarPanahi/calme-2.2-llama3-70b",
+        "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated"
+      ],
+      "hybrid": [
+        "MaziyarPanahi/Llama-3-8B-Instruct-v0.10",
+        "xtuner/llava-llama-3-8b-v1_1-transformers",
+        "NousResearch/Meta-Llama-3-8B-Instruct",
+        "NousResearch/Meta-Llama-3.1-8B-Instruct",
+        "Magpie-Align/Llama-3-8B-Magpie-Align-v0.3"
+      ]
+    },
+    "absent-03": {
+      "shipped": [
+        "gaunernst/bert-mini-uncased",
+        "nlpaueb/bert-base-greek-uncased-v1",
+        "thomas-sounack/BioClinical-ModernBERT-base",
+        "philschmid/distilbert-onnx",
+        "prajjwal1/bert-medium-mnli"
+      ],
+      "minilm-card": [
+        "gaunernst/bert-mini-uncased",
+        "csarron/bert-base-uncased-squad-v1",
+        "yanekyuk/bert-uncased-keyword-extractor",
+        "RadixArk/Inkling-Small-DSpark-Preview",
+        "RadixArk/Qwen3.8-27B-DSpark"
+      ],
+      "hybrid": [
+        "gaunernst/bert-mini-uncased",
+        "valhalla/gpt-neo-random-tiny",
+        "nlpaueb/bert-base-greek-uncased-v1",
+        "ShantanuT01/BERT-tiny-RAID",
+        "thomas-sounack/BioClinical-ModernBERT-base"
+      ]
+    },
+    "absent-04": {
+      "shipped": [
+        "QuantFunc/Nunchaku-Qwen-Image-EDIT-2511",
+        "RedHatAI/Qwen3.5-9B-quantized.w4a16",
+        "RedHatAI/Qwen3.5-4B-quantized.w4a16",
+        "ISTA-DASLab/Qwen3.8-27B-3Bit-GSQ",
+        "lightx2v/Qwen-Image-Lightning"
+      ],
+      "minilm-card": [
+        "QuantFunc/Nunchaku-Qwen-Image-EDIT-2511",
+        "RedHatAI/Qwen2.5-VL-3B-Instruct-quantized.w8a8",
+        "furiosa-ai/Qwen2.5-0.5B-Instruct",
+        "trohrbaugh/Qwen3.8-27B-heretic-ara",
+        "inference-optimization/Qwen3-Coder-Next.w4a16"
+      ],
+      "hybrid": [
+        "QuantFunc/Nunchaku-Qwen-Image-EDIT-2511",
+        "Qwen/Qwen2.5-7B-Instruct",
+        "RedHatAI/Qwen3.5-9B-quantized.w4a16",
+        "Qwen/Qwen2.5-3B-Instruct",
+        "RedHatAI/Qwen3.5-4B-quantized.w4a16"
+      ]
+    },
+    "absent-05": {
+      "shipped": [
+        "yahma/llama-7b-hf",
+        "huggyllama/llama-7b",
+        "amd/AMD-Llama-135m",
+        "sophosympatheia/Midnight-Miqu-70B-v1.5",
+        "lhjiang/anysplat"
+      ],
+      "minilm-card": [
+        "yahma/llama-7b-hf",
+        "upstage/SOLAR-0-70b-16bit",
+        "codellama/CodeLlama-7b-hf",
+        "jartine/phi-2-llamafile",
+        "hfl/llama-3-chinese-8b-instruct-v3"
+      ],
+      "hybrid": [
+        "yahma/llama-7b-hf",
+        "alpindale/Llama-3.2-1B-Instruct",
+        "huggyllama/llama-7b",
+        "osllmai-community/Llama-3.2-1B",
+        "amd/AMD-Llama-135m"
+      ]
+    },
+    "absent-06": {
+      "shipped": [
+        "QuixiAI/Llama-3-8B-Instruct-abliterated-v2",
+        "yahma/llama-7b-hf",
+        "Magpie-Align/Llama-3-8B-Magpie-Align-v0.3",
+        "amd/AMD-Llama-135m",
+        "haoranxu/Llama-3-Instruct-8B-SimPO"
+      ],
+      "minilm-card": [
+        "mozilla-ai/Meta-Llama-3-8B-Instruct-llamafile",
+        "yahma/llama-7b-hf",
+        "IlyaGusev/saiga_llama3_8b",
+        "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+        "abacusai/Smaug-Llama-3-70B-Instruct-32K"
+      ],
+      "hybrid": [
+        "QuixiAI/Llama-3-8B-Instruct-abliterated-v2",
+        "NousResearch/Meta-Llama-3-8B-Instruct",
+        "yahma/llama-7b-hf",
+        "NousResearch/Meta-Llama-3.1-8B-Instruct",
+        "Magpie-Align/Llama-3-8B-Magpie-Align-v0.3"
+      ]
+    },
+    "absent-07": {
+      "shipped": [
+        "VishalMysore/cookgptlama",
+        "numind/NuExtract-tiny",
+        "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+        "TinyLlama/TinyLlama-1.1B-step-50K-105b",
+        "TinyLlama/TinyLlama-1.1B-intermediate-step-1431k-3T"
+      ],
+      "minilm-card": [
+        "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+        "TinyLlama/TinyLlama-1.1B-intermediate-step-1431k-3T",
+        "TinyLlama/TinyLlama-1.1B-step-50K-105b",
+        "hfl/llama-3-chinese-8b-instruct",
+        "mozilla-ai/Meta-Llama-3-8B-Instruct-llamafile"
+      ],
+      "hybrid": [
+        "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+        "TinyLlama/TinyLlama-1.1B-step-50K-105b",
+        "TinyLlama/TinyLlama_v1.1",
+        "TinyLlama/TinyLlama-1.1B-intermediate-step-1431k-3T",
+        "VishalMysore/cookgptlama"
+      ]
+    },
+    "absent-08": {
+      "shipped": [
+        "microsoft/tapex-base-finetuned-wikisql",
+        "deepset/roberta-large-squad2",
+        "impira/layoutlm-document-qa",
+        "occ-ai/OCC-RAG-1.7B",
+        "deepset/deberta-v3-base-squad2"
+      ],
+      "minilm-card": [
+        "defog/sqlcoder2",
+        "lightonai/Reason-ModernColBERT",
+        "tiiuae/falcon-40b",
+        "ibm-granite/granite-4.2-8b",
+        "tiiuae/falcon-7b"
+      ],
+      "hybrid": [
+        "microsoft/tapex-base-finetuned-wikisql",
+        "deepset/roberta-large-squad2",
+        "deepset/deberta-v3-large-squad2",
+        "deepset/deberta-v3-base-squad2",
+        "deepset/roberta-base-squad2"
+      ]
+    },
+    "absent-09": {
+      "shipped": [
+        "Kwai-Keye/Keye-VL-1_5-8B",
+        "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+        "Salesforce/blip-vqa-capfilt-large",
+        "deepset/roberta-base-squad2",
+        "Salesforce/blip-vqa-base"
+      ],
+      "minilm-card": [
+        "Kwai-Keye/Keye-VL-1_5-8B",
+        "Salesforce/blip-vqa-base",
+        "Salesforce/blip-vqa-capfilt-large",
+        "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+        "hltcoe/RankVideo"
+      ],
+      "hybrid": [
+        "deepset/roberta-base-squad2",
+        "deepset/roberta-large-squad2",
+        "Kwai-Keye/Keye-VL-1_5-8B",
+        "tau/splinter-base",
+        "HuggingFaceTB/SmolVLM2-500M-Video-Instruct"
+      ]
+    },
+    "absent-10": {
+      "shipped": [
+        "HiDream-ai/HiDream-I1-Fast",
+        "xinsir/controlnet-canny-sdxl-1.0",
+        "nunchaku-ai/nunchaku-z-image-turbo",
+        "Tongyi-MAI/Z-Image-Turbo",
+        "Tongyi-MAI/Z-Image"
+      ],
+      "minilm-card": [
+        "HiDream-ai/HiDream-I1-Fast",
+        "InstantX/FLUX.1-dev-IP-Adapter",
+        "Tongyi-MAI/Z-Image",
+        "Tongyi-MAI/Z-Image-Turbo",
+        "diffusers/controlnet-depth-sdxl-1.0"
+      ],
+      "hybrid": [
+        "HiDream-ai/HiDream-I1-Fast",
+        "akasharidas/ddpm-cifar10-32-dot.in.name",
+        "xinsir/controlnet-canny-sdxl-1.0",
+        "InstantX/Qwen-Image-ControlNet-Inpainting",
+        "nunchaku-ai/nunchaku-z-image-turbo"
+      ]
+    },
+    "absent-11": {
+      "shipped": [
+        "autogluon/mitra-regressor-2",
+        "autogluon/mitra-regressor",
+        "Prior-Labs/TabPFN-v2-reg",
+        "autogluon/mitra-classifier-2",
+        "Synthefy/Nori-30M"
+      ],
+      "minilm-card": [
+        "autogluon/mitra-regressor",
+        "autogluon/mitra-regressor-2",
+        "Prior-Labs/TabPFN-v2-reg",
+        "autogluon/mitra-classifier-2",
+        "Prior-Labs/tabpfn_2_5"
+      ],
+      "hybrid": [
+        "Prior-Labs/TabPFN-v2-reg",
+        "Synthefy/Nori-30M",
+        "autogluon/mitra-regressor-2",
+        "autogluon/mitra-regressor",
+        "LG-AI-Research/EXAONE-Tabular"
+      ]
+    },
+    "absent-12": {
+      "shipped": [
+        "istupakov/silero-vad-onnx",
+        "software-mansion/react-native-executorch-fsmn-vad",
+        "FluidInference/silero-vad-coreml",
+        "videosdk-live/Namo-Turn-Detector-v1-Korean",
+        "KBLab/wav2vec2-large-voxrex-swedish"
+      ],
+      "minilm-card": [
+        "istupakov/silero-vad-onnx",
+        "aufklarer/Silero-VAD-v5-CoreML",
+        "pyannote/speaker-diarization-precision",
+        "anton-l/wav2vec2-large-xlsr-53-estonian",
+        "jakeBland/wav2vec-vm-finetune"
+      ],
+      "hybrid": [
+        "videosdk-live/Namo-Turn-Detector-v1-Korean",
+        "FluidInference/silero-vad-coreml",
+        "istupakov/silero-vad-onnx",
+        "software-mansion/react-native-executorch-fsmn-vad",
+        "FluidInference/speaker-diarization-coreml"
+      ]
+    },
+    "absent-13": {
+      "shipped": [
+        "LiquidAI/LFM2.5-1.2B-JP-202606",
+        "impira/layoutlm-document-qa",
+        "tokyotech-llm/Llama-3.1-Swallow-8B-Instruct-v0.5",
+        "sonoisa/t5-base-japanese",
+        "sjrhuschlee/flan-t5-base-squad2"
+      ],
+      "minilm-card": [
+        "sbintuitions/sarashina2.2-3b-instruct-v0.1",
+        "LiquidAI/LFM2.5-1.2B-JP-202606",
+        "pfnet/plamo-embedding-1b",
+        "sbintuitions/sarashina2.2-0.5b-instruct-v0.1",
+        "tokyotech-llm/Llama-3.1-Swallow-8B-Instruct-v0.5"
+      ],
+      "hybrid": [
+        "impira/layoutlm-document-qa",
+        "sjrhuschlee/flan-t5-base-squad2",
+        "deepset/roberta-large-squad2",
+        "deepset/deberta-v3-base-squad2",
+        "deepset/deberta-v3-large-squad2"
+      ]
+    },
+    "absent-14": {
+      "shipped": [
+        "moonshotai/Kimi-Audio-7B-Instruct",
+        "speechbrain/metricgan-plus-voicebank",
+        "JacobLinCool/MP-SENet-DNS",
+        "suno/bark",
+        "suno/bark-small"
+      ],
+      "minilm-card": [
+        "moonshotai/Kimi-Audio-7B-Instruct",
+        "JacobLinCool/MP-SENet-DNS",
+        "bosonai/higgs-audio-v3-8b-stt-v2",
+        "stabilityai/stable-audio-3-optimized",
+        "ACE-Step/acestep-5Hz-lm-0.6B"
+      ],
+      "hybrid": [
+        "speechbrain/metricgan-plus-voicebank",
+        "JacobLinCool/MP-SENet-DNS",
+        "JusperLee/TIGER-DnR",
+        "moonshotai/Kimi-Audio-7B-Instruct",
+        "stabilityai/stable-audio-3-medium-base"
+      ]
+    },
+    "absent-15": {
+      "shipped": [
+        "MoritzLaurer/deberta-v3-xsmall-zeroshot-v1.1-all-33",
+        "MoritzLaurer/bge-m3-zeroshot-v2.0",
+        "MoritzLaurer/roberta-base-zeroshot-v2.0-c",
+        "MoritzLaurer/deberta-v3-base-zeroshot-v2.0",
+        "MoritzLaurer/deberta-v3-large-zeroshot-v2.0"
+      ],
+      "minilm-card": [
+        "facebook/bart-large-mnli",
+        "protectai/MoritzLaurer-roberta-base-zeroshot-v2.0-c-onnx",
+        "MoritzLaurer/deberta-v3-large-zeroshot-v1",
+        "MoritzLaurer/roberta-base-zeroshot-v2.0-c",
+        "MoritzLaurer/deberta-v3-large-zeroshot-v2.0"
+      ],
+      "hybrid": [
+        "tasksource/deberta-small-long-nli",
+        "cross-encoder/nli-deberta-v3-large",
+        "MoritzLaurer/deberta-v3-xsmall-zeroshot-v1.1-all-33",
+        "BAAI/AltCLIP",
+        "MoritzLaurer/bge-m3-zeroshot-v2.0"
+      ]
+    }
+  }
+}

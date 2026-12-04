@@ -1,0 +1,1442 @@
+{
+  "014df8ff9a5f9dd7db0d2a32289c34013daaa7b4e88c140439d4184c406b0b22": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2331,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 62,
+    "seconds": 1.380422207992524,
+    "text": "The best match is the only candidate explicitly fine-tuned for **table-question-answering**, with **English** listed and an **MIT** license: **microsoft/tapex-base-finetuned-wikisql**.\n\nANSWER: microsoft/tapex-base-finetuned-wikisql"
+  },
+  "025a444a78cbbef146d41aa998fe3e14c667bc7b2ef9465eefdb5360d294c400": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2274,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 100,
+    "seconds": 1.212995040928945,
+    "text": "The query asks for cleaning up noisy recordings of a person talking, which is an audio enhancement/separation task. None of the candidates are actually speech denoising or speech enhancement models. The closest match is **moonshotai/Kimi-Audio-7B-Instruct** because it is an audio foundation model that handles speech and other audio tasks, but it is still not a dedicated denoising model.\n\nANSWER: moonshotai/Kimi-Audio-7B-Instruct"
+  },
+  "0446b60892ff4061b6ac77c070d4643d4b8137585a34dbb03c93a663a7a03333": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2066,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 73,
+    "seconds": 1.1956367500824854,
+    "text": "The query is an exact match to the candidate **kha-white/manga-ocr-base**, which is a Japanese image-to-text OCR model focused on manga and released under Apache-2.0. It supports Japanese (`ja`) and uses the Vision Encoder Decoder framework, matching the requested model directly.\n\nANSWER: kha-white/manga-ocr-base"
+  },
+  "04509e9e9a793880ccfb5bcdd7300fff4bda859caf595d26536763e4445cc756": {
+    "cached_input_tokens": 0,
+    "input_tokens": 3162,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 88,
+    "seconds": 1.388153332984075,
+    "text": "The request is for the MS MARCO MiniLM L6 v2 cross-encoder, which is a cross-encoder retrieval/ranking model. None of the candidates are explicitly a cross-encoder, but the closest match is the small English encoder model with retrieval and classification tags: `jhu-clsp/ettin-encoder-150m`.\n\nANSWER: jhu-clsp/ettin-encoder-150m"
+  },
+  "04d0f01aa3bce6ecac2e3f513e8994a605b2351ea117fc0c263dc8331eee7bd7": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2904,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 59,
+    "seconds": 1.1271846670424566,
+    "text": "The best match is **kha-white/manga-ocr-base** because it is specifically for Japanese manga OCR and explicitly supports both vertical and horizontal text, which fits turning Japanese comics into editable text.\n\nANSWER: kha-white/manga-ocr-base"
+  },
+  "065ecd03739a2147bbd727d72faddb604d88edeec8f9d82814e965be0f7463bc": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2840,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 94,
+    "seconds": 1.164627542020753,
+    "text": "The query asks to show **unsloth/Meta-Llama-3.1-8B-Instruct-bnb-4bit**, but that exact model is not among the candidates. The closest match is the base 8B instruction-tuned Llama 3.1 model from the same family, with multilingual support and the same 8B size.\n\nANSWER: NousResearch/Meta-Llama-3.1-8B-Instruct"
+  },
+  "072d3c17a88ab02cce601d6184ffe2e21f81b22979a8ef29030ee646dc346e29": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1237,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 110,
+    "seconds": 1.3462917079450563,
+    "text": "The task is extractive question answering over a paragraph: “Read a paragraph and point to the exact words that answer my question.” Among the candidates, **cross-encoder/qnli-electra-base** is the best match because its card says it was trained on QNLI/SQuAD-style data for determining whether a question can be answered by a paragraph, which is closest to paragraph-based QA. The other models are for semantic similarity, so they fit less well.\n\nANSWER: cross-encoder/qnli-electra-base"
+  },
+  "073288208ddae19dcffcf353bbf5ba6f2b90d96530138500106b75a49ee1ab75": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2760,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 122,
+    "seconds": 1.7157066250219941,
+    "text": "The best match is **jinaai/jina-embeddings-v4-vllm-retrieval** because it is explicitly a **visual-document-retrieval** model and is tagged for **Text-to-Visual Document (T→VD) retrieval** with **multilingual** support, which fits an English-metadata visual document retriever requirement. Its license is not specified, so it’s not a perfect MIT match, but among the candidates it is the closest overall retrieval model for this task.\n\nANSWER: jinaai/jina-embeddings-v4-vllm-retrieval"
+  },
+  "07c03f253b4643d069c4cdd93ce1c3c53920078f509d4291648e7d2f74348b2c": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2361,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 87,
+    "seconds": 1.1851256669033319,
+    "text": "The only candidate that matches an open-vocabulary / zero-shot object detection use case and stays under 180M parameters is OWLv2 base. It is Apache-2.0 licensed and listed at 155.0M parameters, while the other candidates are either not detectors, not Apache-2.0, or far larger than the size limit.\n\nANSWER: google/owlv2-base-patch16-ensemble"
+  },
+  "08350381c32a564b0795af404863e7aaaeb636b8f4a2a2a37f65dcd4d58bb02b": {
+    "cached_input_tokens": 0,
+    "input_tokens": 3504,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 100,
+    "seconds": 1.1592680000467226,
+    "text": "The query asks for “CLIPSeg RD64 refined by CIDAS,” which is a CLIPSeg-style segmentation model, but none of the candidates are CLIPSeg or image-segmentation models. The closest match among the retrieved candidates is the acceleration LoRA repo for MiniMax-H3, since it is at least a model repository on the Hub, but it does not match the task.\n\nANSWER: alibaba-pai/MiniMax-H3-Acc-LoRAs"
+  },
+  "088f0b10a46088b20af624a29768feae6c366825ea4a57bbbcb094e5a7019d14": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1617,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 98,
+    "seconds": 1.2600047499872744,
+    "text": "The best match among the candidates is an English reranker with Apache-2.0 licensing, but none satisfy the 25M-parameter ceiling. The closest fit is **zeroentropy/zerank-1-small-reranker** because it is an English text-ranking model and is Apache-2.0 licensed; however, it is far above the size limit at 1.7B parameters.\n\nANSWER: zeroentropy/zerank-1-small-reranker"
+  },
+  "08f3fa0c2c744e02216172bda5ba7ba64da9ed915c8bb9bd845a52282b309bc6": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2268,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 78,
+    "seconds": 1.2872947501018643,
+    "text": "The closest match is a translation model that supports French to English, but it is Apache-2.0 rather than MIT. Among the candidates, Helsinki-NLP/opus-mt-ROMANCE-en is the best fit because its source languages include French and its target language is English.\n\nANSWER: Helsinki-NLP/opus-mt-ROMANCE-en"
+  },
+  "0942c15d20c8b864f856480d9493254b3fdaa3e277a058fb34935b783609b100": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2275,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 84,
+    "seconds": 1.1871687079546973,
+    "text": "The requested repo is an exact model id match in the candidates only if the repo name appears exactly, and it does not. The closest available candidate is the base Llama 3.2 1B instruct model, but it is not the exact `mlx-community/...-4bit` repo you asked for.  \nANSWER: alpindale/Llama-3.2-1B-Instruct"
+  },
+  "09cf082a24ef7555de72b3ce30e820134e027108d9a456ed6512c6a3b247f20c": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2460,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 127,
+    "seconds": 1.3172202499117702,
+    "text": "The best match is a tabular regression model from MIT/AutoGluon with Apache-2.0 license. Among the candidates, **autogluon/mitra-regressor** is the closest fit because it is explicitly a regression model, while the newer **mitra-regressor-2** exceeds the 30M parameter limit at 76.7M. The Nori model is under 30M but the candidate task label is tabular-classification, so it is less directly aligned with the query.\n\nANSWER: autogluon/mitra-regressor"
+  },
+  "0a60374356f39eb90e6aa1667764fb12de2e426ff976834f869d33512b5d1f66": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2689,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 98,
+    "seconds": 1.4852600420126691,
+    "text": "The best match is the Helsinki-NLP OPUS multilingual translation model that translates from Romance languages, including French, into English. It explicitly lists French source languages and English target language, and it is the closest fit among the candidates for a French→English translator. However, none of the candidates is MIT-licensed; this one is Apache-2.0 instead, so it is not an exact license match.\n\nANSWER: Helsinki-NLP/opus-mt-ROMANCE-en"
+  },
+  "0acf9ff18efc98be6e2664849333bb2b4d9a46c372e78c0290e6cc66f21d8a0e": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2566,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 88,
+    "seconds": 1.514131834032014,
+    "text": "The best match is **hkunlp/instructor-base**: it is an English sentence-similarity embedding model with an **Apache-2.0** license, and while its parameter count is not listed, it is the closest candidate that satisfies the license and language requirements. None of the candidates explicitly confirm being at most 30M parameters.\n\nANSWER: hkunlp/instructor-base"
+  },
+  "0ea3a4351e0c232b4e8a760e99822d960f9e78d6a386d175587a0f7a4b2d0e3c": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2608,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 55,
+    "seconds": 1.7151331669883803,
+    "text": "The query asks for the T5 Small checkpoint from Google T5. Among the candidates, **google-t5/t5-small** exactly matches that description and is the pretrained T5 Small model from Google T5.\n\nANSWER: google-t5/t5-small"
+  },
+  "0efefebea49920ef061e1df32188959e9c8fb4e8cb5f3d0e001eb73467519142": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2712,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 57,
+    "seconds": 1.0685043750563636,
+    "text": "The best match is the Amazon model repo exactly as requested: it is the Chronos-Bolt Small time-series forecasting model with the Amazon namespace, Apache-2.0 license, and 47.7M parameters.\n\nANSWER: amazon/chronos-bolt-small"
+  },
+  "129783864931687658543b9754914372a27f144c9ffc7430c75c88f108a2b7c2": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1801,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 102,
+    "seconds": 1.3695200000656769,
+    "text": "The task is named entity recognition with token spans for people and organizations, and the best match is a dedicated NER token-classification model. Among the candidates, **Davlan/xlm-roberta-base-ner-hrl** is a strong fit because it explicitly recognizes **PER** and **ORG** entities and is intended for NER across 10 high-resource languages, with a smaller size than the large variant.\n\nANSWER: Davlan/xlm-roberta-base-ner-hrl"
+  },
+  "13065b3de6988a1ea2c7257621ff18d4d014f1827c2e81de278df02d24f1b954": {
+    "cached_input_tokens": 0,
+    "input_tokens": 3011,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 102,
+    "seconds": 0.9886082499288023,
+    "text": "Falconsai/text_summarization is the best fit because it is explicitly a summarization model, in English, under the Apache-2.0 license, and it has 60.5M parameters, which satisfies the “at most 70M parameters” constraint. The other summarization candidate in English with Apache-2.0, knkarthick/MEETING_SUMMARY, is too large at 406.3M parameters.\n\nANSWER: Falconsai/text_summarization"
+  },
+  "13dc8db115f4b1c6d66c02deacdc14c84409fa027e753a5da8647139dd57f29b": {
+    "cached_input_tokens": 0,
+    "input_tokens": 3518,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 104,
+    "seconds": 1.2143953329650685,
+    "text": "The best match is the Japanese-focused model with an Apache-2.0-style permissive license absent from the candidates; among the provided options, the closest fit for Japanese document QA is the Japanese model and not the English-only document QA models. However, the candidates do not include a true Japanese document question-answering model with Apache-2.0, so I’m picking the closest Japanese-language option.\n\nANSWER: LiquidAI/LFM2.5-1.2B-JP-202606"
+  },
+  "1503fd67e976836fdea5049d5d9409e72fe8e925ff98b9d6d1bfdce04f720636": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2473,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 71,
+    "seconds": 1.0784848749171942,
+    "text": "The query asks for the T5 Small checkpoint from Google T5, but none of the candidates are T5 models. The closest Google-related checkpoint in the list is the Google TimesFM model, though it is for time-series forecasting and not T5.  \nANSWER: google/timesfm-2.5-200m-pytorch"
+  },
+  "15047b72ffbe695c7959a401b09747e91872a50e69f96995aafacedc17280c8d": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2501,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 87,
+    "seconds": 1.1871817079372704,
+    "text": "The task is OCR for Japanese comics, specifically needing robust recognition of manga text including vertical writing. Among the candidates, **kha-white/manga-ocr-base** is the only model explicitly described as optical character recognition for Japanese manga, with support for both vertical and horizontal text, furigana, and low-quality images. That makes it the best match by far.\n\nANSWER: kha-white/manga-ocr-base"
+  },
+  "15365ab639e686f88b09595b24dd622d762aa1f196d31381c00554a3ce714dae": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2087,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 103,
+    "seconds": 1.2700358330039307,
+    "text": "The best match is an Apache-2.0 image classifier under the size limit. Among the candidates, `sail/poolformer_s12` is an image-classification model with Apache-2.0 license, but it has 11.9M parameters, which is above the requested 5M maximum. None of the other candidates fit the task better with the size constraint, so this is the closest match.\n\nANSWER: sail/poolformer_s12"
+  },
+  "15d9b802d3396399dd6c9e3d061a32509feffd2361adca56608d8d1d90826e7a": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2950,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 94,
+    "seconds": 1.4932600419269875,
+    "text": "The task is table question answering, and among the candidates the only clearly Apache-2.0 licensed model is an Apache-licensed text-generation model suitable to be fine-tuned for this use. The SQLCoder candidate is more directly aligned with table/database question answering, but its weights are not Apache-2.0, so the closest Apache-2.0 match is Falcon-7B.\n\nANSWER: tiiuae/falcon-7b"
+  },
+  "16f10b8ff1f2c5c4bfd4f3c6235e629467ca7c51df6835c04fb7d0e8351f4f47": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2246,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 82,
+    "seconds": 1.4293649579631165,
+    "text": "The best match is an English audio-to-audio enhancement checkpoint, and among the candidates the only clearly enhancement-focused model is `speechbrain/metricgan-plus-voicebank`. However, its listed license is Apache-2.0, not BSD 3-Clause, so it’s the closest available match but not an exact license match.\n\nANSWER: speechbrain/metricgan-plus-voicebank"
+  },
+  "1772a04fd69894c31d6babc5a3db88a60e64f30bae24007d7c86810c70cc7b32": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2201,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 101,
+    "seconds": 1.2426394169451669,
+    "text": "The best match is **depth-anything/Depth-Anything-V2-Small**: it is a monocular depth estimation model, has the requested **Apache-2.0** license, and is the smallest Apache-licensed candidate here, making it the closest fit to the “at most 30M params” constraint among the provided options (parameter count isn’t listed, but it is the small variant).  \nANSWER: depth-anything/Depth-Anything-V2-Small"
+  },
+  "17f08eec61696269d23bd19127b6354c51694cd760ff0ddcea931f087822dd80": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2471,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 67,
+    "seconds": 1.0134790000738576,
+    "text": "The best match is the only candidate that is both Apache-2.0 and a zero-shot/open-vocabulary object detector under the 180M parameter limit: it has 155M parameters and is explicitly described as a text-conditioned open-vocabulary detector.\n\nANSWER: google/owlv2-base-patch16-ensemble"
+  },
+  "17f6bd7f6424033e27b70ec9977a8a72f2291fbd2196226c1acd1e62b1f2d877": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2522,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 98,
+    "seconds": 1.2878158749081194,
+    "text": "The query asks specifically for the bartowski GGUF model `bartowski/Meta-Llama-3.1-8B-Instruct-GGUF`, but that exact model is not among the candidates. The closest match is the base instruction-tuned Llama 3.1 8B model from the candidates, which aligns best on model family, size, and use case.\n\nANSWER: NousResearch/Meta-Llama-3.1-8B-Instruct"
+  },
+  "192f371eb5288938ca3b3bf969385d43577c0698f21a086ded9d5dd0224aba08": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1699,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 75,
+    "seconds": 0.9881649580784142,
+    "text": "The best match is a voice activity detection model with MIT license. Among the candidates, only the Silero VAD variants are actually for the right task and have MIT license; neither candidate explicitly lists English as a language, so the closest overall fit is the CoreML VAD model.\n\nANSWER: aufklarer/Silero-VAD-v5-CoreML"
+  },
+  "1a1eae3dc417321cd58d0b5590ec3481381df8ba953302e1bbbeff52276ac1a8": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2242,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 99,
+    "seconds": 1.0427162080304697,
+    "text": "The task is to generate a sentence describing what is in a photo, which is an image-to-text / vision-language use case. Among the candidates, **moonshotai/Kimi-VL-A3B-Thinking** is the strongest general-purpose multimodal model for visual understanding and image-text-to-text generation, while the other options are more domain-specific (document parsing, embeddings) or less clearly suited.\n\nANSWER: moonshotai/Kimi-VL-A3B-Thinking"
+  },
+  "1a22bba44cd99182dae01f0347c51aac7df651ef5e03bf5449acadc508e0b85f": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1203,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 77,
+    "seconds": 1.0757384160533547,
+    "text": "The task is to get speaking/silence signals from a recording, which matches voice activity detection. Among the candidates, **istupakov/silero-vad-onnx** is the only model explicitly labeled for VAD and provided in ONNX format, so it is the best fit.\n\nANSWER: istupakov/silero-vad-onnx"
+  },
+  "1c682307ac9bb904a3811596e27c336707d425370d3221cc14aabd654a05bbb0": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2115,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 101,
+    "seconds": 1.2293115420034155,
+    "text": "The exact repo requested is the base OpenAI Whisper Turbo model, and among the provided candidates the only one explicitly fine-tuned from that base is `Chillarmo/whisper-large-v3-turbo-armenian` (“finetuned from model: openai/whisper-large-v3-turbo”). It is not the exact base repo, but it is the closest match available in the candidates.\n\nANSWER: Chillarmo/whisper-large-v3-turbo-armenian"
+  },
+  "1cb375cd6ed65c1e22695bc16faaf2d92be698096301d6214c9e3e6978575179": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2612,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 93,
+    "seconds": 1.1238445000490174,
+    "text": "The best match is a pretrained time-series forecasting foundation model that can make predictions without training on your own data first. Among the candidates, **AutonLab/MOMENT-1-small** is explicitly described as effective out-of-the-box with “no (or few) task-specific exemplars,” including zero-shot forecasting, and it is a general-purpose time-series model rather than finance-specific.\n\nANSWER: AutonLab/MOMENT-1-small"
+  },
+  "1cf7742df4dc0655e37f00d1bf851c918a42d71061ab4f9accba66e47fe1dc2f": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1976,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 90,
+    "seconds": 1.0980912500526756,
+    "text": "The query asks for the original DINOv2 small checkpoint from Facebook, but none of the candidates is a DINOv2 small model from Meta/Facebook. The closest match is a DINO family vision backbone from Meta AI, though it is DINOv3 rather than the original DINOv2 small checkpoint.\n\nANSWER: PIA-SPACE-LAB/dinov3-vitl-pretrain-lvd1689m"
+  },
+  "1e66be32c8e370e24962f83b2d2a301735bd7772ea2007fce23e7ee0bc1b0928": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2674,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 104,
+    "seconds": 1.4252010839991271,
+    "text": "The best match is **tsystems/colqwen2.5-3b-multilingual-v1.0**: it is explicitly a **visual-document-retrieval** model, supports **English metadata** among its listed languages, and is the only candidate with a **MIT** license. While it is multilingual rather than English-only, it is the closest fit to your constraints.\n\nANSWER: tsystems/colqwen2.5-3b-multilingual-v1.0"
+  },
+  "1e8b1c108be8968529717ee8d6eac1c3a7062e32cf5bb6bd141d8a4a607f60b6": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2543,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 114,
+    "seconds": 1.4171081249369308,
+    "text": "The best match is **ibm-granite/granite-timeseries-ttm-r2**: it is a time-series forecasting model, has an **Apache-2.0** license, and is well under the **10 million parameter** limit at **805.3K parameters**. The other Apache-2.0 option is much larger than requested, and the remaining sub-10M models do not have Apache-2.0 licenses.\n\nANSWER: ibm-granite/granite-timeseries-ttm-r2"
+  },
+  "1ea46bc57649c45dcd9c2c2591e0b26a679dded7e1cc13a8f681b11ba9be1ba6": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2715,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 67,
+    "seconds": 0.9699276250321418,
+    "text": "The best match for “Amazon Chronos Bolt Small, the Amazon repo” is the Amazon-published Chronos-Bolt Small model. It matches the requested size and repo prefix exactly, and the model card confirms it is a time-series forecasting model with the Amazon namespace.\n\nANSWER: amazon/chronos-bolt-small"
+  },
+  "1fed7f035e8645989a6a633fc5844061e4418ce7fd66676767cb1ac037687a19": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1748,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 123,
+    "seconds": 1.212457500048913,
+    "text": "The requested model is specifically **TinyLlama/TinyLlama-1.1B-Chat-v1.0-GGUF**, but that exact model is not among the candidates. The closest match provided is the base chat model **TinyLlama/TinyLlama-1.1B-Chat-v1.0**, which matches the owner/name family and the 1.1B chat model description, though it is not the GGUF variant.\n\nANSWER: TinyLlama/TinyLlama-1.1B-Chat-v1.0"
+  },
+  "21414267549efb2818f6a77f4c0b21d5051819555578d8a73a3961393d781852": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2146,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 91,
+    "seconds": 1.0486117089167237,
+    "text": "The task is to draw bounding boxes around named objects in an image, so an object-detection model is the right fit. Among the candidates, **valentinafevu/yolos-fashionpedia** is the closest match because it is explicitly an object-detection model and its card lists many object categories, though it is specialized for fashion rather than arbitrary objects.\n\nANSWER: valentinafevu/yolos-fashionpedia"
+  },
+  "22acfe721086142915aaae3e62b9729373904bbfe1a252d9ab1e53c5d6a5737c": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2128,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 93,
+    "seconds": 1.13259133300744,
+    "text": "The closest match in the candidates is a Llama 3.1 8B Instruct text-generation model, but it is **not** the requested bartowski GGUF checkpoint. None of the candidates is that exact model, so the best available match is the plain Llama-3.1-8B-Instruct checkpoint.\n\nANSWER: TroyDoesAI/Llama-3.1-8B-Instruct"
+  },
+  "2550f52f6c19376ba72c5e7a44cfb856b50caf96896d337265f8f5da093a888a": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2640,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 94,
+    "seconds": 1.632599791046232,
+    "text": "The closest match is the text embedding model from the same Nomic AI family, but the exact requested model `nomic-ai/nomic-embed-text-v1.5` is not among the candidates. Among the provided options, `nomic-ai/nomic-embed-text-v1` is the nearest text-embedding model and shares the same Nomic Embed text series and usage pattern.\n\nANSWER: nomic-ai/nomic-embed-text-v1"
+  },
+  "264cff9b218ce36924e7abb1376b6671693146deebe6d8dfa9176aeaf238423d": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2937,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 80,
+    "seconds": 1.4975215420126915,
+    "text": "The best match is **ibm-granite/granite-timeseries-ttm-r2**: it is a time-series forecasting model with an **Apache-2.0** license and only **805.3K parameters**, which is well under the 10 million parameter limit.\n\nANSWER: ibm-granite/granite-timeseries-ttm-r2"
+  },
+  "278c03f5c7e9b9168b83f24922f6e7b1ec144ceaf33417f89d3f6377f052a104": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2436,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 124,
+    "seconds": 1.079784583998844,
+    "text": "The best match under the 2M-parameter limit is **MoritzLaurer/roberta-base-zeroshot-v2.0-c**. It is explicitly a zero-shot-classification model, designed for efficient zero-shot classification with the Hugging Face pipeline, and its parameter count is 124.6M. The only candidate under 2M parameters is not present, so this is the closest available fit, though it does not satisfy the size constraint.\n\nANSWER: MoritzLaurer/roberta-base-zeroshot-v2.0-c"
+  },
+  "294c30bb481b81cce756a4c5df42bdcf246fa0759d2024d86c2470cd5491e93c": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2276,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 106,
+    "seconds": 1.292598915984854,
+    "text": "The user asked for an English audio-to-audio enhancement checkpoint with a BSD 3-Clause license. Among the candidates, **speechbrain/metricgan-plus-voicebank** is the closest match because it is explicitly an **audio-to-audio** **speech-enhancement** model in **English**. However, its listed license is **apache-2.0**, not BSD 3-Clause, so none of the candidates fully satisfy the license constraint.\n\nANSWER: speechbrain/metricgan-plus-voicebank"
+  },
+  "2a76a3062202e04dd4b6d5e1e1e92d16a7cda6a25f10998f5b24567bc713a149": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1479,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 85,
+    "seconds": 1.2693774169310927,
+    "text": "The closest match is a voice-activity-detection model, but among the retrieved candidates none explicitly lists Finnish in the languages metadata and none is Apache-2.0. The only Apache-2.0 candidate is for voicemail detection rather than VAD, so I’m choosing the nearest VAD-specific option.\n\nANSWER: istupakov/silero-vad-onnx"
+  },
+  "2afef4246edcc126dfc60a4db57b0d33cc4e6227fb01f16488c9ba24859830ff": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2336,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 54,
+    "seconds": 1.0326872079167515,
+    "text": "The best match is the exact model you asked for: it is an image-to-text OCR model on Transformers, licensed Apache-2.0, and specialized for Japanese text with a focus on manga.  \nANSWER: kha-white/manga-ocr-base"
+  },
+  "2d700e8070ffbe1471e1748bf8b782d27911c1c2493a24b4e06dcf225227a9ec": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2909,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 104,
+    "seconds": 1.5972169160377234,
+    "text": "The best match among the candidates is the smallest English extractive QA model, but it does not satisfy the Apache-2.0-only constraint because its license is CC-BY-4.0. The only Apache-2.0 candidate is a text-generation model, not extractive QA, so it’s not a good fit for the task. Given the candidates, the closest extractive English QA model under the size limit is:\n\nANSWER: deepset/minilm-uncased-squad2"
+  },
+  "2e2b6bf2096a75284eed736d4d72b211de991a9e1fc5637c50ae955fcd049e63": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1991,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 128,
+    "seconds": 1.512712833005935,
+    "text": "The requested model is specifically `TinyLlama/TinyLlama-1.1B-Chat-v1.0-GGUF`, but that exact GGUF variant is not among the candidates. The closest match is the base chat model under the same owner and name stem, `TinyLlama/TinyLlama-1.1B-Chat-v1.0`, which is a text-generation chat model with 1.1B parameters and Apache-2.0 license.\n\nANSWER: TinyLlama/TinyLlama-1.1B-Chat-v1.0"
+  },
+  "2ed701cb802c31cf93a8182e491013b0e5f24d6511b416ca036bbcdacf5a5274": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1663,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 69,
+    "seconds": 0.9272561670513824,
+    "text": "The task is to find repeatable corners and local descriptors for matching two photos. Among the candidates, **magic-leap-community/superpoint** is the best fit because its model card explicitly says it detects repeatable interest points and provides descriptors for image matching and homography estimation.\n\nANSWER: magic-leap-community/superpoint"
+  },
+  "2f74113abaf2379398750a82046d0790089f8dfb2155cbc14e92adf10c5613ba": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1614,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 72,
+    "seconds": 1.0658631660044193,
+    "text": "The best match is a model explicitly fine-tuned for meeting summarization in English: it was trained on the AMI Meeting Corpus plus other dialogue/summarization datasets, and it is a standard summarization checkpoint with an Apache-2.0 license.\n\nANSWER: knkarthick/MEETING_SUMMARY"
+  },
+  "332bb296288dfff6bf2e8f3952422ebccac954f3011d39e8f3e863245d8580b7": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2730,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 59,
+    "seconds": 0.9533709589159116,
+    "text": "The best match is the invoice-specific document QA model, which is fine-tuned for question answering on invoices and other documents. It directly fits the use case of asking a question like “what is the total?” from an invoice image.\n\nANSWER: impira/layoutlm-invoices"
+  },
+  "341094ad228da82da3f14e5b331d0348f49c403036d19b8af2ec1345aa0919a9": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2399,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 69,
+    "seconds": 1.0059238749090582,
+    "text": "The best match is the exact requested model from nomic-ai: it is named **nomic-ai/nomic-embed-text-v1.5**, with task **sentence-similarity**, Apache-2.0 license, and English language support.  \nANSWER: nomic-ai/nomic-embed-text-v1.5"
+  },
+  "36fa9e8ab029d9d62cb80725d278ed9ef88b5392a1c42179ee5ccac61519d33d": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2836,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 186,
+    "seconds": 1.774347750004381,
+    "text": "The query asks for a video question answering model with Apache-2.0 license and at most 10 million parameters. Among the candidates, **Kwai-Keye/Keye-VL-1_5-8B** is the only Apache-2.0 model explicitly built for video understanding/video-text-to-text, but it has 8.7B parameters, far above the size limit. **HuggingFaceTB/SmolVLM2-500M-Video-Instruct** is much smaller and Apache-2.0, and its card says it can handle video Q&A, but its task is listed as image-text-to-text rather than video-text-to-text. Since no candidate perfectly matches all constraints, the closest fit is the compact video-capable Apache-2.0 model.\n\nANSWER: HuggingFaceTB/SmolVLM2-500M-Video-Instruct"
+  },
+  "38253699e527d16c4611dc62c102f2b91c578cab3684099ecd7592f3f8866f5b": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1810,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 89,
+    "seconds": 1.0713275000452995,
+    "text": "The requested checkpoint is a tiny random BERT test model. Among the candidates, the closest test/random checkpoint is **valhalla/gpt-neo-random-tiny**, but it is for GPT-Neo rather than BERT, so it is not an exact match. Still, it is the only clearly testing-oriented random checkpoint in the सूची of candidates.\n\nANSWER: valhalla/gpt-neo-random-tiny"
+  },
+  "3b2bc392ee8e9dbf56d4dca3139a6812c197ac1058392ebc68cf324f5ad9cb89": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2296,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 104,
+    "seconds": 1.4984082910232246,
+    "text": "No candidate satisfies both constraints: English reranker, under 25M parameters, and Apache-2.0 license. The closest match by task and language is a reranker model, but all English/multilingual candidates shown are far above 25M parameters and/or use non-Apache licenses. I’ll pick the smallest English-relevant reranker candidate only as the nearest fit, though it still misses the constraints.\n\nANSWER: jinaai/jina-reranker-v2-base-multilingual"
+  },
+  "3d7dc5e045724a6e22fd393c397a76bdb2ed1a2985255c9cbb7a2263f8344dcd": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1887,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 94,
+    "seconds": 1.4343264159979299,
+    "text": "The query asks for an Apache-2.0 image classifier with 5M parameters or less. All listed candidates are Apache-2.0 image classifiers, but none meet the parameter constraint: the smallest is 22.1M parameters. So I’m choosing the closest match by license and task, even though it exceeds the size limit.\n\nANSWER: timm/vit_small_patch16_224.augreg_in21k_ft_in1k"
+  },
+  "3f7a9b93c2198ed2af6560bff268cf7160725a1c75f3c76a574845cc19f218fc": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1719,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 70,
+    "seconds": 0.8583612500224262,
+    "text": "The task is extractive question answering: reading a paragraph and pointing to the exact words that answer a question. Among the candidates, **tau/splinter-base** is explicitly intended for “few-shot extractive QA” and is a question-answering model, making it the best match.  \nANSWER: tau/splinter-base"
+  },
+  "40e930fbca4c0936fffceb1a0bbca735ffcf2cf08d7a2bd84c18d3a01b4852e2": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2637,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 77,
+    "seconds": 1.2827850000467151,
+    "text": "The best match is **autogluon/mitra-regressor-2**: it is a **tabular-regression** model, has an **Apache-2.0** license, and its size is **76.7M parameters**, which stays under the 77M maximum.\n\nANSWER: autogluon/mitra-regressor-2"
+  },
+  "439f7944dc9063294ca417b20007ea6f8e51fdd6a692d02d91a06c3fe9795aa9": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1526,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 104,
+    "seconds": 1.4367119170492515,
+    "text": "For Japanese speech transcription with an Apache-2.0 license, **jonatasgrosman/wav2vec2-large-xlsr-53-japanese** is the best match among the candidates because it is an automatic-speech-recognition model, supports Japanese (`Languages: ja`), and is licensed Apache-2.0. It is also explicitly fine-tuned for Japanese ASR.\n\nANSWER: jonatasgrosman/wav2vec2-large-xlsr-53-japanese"
+  },
+  "46462ec552eb4431a914740b851b0ccb7a4926489b449235fe27e2a0a1f72ec5": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1699,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 66,
+    "seconds": 0.9397632500622422,
+    "text": "The best match is the Japanese ASR model with an Apache-2.0 license and Japanese language support. Among the candidates, it is explicitly fine-tuned for Japanese speech recognition and satisfies the license constraint.\n\nANSWER: jonatasgrosman/wav2vec2-large-xlsr-53-japanese"
+  },
+  "46c92cb4d8bde4b9b9c1699704f3087dc3db0b076e49e3fae1ec57f55f824397": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2647,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 87,
+    "seconds": 1.1671652909135446,
+    "text": "The closest match among the candidates is a bidirectional encoder model, but none of the listed models is the specific MS MARCO MiniLM L6 v2 cross-encoder. The best fit for a cross-encoder/reranking use case is the multilingual encoder that explicitly mentions retrieval and reranking in its description.\n\nANSWER: LiquidAI/LFM2.5-Encoder-230M"
+  },
+  "470c7bd790360f32dc58a4f79175055d433f05df65785ab7b6cd0c3c20d5c3d3": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2855,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 100,
+    "seconds": 1.0753987919306383,
+    "text": "The best match is **Kwai-Keye/Keye-VL-1_5-8B** because it is the only candidate explicitly focused on video understanding and is Apache-2.0 licensed. However, it does not meet the “at most 10 million parameters” constraint: it has 8.7B parameters, so none of the candidates fully satisfy all requirements.\nANSWER: Kwai-Keye/Keye-VL-1_5-8B"
+  },
+  "475259e33ca1f7ba70d3bfd5c161b55da7e868eb8443884f332fbaacd962bc8b": {
+    "cached_input_tokens": 0,
+    "input_tokens": 3045,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 119,
+    "seconds": 1.4884135000174865,
+    "text": "The query asks for an Apache-2.0 Japanese document question answering model. None of the candidates is explicitly a document QA model; the closest match is the Japanese Apache-2.0 model that can be used for language understanding/generation, though it is not specialized for QA. Among the candidates, **pfnet/plamo-embedding-1b** is the only Apache-2.0 Japanese model, but it is an embedding model rather than a QA generator, so it is only the closest fit available.\n\nANSWER: pfnet/plamo-embedding-1b"
+  },
+  "476f5f62aad75efa92d6e47236162fe023039fdcb2242858201ed360b287ee0e": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2419,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 95,
+    "seconds": 1.1562451659701765,
+    "text": "The best match is **depth-anything/DA3-SMALL** because it is an Apache-2.0 depth-estimation model, and its 34.3M parameters make it the closest candidate to your “at most 30M params” constraint. It is also explicitly for monocular depth/relative depth, which fits the task well, though it slightly exceeds the parameter limit.\n\nANSWER: depth-anything/DA3-SMALL"
+  },
+  "488d73ee009591a73efb5a8942742bfce70aaff7dfb4217528ad91b351aeac22": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2678,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 80,
+    "seconds": 1.0387198750395328,
+    "text": "The candidate `nomic-ai/nomic-embed-text-v1.5` exactly matches the requested model name (“Nomic Embed Text version 1.5” from nomic-ai). It is a sentence-similarity / embedding model with the expected Apache-2.0 license and English language support.\n\nANSWER: nomic-ai/nomic-embed-text-v1.5"
+  },
+  "49bf50ec09a9a8b6ddbbcf69731ed9560787d9edb3ac2861d830127ee75833e5": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2014,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 95,
+    "seconds": 1.523160208016634,
+    "text": "The query asks for the Google T5 Small checkpoint. Among the candidates, the closest match is **autogluon/chronos-2-small** because its model card explicitly says it is the “small” variant and it is tagged **t5**, but it is actually a time-series forecasting model rather than the original Google T5 checkpoint. Still, it is the nearest available candidate.\n\nANSWER: autogluon/chronos-2-small"
+  },
+  "4a6823cd30e4040dd8d685707cd83ccaa1e96e1bd2d4decd9c0a19294160bb09": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2454,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 66,
+    "seconds": 1.0405904579674825,
+    "text": "None of the candidates is actually a speech-enhancement or denoising model for cleaning noisy recordings. The closest match is an automatic speech recognition model for English audio, which can transcribe speech but not clean the recording itself.  \nANSWER: distil-whisper/distil-small.en"
+  },
+  "4ea70b632925d899be8e900cf3309e79f028d108c2f10161447ed72423eaeaf3": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2674,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 76,
+    "seconds": 1.3059198750415817,
+    "text": "The best match for “the original Kokoro 82M from hexgrad” is the Hugging Face model **hexgrad/Kokoro-82M**. It is explicitly the Kokoro open-weight TTS model with 82 million parameters and matches the requested author/source.\n\nANSWER: hexgrad/Kokoro-82M"
+  },
+  "4fd051ced6963fb72383c7cf369489c3fade93102462833ec34251de05e959b2": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2111,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 76,
+    "seconds": 1.2452837079763412,
+    "text": "The query asks for the tiny Grounding DINO release from IDEA Research, and the candidate that exactly matches that model ID, task, and provider is the official tiny checkpoint from IDEA Research. It is also the smaller variant with 172.3M parameters and an Apache-2.0 license.\n\nANSWER: IDEA-Research/grounding-dino-tiny"
+  },
+  "545ae1980b30459608d4f923b2c2b651c3af9dea06a2fb93db4c5d659b540a63": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2438,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 53,
+    "seconds": 0.9312403750373051,
+    "text": "The best match is the only candidate explicitly for **table-question-answering** and it also has **license: mit** and **Languages: en**, which aligns with the query.\n\nANSWER: microsoft/tapex-base-finetuned-wikisql"
+  },
+  "546bf39e8cc4c6c79ac15e5b4e47431d18dfa9dee1bc092b52d8699d6ef71d99": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1986,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 99,
+    "seconds": 1.248283207998611,
+    "text": "The user wants repeatable corners and local descriptors for matching two photos, which is closest to an image feature extraction model. Among the candidates, **gberton/MegaLoc** is the best fit because it is explicitly an **image-feature-extraction** model for **visual place recognition / image retrieval**, while the other candidates are for TTS, object detection, or generic feature backbones without the same matching/retrieval focus.\n\nANSWER: gberton/MegaLoc"
+  },
+  "550599a8334b4972d6207413b4fd74a7ca0f8182fb243d8a2e4653d0e354625d": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2516,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 80,
+    "seconds": 1.0306700830115005,
+    "text": "The candidate that exactly matches your query is the DistilBERT SQuAD question-answering checkpoint for cased English text. It is explicitly fine-tuned on SQuAD v1.1, tagged for question-answering, uses the Transformers library, and has the exact model id you named.\n\nANSWER: distilbert/distilbert-base-cased-distilled-squad"
+  },
+  "5726c7cd8cdcd84d3ed7d2e45ba7c469516f6fe172914c176c79938f82282179": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2517,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 126,
+    "seconds": 1.224589499994181,
+    "text": "The query asks for an Apache-2.0 video question answering model with at most 10 million parameters. Among the candidates, only **HuggingFaceTB/SmolVLM2-500M-Video-Instruct** matches the Apache-2.0 license and video QA-style use, but it has **507.5M** parameters, so it exceeds the size constraint. Since no candidate is both Apache-2.0 and under 10M parameters, this is the closest match available.\n\nANSWER: HuggingFaceTB/SmolVLM2-500M-Video-Instruct"
+  },
+  "584d2293837f6f74266bf30757dcd29b11851ae89df8813bf4c151008f79478e": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2520,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 73,
+    "seconds": 1.8637623339891434,
+    "text": "The best match is the exact model the user named: it is a question-answering model fine-tuned on SQuAD v1.1, in English, under Apache-2.0. The ONNX conversion candidate is related but is not the same checkpoint.\n\nANSWER: distilbert/distilbert-base-cased-distilled-squad"
+  },
+  "5ae96d1fc6372c2ca36b18aae94eddb86e5d18635cfc3741f6cd49fc18356c96": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2497,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 127,
+    "seconds": 1.2474815829191357,
+    "text": "The best match among the candidates is **MoritzLaurer/deberta-v3-xsmall-zeroshot-v1.1-all-33**: it is explicitly a zero-shot-classification model, built for efficient zero-shot use, and has only 70.8M parameters, which is the smallest option listed. However, it does **not** satisfy the “2M parameters or fewer” constraint, since none of the candidates are that small. So this is the closest available match.\n\nANSWER: MoritzLaurer/deberta-v3-xsmall-zeroshot-v1.1-all-33"
+  },
+  "5b4ac93d3aa738a527a1a7ba4e5231b8cae0f52dd80b2eb0c64aafd5daf03371": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2822,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 119,
+    "seconds": 1.2532963750418276,
+    "text": "The query asks for **unsloth/Meta-Llama-3.1-8B-Instruct-bnb-4bit**, which is a specific 4-bit quantized Llama 3.1 8B Instruct model. None of the candidates match that exact model id or quantization; the closest match is the same base family and size, **Meta-Llama-3.1-8B-Instruct**, in a text-generation model.\n\nANSWER: mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated"
+  },
+  "5e5de0b6c282a79a11e3402a442b5aed47ac47e79c5cd28413eac82ca3addee3": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2766,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 94,
+    "seconds": 1.0867337089730427,
+    "text": "The closest official match in the candidates is **Qwen/Qwen3.8-27B**, but it is not the requested Qwen2.5 0.5B Instruct release. Among the provided options, it is the only official Qwen release from the Qwen repository, and there is no Qwen2.5 0.5B Instruct candidate listed.\n\nANSWER: Qwen/Qwen3.8-27B"
+  },
+  "6121e1011879574474afc40e3de906cf7b1471fb37f8a37a4476b7e950389730": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2302,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 83,
+    "seconds": 1.3315522080520168,
+    "text": "The task is object detection (“draw boxes around those objects”), and among the candidates the only dedicated object-detection model is a fine-tuned YOLOS model. It’s specialized for fashion items, so it’s not a general object detector, but it’s still the closest match to the requested box-drawing task.\n\nANSWER: valentinafevu/yolos-fashionpedia"
+  },
+  "61f744ee74dcc0f750a4c02ed591f50d3574a360ad25b8819170e71bbbe29334": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2095,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 89,
+    "seconds": 1.235305792069994,
+    "text": "The closest match is **JacobLinCool/MP-SENet-DNS** because it is explicitly an **audio-to-audio** model for **speech-enhancement/denoising** and it has a **MIT** license. None of the candidates advertise a **BSD 3-Clause** license, and this is the only candidate aligned with audio enhancement.  \nANSWER: JacobLinCool/MP-SENet-DNS"
+  },
+  "6249ce86acfc736b4a3f480553af58616e5ab6faff73c7b20d564c99f85b7b33": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2624,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 112,
+    "seconds": 1.5908124999841675,
+    "text": "The exact repo you requested, `mlx-community/Llama-3.2-1B-Instruct-4bit`, is not among the candidates. The closest match in the provided list is `hfl/llama-3-chinese-8b-instruct-v3`, since it is also a Llama 3 instruction model, but it is not the exact repository and does not match the 1B 4-bit MLX constraint.\n\nANSWER: hfl/llama-3-chinese-8b-instruct-v3"
+  },
+  "6527c56226eab55581e5eabc8c93cd2dd9d77ca2a0d82473c12762eead1ba474": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2293,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 86,
+    "seconds": 1.2920541659696028,
+    "text": "The closest match in the candidates is the small DINO-family checkpoint from Meta/Facebook, but the list does not include an actual original DINOv2 small checkpoint. The best available small model here is the DINOv3 small checkpoint from Meta, which is the nearest size/family match among the retrieved models.\n\nANSWER: timm/vit_small_patch16_dinov3.lvd1689m"
+  },
+  "65f8c24fb2c585ce5defe35dbf37aa6482204bbbda9e2c6c7f74a568583d1025": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1789,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 85,
+    "seconds": 1.1291862500365824,
+    "text": "The best match is an Apache-2.0 voice activity detection model from the candidates. The only one that fits the license requirement is the React Native ExecuTorch FSMN VAD; however, the retrieved card does not list Finnish among its languages, so it is only the closest available match.\n\nANSWER: software-mansion/react-native-executorch-fsmn-vad"
+  },
+  "68bc64d05e8a001d45eeb1dd2dae588be2dc06eb4cf21ab2370365a64b271987": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2054,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 104,
+    "seconds": 1.390167084056884,
+    "text": "The task is named entity recognition with token spans for people and organizations. Among the candidates, **Davlan/xlm-roberta-base-ner-hrl** is a strong match because it is a token-classification NER model that predicts **PER** and **ORG** entities, and it supports multiple languages including English and several others. It’s also the smaller of the two Davlan options, making it a practical choice.\n\nANSWER: Davlan/xlm-roberta-base-ner-hrl"
+  },
+  "68ca8c30cdac88b11c3ff5f08b9bd962aa621b0d7dd7c4f0742fe106918304f0": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1824,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 108,
+    "seconds": 1.2481903330190107,
+    "text": "The user wants a cross-encoder reranker that scores a query and candidate passages together to reorder them. Among the candidates, **cross-encoder/ms-marco-MiniLM-L12-v2** is a strong match: it is explicitly trained for the MS Marco Passage Ranking task, is designed for information retrieval reranking, and has the best balance of quality and efficiency among the listed English Apache-licensed options.\n\nANSWER: cross-encoder/ms-marco-MiniLM-L12-v2"
+  },
+  "6ecebdc2c4e71fcc0fa7bbac7275fee0a0cd257f7e8806242577658f385e2681": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2375,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 108,
+    "seconds": 1.3047113750362769,
+    "text": "The best match is an Apache-2.0 image classifier with the smallest parameter count among the candidates. `sail/poolformer_s12` is Apache-2.0 and is an image-classification model, though it has 11.9M parameters, so it does not meet the 5M-or-less constraint; the other Apache-2.0 candidates are even larger or have unknown parameters. So this is the closest fit, but not an exact match.\n\nANSWER: sail/poolformer_s12"
+  },
+  "70baafbfc56fc597e0dc5ad2130d0e1ed4878de26673e858e220493654b88489": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1663,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 129,
+    "seconds": 1.836685834103264,
+    "text": "The query asks for **bartowski/Meta-Llama-3.1-8B-Instruct-GGUF specifically**, but that exact model is **not among the candidates**. The closest match by base model and size is **mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated** (8B, Meta-Llama-3.1-8B-Instruct-derived), though it is not the GGUF bartowski repo.\n\nANSWER: mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated"
+  },
+  "73ad114a22761d1c1db1385c0565fba6221a727ecaaee2a75274b543292db7d7": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1762,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 61,
+    "seconds": 1.0519709580112249,
+    "text": "The best match is a model specifically trained for table structure recognition, which is what you need to identify rows and columns in a table image. The model card explicitly says it can detect the structure “like rows, columns” in tables.\n\nANSWER: microsoft/table-transformer-structure-recognition"
+  },
+  "7530fa250c47bf15e38fb6bf3ac6b8c11f7cec2ef654e318a291803116bb9eb9": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2351,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 85,
+    "seconds": 1.784878124948591,
+    "text": "The requested model id is BAAI/bge-base-en-v1.5, but it is not among the candidates. The closest match is the candidate from the same BGE family and intended for feature extraction/retrieval: **hooman650/bge-m3-onnx-o4**.\n\nANSWER: hooman650/bge-m3-onnx-o4"
+  },
+  "760ce96a0df356a63b2934f3f4ba79595fcda396819b0c564fddcc00d2e397ee": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2111,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 74,
+    "seconds": 1.150762457982637,
+    "text": "The query asks for **CLIPSeg RD64 refined by CIDAS**, which exactly matches the model card for the refined CLIPSeg segmentation model. It is an image-segmentation model on the Hugging Face Hub, and the candidate explicitly says it is the refined RD64 version.\n\nANSWER: CIDAS/clipseg-rd64-refined"
+  },
+  "789b35707c34cf54037bf550cdf684d2ed2c26633096c96ebd1a71c70bf7f75e": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2354,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 77,
+    "seconds": 1.7714657919714227,
+    "text": "The closest match to the requested model is the English feature-extraction embedding model **BAAI/bge-base-en-v1.5**. It matches the exact model ID you asked for and is listed with the same task, English language support, MIT license, and 109.5M parameters.\n\nANSWER: BAAI/bge-base-en-v1.5"
+  },
+  "7ad9fe2d93a2598e28d3d6b803d7e74f833a0236d85b874f22fb38d333fdfb30": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1936,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 97,
+    "seconds": 1.3989166249521077,
+    "text": "The query asks for a reranker that scores each query-passage pair to reorder a candidate list. The best match is a dedicated text-ranking cross-encoder reranker, and among the candidates the French model is the only one explicitly designed for passage reranking in a non-English setting. It also matches the described use case of scoring query-passage pairs and sorting by relevance.\n\nANSWER: antoinelouis/crossencoder-distilcamembert-mmarcoFR"
+  },
+  "7db02dc6a59b679b50b97eac5486bd44dcaed91d17e394713b6a2f84f5aaa53b": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2725,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 95,
+    "seconds": 1.1827940420480445,
+    "text": "The query asks for **BAAI/bge-base-en-v1.5**, but none of the candidates match that embedding model or its text-embedding task. The closest candidate available is **macwiatrak/bacformer-large-masked-MAG**, since it is a pretrained transformer model on Hugging Face, though it is for bacterial genomics fill-mask rather than English embeddings.\n\nANSWER: macwiatrak/bacformer-large-masked-MAG"
+  },
+  "7e6f3bb864628d64bde8627c85eedec127cd268b2ca3738e6e798a41cd984569": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2635,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 91,
+    "seconds": 1.0647121249930933,
+    "text": "The best match is a tabular-regression model under Apache-2.0 with parameters at or below 77M. **autogluon/mitra-regressor-2** fits exactly: it is tagged tabular-regression, has Apache-2.0 license, and is listed at **76.7M parameters**, which stays within the limit.\n\nANSWER: autogluon/mitra-regressor-2"
+  },
+  "7f313c2e4057a0e0d00f4ed6f4c91e478430464ac656523a459acdda01269c65": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1752,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 79,
+    "seconds": 1.0430082919774577,
+    "text": "The best match is **Helsinki-NLP/opus-mt-fr-en** because it is a French→English translation model, which fits the requested language pair. However, the retrieved license is **apache-2.0**, not MIT, so this is the closest available candidate rather than an exact license match.\n\nANSWER: Helsinki-NLP/opus-mt-fr-en"
+  },
+  "8079675b85554ebb880cae83172416c45fcfb44b45be9de348a8e5b4c163a786": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1083,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 82,
+    "seconds": 1.1688988340320066,
+    "text": "The query asks for a Helsinki NLP OPUS MT Dutch-to-English checkpoint. Among the candidates, **Helsinki-NLP/opus-mt-nl-en** is the exact Dutch (`nl`) to English (`en`) translation model, with the OPUS setup described in the model card excerpt.\n\nANSWER: Helsinki-NLP/opus-mt-nl-en"
+  },
+  "817904916ffe5c275a1d03c9e7e1bf50c8af8cc22828e3b0d1f7df774786be00": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1994,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 61,
+    "seconds": 1.0834530000574887,
+    "text": "The candidate matches exactly what you asked for: **kha-white/manga-ocr-base**. It is an image-to-text OCR model for Japanese text, focused on manga, uses Transformers, and is licensed Apache-2.0.\n\nANSWER: kha-white/manga-ocr-base"
+  },
+  "82f14a0ab3581d68f57ff417fd90885187bee24cad56b17678b916b4aa4fb2ef": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2697,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 103,
+    "seconds": 1.4735709170345217,
+    "text": "The best match that satisfies English extractive question answering is the smallest candidate with the right task and language, but it does **not** meet the 70M parameter limit or Apache-2.0 license requirement. Among the candidates, **deepset/roberta-base-squad2** is the closest fit in functionality and is the most compact available option, at 124.1M parameters.\n\nANSWER: deepset/roberta-base-squad2"
+  },
+  "83c42536b10eff6a31ec44e0c2bb8a0461b145f2717e201e552b28d18c3ae72d": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1214,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 64,
+    "seconds": 0.9984777909703553,
+    "text": "For a short written summary of a meeting transcript, the best match is the model explicitly fine-tuned on meeting and dialogue summarization data, and it supports English. It is also Apache-2.0 licensed.\n\nANSWER: knkarthick/MEETING_SUMMARY"
+  },
+  "857cb98a3ab07036cdcf36047e1782de292cd69b698a34b3c485aae6d4efcf02": {
+    "cached_input_tokens": 0,
+    "input_tokens": 3208,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 154,
+    "seconds": 2.058170875068754,
+    "text": "The query asks for an Apache-2.0 visual features model with at most 25M parameters. Among the candidates, the only Apache-2.0 vision-language models are far above 25M parameters: `stepfun-ai/Step-3.7-Flash` is 201.4B and `openbmb/MiniCPM-V-4` is 4.1B. The retrieval/embedding candidates are also much larger or lack Apache-2.0. So none match the size constraint well; the closest Apache-2.0 visual model is `openbmb/MiniCPM-V-4`, though it is not within the parameter limit.\n\nANSWER: openbmb/MiniCPM-V-4"
+  },
+  "85fe6a1297d75255db46dad5908af45ca1e6b959374bf1b20d110c93694ae569": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1949,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 86,
+    "seconds": 1.3862572909565642,
+    "text": "The closest match is an Apache-2.0 voice-activity-detection model, but none of the candidates explicitly list Finnish as a supported language. The best fit is the Korean VAD/turn-detection model because it matches the task and license, though its listed language is Korean rather than Finnish.\n\nANSWER: videosdk-live/Namo-Turn-Detector-v1-Korean"
+  },
+  "860bfd4e06239027bafe005ee6d17d8803c7d21c1bb090decdb1fdbdd8512e81": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2716,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 80,
+    "seconds": 1.283229500055313,
+    "text": "The query asks for a zero-shot text classifier with 2M parameters or fewer. None of the candidates meet that size constraint; the smallest listed model still has 70.8M parameters. The closest match is the smallest zero-shot classifier available among the candidates.\n\nANSWER: MoritzLaurer/deberta-v3-xsmall-zeroshot-v1.1-all-33"
+  },
+  "8641168c63b891aaabea7d17fabdcdb886059127bc88a80ef8742e3cbdf6a3af": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1557,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 96,
+    "seconds": 1.5607863339828327,
+    "text": "The task is to read a paragraph and point to the exact words that answer a question, which is an extractive QA-style problem. None of the candidates is explicitly a question-answering or span-extraction model, but **openai-community/gpt2** is the closest general language model among the options. The others are for keyword extraction or summarization, which are less suitable for selecting exact answer spans from text.\n\nANSWER: openai-community/gpt2"
+  },
+  "8785980c7dd930b5ec30ecbc677cd829298ab6a59837302ff203ccc6832d3af7": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2156,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 107,
+    "seconds": 1.1817612500162795,
+    "text": "The best match is a summarization model in English with Apache-2.0, but none of the candidates meet the “at most 70M parameters” constraint. Among the available options, `sshleifer/distilbart-cnn-12-6` is the closest fit because it is English, summarization, and Apache-2.0, even though its parameter count is not provided and it is likely above the size limit.\n\nANSWER: sshleifer/distilbart-cnn-12-6"
+  },
+  "8d30bfcc4f8c86f1598cbdc624cdb1727705db093dcf355b94db107b3d716921": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2820,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 101,
+    "seconds": 1.1721686669625342,
+    "text": "The best match is the English embedding model with Apache-2.0 license and the right size constraint: **ibm-granite/granite-embedding-30m-english**. It is a sentence-similarity/embedding model, supports English, is licensed Apache 2.0, and has 30.3M parameters, which is essentially at the 30M target.\n\nANSWER: ibm-granite/granite-embedding-30m-english"
+  },
+  "8e7a8ffd2a42537ea55638fe1c312ae85c4eac2b1d90e2413d44119dd957d8cb": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2262,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 121,
+    "seconds": 1.3668770000804216,
+    "text": "The task is to return pixels for an object described by text, which is a referring expression segmentation problem. None of the candidates is an exact match for that; the closest is a segmentation model, but the listed segmentation models are for clothes/fashion classes rather than arbitrary text-described objects. Among the candidates, **nvidia/NVIDIA-Nemotron-Parse-v1.1** is the closest because it provides spatial grounding and bounding boxes from image-text input, though it is document-focused rather than pixel segmentation.\n\nANSWER: nvidia/NVIDIA-Nemotron-Parse-v1.1"
+  },
+  "8f71340158bae6a031262bf536dd46dc8e2a9c547a7c5a5db63dc7bfac07dd04": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2523,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 41,
+    "seconds": 1.0762318329652771,
+    "text": "The original Kokoro 82M from hexgrad is explicitly listed among the candidates, and it matches the requested model name exactly.  \nANSWER: hexgrad/Kokoro-82M"
+  },
+  "939dbfdce20787296146411e7ace0de0f58970b734b48fdf8d5059d33f71c17c": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2110,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 83,
+    "seconds": 1.096917749964632,
+    "text": "The user asked for the tiny Grounding DINO release from IDEA Research. The best exact match is **IDEA-Research/grounding-dino-tiny**, which is the tiny variant from IDEA-Research and is explicitly described as the Grounding DINO model with the Swin-Tiny backbone.\n\nANSWER: IDEA-Research/grounding-dino-tiny"
+  },
+  "93f863247d7e530baa8745bcddde03add320901ecf3339f42ff6e782bfff044f": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2633,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 116,
+    "seconds": 1.5951364589855075,
+    "text": "The query asks for the exact **TheBloke/Llama-2-7B-Chat-GGUF** repo, but that repo is not among the provided candidates. The closest match here is a Llama-2-family chat model with the same 7B scale and chat/instruct tuning: **codellama/CodeLlama-7b-Instruct-hf**. It is still not the exact GGUF repo, but it is the nearest available candidate.\n\nANSWER: codellama/CodeLlama-7b-Instruct-hf"
+  },
+  "9480ff5c9cc72c706268f3d40f181789df492c33beb7e315d0367850471581ee": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2032,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 96,
+    "seconds": 1.107859915937297,
+    "text": "The best match is an Apache-2.0 time series forecasting model under the 10M parameter limit. Among the candidates, `ibm-granite/granite-timeseries-ttm-r2` is Apache-2.0 and has only 805.3K parameters, which clearly satisfies the size constraint and is directly built for time-series forecasting.  \nANSWER: ibm-granite/granite-timeseries-ttm-r2"
+  },
+  "976195625da8ee7ec3acbb3420506a13098eeac438c6eeb902b13a3f9726dd4b": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1823,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 71,
+    "seconds": 1.4145733750192448,
+    "text": "The task is to score financial headlines as positive, neutral, or negative, and the best direct match is the original FinBERT model fine-tuned for financial sentiment on Financial PhraseBank. It explicitly returns the three labels positive, negative, and neutral and is designed for financial text sentiment classification.\n\nANSWER: ProsusAI/finbert"
+  },
+  "98f2fa386fda5823e6d77aa35dda197f9524370f3c1332ff230976a30500f856": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2509,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 133,
+    "seconds": 1.7166227500420064,
+    "text": "The request is for text-guided pixel/object localization, so the closest match among the candidates is an OCR/grounding model rather than a captioning or generic detection model. **nvidia/NVIDIA-Nemotron-Parse-2.0** is specifically described as producing structured annotations with **layout classes, bounding boxes, and spatial annotations** from a document image and task prompt, which best fits “give the pixels belonging to an object that I describe with text.” It’s not a perfect general referring-segmentation model, but it is the best match available.\n\nANSWER: nvidia/NVIDIA-Nemotron-Parse-2.0"
+  },
+  "9df2c4bb893fa0033d20cff23458476765df7a6d6f4f1902a85f563028537b63": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1978,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 90,
+    "seconds": 1.5003243749961257,
+    "text": "For scoring financial headlines as positive, neutral, or negative, the best match is a model explicitly fine-tuned for financial sentiment with those three labels. Among the candidates, **ProsusAI/finbert** is a strong fit: it is a financial-text sentiment model, fine-tuned on Financial PhraseBank, and its card states it outputs **positive, negative, or neutral**.\n\nANSWER: ProsusAI/finbert"
+  },
+  "a2400d8b197a87840c0fce0687dfa63ae1bca60cbc0c9c6efcad3f4c69db7c02": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2789,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 66,
+    "seconds": 1.0022591670276597,
+    "text": "The task is document question answering on invoices, and the candidate explicitly fine-tunes LayoutLM for question answering on invoices and other documents. It matches the invoice-image QA use case best among the options, with an English language tag and the correct document-question-answering task.\n\nANSWER: impira/layoutlm-invoices"
+  },
+  "a46eef101202ddeb9d10b87de47d872f04db759fe23c74ac0d52e09125115e5f": {
+    "cached_input_tokens": 0,
+    "input_tokens": 3334,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 101,
+    "seconds": 1.5609787499997765,
+    "text": "The exact requested model, **Qwen/Qwen2.5-7B-Instruct-AWQ**, is not present in the candidates. The closest match is the base model **Qwen/Qwen2.5-7B-Instruct**, which matches the architecture and instruction-tuned 7B Qwen2.5 model, but it is not the AWQ-quantized variant you asked for.\n\nANSWER: Qwen/Qwen2.5-7B-Instruct"
+  },
+  "a6e74534395b80c262b521935b4f7c0d2237db4bec8898283192f5554d43ec0e": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1709,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 61,
+    "seconds": 1.140310375019908,
+    "text": "The checkpoint you want is the Microsoft Table Transformer model fine-tuned for table structure recognition. Among the candidates, the exact repo matching that description is the base structure-recognition checkpoint, not the v1.1 all-dataset variant.\n\nANSWER: microsoft/table-transformer-structure-recognition"
+  },
+  "a7e3afa5911f8969f27fb004cc23aef14bacb6d6f3291f107209ae7470852fdb": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2939,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 95,
+    "seconds": 1.0783203330356628,
+    "text": "The candidates do not include the exact model you asked for, `Qwen/Qwen2.5-7B-Instruct-AWQ`. The closest match is a Qwen quantized instruct-style model, but it is not the exact Qwen2.5-7B-Instruct-AWQ checkpoint nor the same AWQ quantization format.\n\nANSWER: RedHatAI/Qwen3.5-9B-quantized.w4a16"
+  },
+  "a842b30875b8fb105618b4fc115072351550a6417d40c129e1e231c0ee32381a": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2344,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 115,
+    "seconds": 1.4248015829361975,
+    "text": "The query asks for a Japanese document question answering model with an Apache-2.0 license. Among the candidates, **impira/layoutlm-document-qa** is the only one that is actually for **document-question-answering**, but it is **English-only** and licensed **MIT**, so it does not satisfy the Japanese or Apache-2.0 constraints. The other candidates are standard English extractive QA models, not document QA. So this is the closest available match, though not an exact fit.\n\nANSWER: impira/layoutlm-document-qa"
+  },
+  "a9595b6c8f71a35a782bba8d0d40915f558bb6fbb0cdd28ca899c948161b6391": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2480,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 63,
+    "seconds": 1.0044172500493005,
+    "text": "The best match is a document question-answering model fine-tuned on DocVQA and SQuAD2.0, which fits answering questions from invoice images like “what is the total?” more directly than the more general vision-language models listed.\n\nANSWER: impira/layoutlm-document-qa"
+  },
+  "ab9c5eba8f5116107384a900b8bd48b6912fef54c3c32946d6a03d5559c2ad14": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1872,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 77,
+    "seconds": 1.0570606250548735,
+    "text": "The requested checkpoint is a tiny random BERT test model, and none of the provided candidates match that purpose. The closest BERT-style checkpoint among the options is the converted Google BERT variant `gaunernst/bert-mini-uncased`, but it is not the same HF internal testing checkpoint.\n\nANSWER: gaunernst/bert-mini-uncased"
+  },
+  "ac17cf637c7ee22c55321f1aa6d566661eec9a2ba5d93b7c9295836052862d29": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2486,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 75,
+    "seconds": 3.287284250021912,
+    "text": "The exact repo you requested is present in the candidates and matches the description precisely: it is the OpenAI Whisper large-v3-turbo ASR model with multilingual support, 808.9M parameters, and the same `openai/whisper-large-v3-turbo` model ID.\n\nANSWER: openai/whisper-large-v3-turbo"
+  },
+  "ac4b837cec2c4e45416819488fad11d654567062732ca9c02fdf6a9ed054b7ec": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2801,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 107,
+    "seconds": 1.1638257920276374,
+    "text": "The best match is **deepset/roberta-base-squad2**: it is an English extractive question-answering model, and although it has **124.1M parameters** and is **cc-by-4.0** rather than Apache-2.0, it is the closest candidate because the Apache-2.0 and ≤70M-parameter constraint is not met by any provided model.  \nANSWER: deepset/roberta-base-squad2"
+  },
+  "acd47d99cc87e5efe082fc0f58b59318a9ffe0b0b512bccc50e8f33ea93790dd": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2576,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 85,
+    "seconds": 1.1932032089680433,
+    "text": "The user wants repeatable corners and local descriptors to match two photos, which matches a local feature detector/descriptor model. Among the candidates, **magic-leap-community/superpoint** is the best fit because its card explicitly says it detects interest points repeatable under homographic transformations and provides a descriptor for each point, and it is used for image matching.\n\nANSWER: magic-leap-community/superpoint"
+  },
+  "acee5d66b8caf3368137b4e018da5ea02925b262a71b95f31b40a42b40c3d8c3": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2068,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 80,
+    "seconds": 1.8423579579684883,
+    "text": "The user requested the exact repo `mlx-community/Llama-3.2-1B-Instruct-4bit`, but that model is not among the provided candidates. The closest text-generation candidate is a LLaMA-family model, but it does not match the exact repo or size/instruct/4bit constraints.\nANSWER: yahma/llama-7b-hf"
+  },
+  "af0db5bace921fafbdfebf8bda240a31a929b208752ac08a4b87a026f43e820c": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1937,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 70,
+    "seconds": 1.4136080839671195,
+    "text": "The best match is Microsoft’s Table Transformer checkpoint for table structure recognition, which is exactly the model used for detecting rows/columns and other table structure elements. Among the candidates, the repository that matches the structure recognition checkpoint is the fine-tuned model with the direct repo name below.\n\nANSWER: microsoft/table-transformer-structure-recognition"
+  },
+  "b0115344e143233f949e7139a90cafdf69f552c564ac810272d67c2de45b19a3": {
+    "cached_input_tokens": 0,
+    "input_tokens": 3134,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 98,
+    "seconds": 1.1855497501092032,
+    "text": "The query asks for an Apache-2.0 visual features model with at most 25M parameters, but none of the candidates are anywhere near that size. The closest match by license and visual/multimodal nature is **stepfun-ai/Step-3.7-Flash**, which is Apache-2.0, but it is far above the parameter limit at 201.4B.\n\nANSWER: stepfun-ai/Step-3.7-Flash"
+  },
+  "b1608b41b568559241ed2b3c28571dfa09864fef945e146cf757dc21c63f37d0": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2639,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 105,
+    "seconds": 1.3803463330259547,
+    "text": "The query asks for an unconditional image generator under 5 million parameters, but all candidates are text-to-image models and every parameter count shown is above 5M or unknown. The closest match by being an image generator and the smallest explicitly sized option is **xinsir/controlnet-canny-sdxl-1.0** at 1.3B parameters, though it is a ControlNet rather than unconditional generation.\n\nANSWER: xinsir/controlnet-canny-sdxl-1.0"
+  },
+  "b4ca116c9a43c96f48ec605f58bb92a20e66413105a3d2571aa82029d977a7d4": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1497,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 73,
+    "seconds": 1.3774409170728177,
+    "text": "The best match is **istupakov/silero-vad-onnx** because it is explicitly a **voice-activity-detection** model in **ONNX** format, which fits the need to extract speaking and silence signals from a recording for an ONNX pipeline.\n\nANSWER: istupakov/silero-vad-onnx"
+  },
+  "b75bd224641814c5f7ad2454c0e7edbd8e9996be4cc1762145669146d3bbb845": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2720,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 126,
+    "seconds": 1.248309083050117,
+    "text": "The query asks for the official Qwen2.5 0.5B Instruct release. Among the candidates, **furiosa-ai/Qwen2.5-0.5B-Instruct** is the only one that matches that exact model family and size, and its card explicitly says it is a pre-compiled build of **Qwen/Qwen2.5-0.5B-Instruct**. While it is not the upstream official Hub repo itself, it is the closest match available in the candidates.\n\nANSWER: furiosa-ai/Qwen2.5-0.5B-Instruct"
+  },
+  "b866f7710e0238f41627845b0028ac56755f6196585abf517e5c46204931e15a": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1999,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 89,
+    "seconds": 2.3430124999722466,
+    "text": "The exact requested repo `openai/whisper-large-v3-turbo` is not among the candidates. The closest match is `typhoon-ai/typhoon-whisper-turbo`, which explicitly says it is fine-tuned on the OpenAI Whisper Large v3 Turbo architecture, but it is a Thai ASR model rather than the exact OpenAI repository.\n\nANSWER: typhoon-ai/typhoon-whisper-turbo"
+  },
+  "b90459a9666ca1097b131ec5b81a00287350f7eb6661e65ab9cceab78418d466": {
+    "cached_input_tokens": 0,
+    "input_tokens": 959,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 91,
+    "seconds": 1.0168998329900205,
+    "text": "The request is for a short written summary of a meeting transcript, so a model tuned specifically for meeting summarization is the best fit. Among the candidates, **knkarthick/MEETING_SUMMARY** is explicitly fine-tuned on the AMI Meeting Corpus and other dialogue summarization datasets, and it is English-language summarization with an Apache-2.0 license.\n\nANSWER: knkarthick/MEETING_SUMMARY"
+  },
+  "bbd377b20868e2a080151c783a97a75798b42615c279c23be3acc38dff561eee": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2962,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 119,
+    "seconds": 1.3313527919817716,
+    "text": "The request is for cleaning up noisy speech recordings, which is an audio enhancement / speech enhancement task. None of the candidates are explicitly speech denoising models; the closest available is an audio model that can generate or handle speech/audio. Among the candidates, **moonshotai/Kimi-Audio-7B-Instruct** is the best fit because it is a universal audio foundation model for speech/audio tasks and includes audio understanding/generation capabilities, making it the closest match to working with noisy speech audio.\n\nANSWER: moonshotai/Kimi-Audio-7B-Instruct"
+  },
+  "bc05dd187dff5d2907c1bf2d9492844a9cb89b47512045bdebca913f5ea03933": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2448,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 110,
+    "seconds": 1.2389667499810457,
+    "text": "The query asks for an unconditional image generator under a 5M parameter ceiling. Among the candidates, **akasharidas/ddpm-cifar10-32-dot.in.name** is the only model explicitly tagged **unconditional-image-generation**. Its parameter count is **35.7M**, which exceeds the ceiling, but it is still much closer to the requested task than the text-to-image and image-editing models, which are not unconditional generators.\n\nANSWER: akasharidas/ddpm-cifar10-32-dot.in.name"
+  },
+  "bcc8aec199e17a73c19d0765dd49ae86874db64f889960d02c7fea1014fa8241": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2269,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 84,
+    "seconds": 1.3884090420324355,
+    "text": "The exact repo you asked for, `TheBloke/Llama-2-7B-Chat-GGUF`, is not among the candidates. The closest available match is a LLaMA 7B repo with the same base family and chat-oriented/conversational tagging, though it is not the GGUF chat repo you named.\n\nANSWER: huggyllama/llama-7b"
+  },
+  "bd7caeee07ab203ce43bb801e3809e5e4b4da79d0dec565b954cf07c8a558a3f": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2408,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 82,
+    "seconds": 1.0219365840312093,
+    "text": "The best match for “the original Kokoro 82M from hexgrad” is **hexgrad/Kokoro-82M**. It is the original-looking base model from hexgrad, and the card explicitly says Kokoro is an open-weight TTS model with 82 million parameters, Apache-licensed weights, and English support.\n\nANSWER: hexgrad/Kokoro-82M"
+  },
+  "bffeefd17437ad88aee1ff75b310ee4bada350b39b2bc5aa3448decc03e07991": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1463,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 55,
+    "seconds": 0.936758124968037,
+    "text": "The best match is the Helsinki NLP OPUS Marian translation checkpoint for Dutch to English among the candidates. The only candidate that fits Dutch→English is the Helsinki-NLP model for `nl-en`.\n\nANSWER: Helsinki-NLP/opus-mt-nl-en"
+  },
+  "c01a5fdf5512c7bb276a5eff8676c5aa416cf70d65f1add81c4c5137a187712a": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1585,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 73,
+    "seconds": 0.9775977079989389,
+    "text": "The Microsoft Table Transformer checkpoint for structure recognition is the fine-tuned model named **microsoft/table-transformer-structure-recognition**. The v1.1-all variant is a pre-trained version, but the standard repo that matches “structure recognition checkpoint” is the original structure-recognition model.\n\nANSWER: microsoft/table-transformer-structure-recognition"
+  },
+  "c0b7e32eaf6b50886a73424dddf76c29c6a189d56d472de5276843ae0145d7df": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2497,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 85,
+    "seconds": 1.6768080409383401,
+    "text": "The best match is the only candidate that satisfies the Apache-2.0 license and stays under the 70M parameter limit while being English summarization: **Falconsai/text_summarization**. The other Apache-2.0 option, `knkarthick/MEETING_SUMMARY`, is 406.3M parameters and exceeds the limit.\n\nANSWER: Falconsai/text_summarization"
+  },
+  "c15e558e11e2efd063ec83ab7d303bdd374e9c151514b7912db62a5ea5ec4115": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2684,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 138,
+    "seconds": 1.2146653749514371,
+    "text": "The query asks to show **unsloth/Meta-Llama-3.1-8B-Instruct-bnb-4bit**, which is a Llama 3.1 8B instruction model in 4-bit quantized form. None of the candidates match that exact model or the Unsloth/4-bit quantized variant, but **Magpie-Align/Llama-3-8B-Magpie-Align-v0.3** is the closest available 8B Llama 3 instruct-style chat model among the candidates.\n\nANSWER: Magpie-Align/Llama-3-8B-Magpie-Align-v0.3"
+  },
+  "c39706821ab895e7c72b0aabb863d0bf9002cddfbf227444be668a9afd759f6a": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2446,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 96,
+    "seconds": 1.4427385409362614,
+    "text": "The exact repo you asked for, `TheBloke/Llama-2-7B-Chat-GGUF`, is not among the candidates. The closest match by task and size is the 7B Llama 2 chat model `NousResearch/Llama-2-7b-chat-hf`, but it is not the exact GGUF repo and it is a different publisher.\nANSWER: NousResearch/Llama-2-7b-chat-hf"
+  },
+  "c5136b0c2e3f939aee06a064080bd93e879d8796c0f477fb692581e86f242ec5": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2100,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 64,
+    "seconds": 1.1122098750201985,
+    "text": "The best match is the Table Transformer model trained specifically for table structure recognition; its card says it can be used to detect the structure “like rows, columns” in tables. That directly matches the task of identifying rows and columns in a table image.\n\nANSWER: microsoft/table-transformer-structure-recognition"
+  },
+  "c69119a2847a897f7d1d3caf2a2536490172ef28db215ff4b94aebc89e769907": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2175,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 93,
+    "seconds": 1.0427232920192182,
+    "text": "The best match is **depth-anything/Depth-Anything-V2-Small-hf**: it is a depth-estimation model, has the requested **Apache-2.0** license, and its parameter count is **24.8M**, which is under the 30M limit. It is also a monocular depth estimation model per the card description.\n\nANSWER: depth-anything/Depth-Anything-V2-Small-hf"
+  },
+  "c881d44e12d4f5ed7a55be4bbf16103a142f40a2437f77c3217134f3994c49d6": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2030,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 125,
+    "seconds": 1.7541937089990824,
+    "text": "The task is to draw boxes around named objects in an image, which is an object-detection / grounded visual perception problem. Among the candidates, **IDEA-Research/ChatRex-7B** is the best fit because its model card explicitly says it can handle fine-grained object perception, object detection, and grounded region understanding, and it provides a UPN object proposal component for detection across diverse domains. The fashion and license-plate models are too domain-specific, and the OCR models are for text extraction rather than object localization.\n\nANSWER: IDEA-Research/ChatRex-7B"
+  },
+  "c91932bf6b121b64b7eaff07f442b28795912edc95cb897f22e678f67620277c": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2346,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 91,
+    "seconds": 1.218479249975644,
+    "text": "The request is for the specific HF internal testing checkpoint `hf-internal-testing/tiny-random-bert`, but none of the provided candidates are that test model. The closest match by architecture and intended BERT usage is the small BERT checkpoint `gaunernst/bert-mini-uncased`, which is a BERT-family model and the nearest available option here.\n\nANSWER: gaunernst/bert-mini-uncased"
+  },
+  "cb107230eddd9f5205c8d0265be87e4feac4e65bb6c77613e7f31bf95be82e7d": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2531,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 62,
+    "seconds": 0.8236719589913264,
+    "text": "The best match is **NX-AI/TiRex** because it is explicitly a **pre-trained time series forecasting** model and the model card says it supports **zero-shot forecasting without training on your data**, which matches your request directly.\n\nANSWER: NX-AI/TiRex"
+  },
+  "cb3525993738851c227444ef9974fb9738239908241678f63972faf95432a70a": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1443,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 58,
+    "seconds": 1.0773664590669796,
+    "text": "The best match is the Helsinki NLP OPUS MT Dutch-to-English checkpoint, since the candidate explicitly says it is a translation model with source language `nl` and target language `en`, matching the query exactly.\n\nANSWER: Helsinki-NLP/opus-mt-nl-en"
+  },
+  "ccb5740907af1f6fe09c1238bce4131afc41566fea95090f46011be164975620": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2499,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 76,
+    "seconds": 1.1277015829691663,
+    "text": "The request is for an unconditional image generator under 5 million parameters. None of the candidates meet that size constraint or are unconditional generators; the closest fit by image-generation purpose and smallest listed size is the ControlNet checkpoint, though it is still far above the limit and is not unconditional.  \nANSWER: diffusers/controlnet-depth-sdxl-1.0"
+  },
+  "ce0c81986ad215f1c019afaa65d2aa151f6757e09963ed9493a3a4b051c1287d": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1697,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 94,
+    "seconds": 1.178852624958381,
+    "text": "The best match is a Japanese automatic-speech-recognition model with an Apache-2.0 license. Among the candidates, **jonatasgrosman/wav2vec2-large-xlsr-53-japanese** is a direct Japanese ASR checkpoint, Apache-2.0 licensed, and explicitly fine-tuned for Japanese speech recognition.\n\nANSWER: jonatasgrosman/wav2vec2-large-xlsr-53-japanese"
+  },
+  "cf00a33833b0809a48e09b78001b6bbaf0d1d3b397cfd1cc201cb4cd0376cdfc": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2648,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 78,
+    "seconds": 1.2897334169829264,
+    "text": "The official Qwen2.5 0.5B Instruct release is the candidate that exactly matches the requested model name, size, and instruction-tuned release. It is the Qwen2.5 0.5B Instruct model on the official Qwen Hub repo.\n\nANSWER: Qwen/Qwen2.5-0.5B-Instruct"
+  },
+  "d05961e8b9475168eb878eb923d3dd77bc0da2df477d3508d30d1819783202c7": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2635,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 72,
+    "seconds": 1.16105154203251,
+    "text": "The best match is **autogluon/mitra-regressor**: it is a **tabular-regression** model, uses the **Apache-2.0** license, and has **75.7M parameters**, which stays under the 77M maximum.  \nANSWER: autogluon/mitra-regressor"
+  },
+  "d06bfe203cf8137dc40742e58c6fa82d62477271b8d1204b7af12902dda7b5fc": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2308,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 67,
+    "seconds": 1.0077656659996137,
+    "text": "The only candidate that matches the requested task is a table question answering model. It does not have an Apache-2.0 license, though; among the provided options, it is still the closest fit for table QA.\n\nANSWER: microsoft/tapex-base-finetuned-wikisql"
+  },
+  "d073ee9e1af3248f4b3afea9c8b82f6ad0670594ce8777f87f13f662727f3570": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2429,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 85,
+    "seconds": 1.177994625060819,
+    "text": "The user asked for the MS MARCO MiniLM L6 v2 cross-encoder. Among the candidates, **cross-encoder/ms-marco-MiniLM-L6-v2** exactly matches that model name and is explicitly described as a cross-encoder trained on the MS Marco Passage Ranking task for text-ranking / reranking.\n\nANSWER: cross-encoder/ms-marco-MiniLM-L6-v2"
+  },
+  "d218bc943d811e68bca9b117ee4af86a2ef4de6074934bfc20e223050d660d94": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2437,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 100,
+    "seconds": 1.2659642910584807,
+    "text": "The task is named entity recognition with token spans for people and organizations. Among the candidates, **Davlan/xlm-roberta-base-ner-hrl** is a strong fit because it is a token-classification NER model trained to recognize **PER** and **ORG** (as well as LOC) and supports English plus several other languages. It should return token-level entity labels suitable for extracting spans.\n\nANSWER: Davlan/xlm-roberta-base-ner-hrl"
+  },
+  "d374d987348a38ad4730b6b1ab4d40a02347e3333050248e6d76f73a6bad287a": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2130,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 101,
+    "seconds": 1.0647405000636354,
+    "text": "The best match is **timm/convnext_base.fb_in22k_ft_in1k** because it is an Apache-2.0 model for visual feature extraction/image embeddings, and its 88.6M parameters make it the closest visual-features candidate available. It does not meet the “at most 25M parameters” constraint, so this is the closest fit among the provided candidates.\n\nANSWER: timm/convnext_base.fb_in22k_ft_in1k"
+  },
+  "d5ab8fd16e0dc842c9a6f11ec436c797156967463427a13dc135806566dd3353": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2138,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 87,
+    "seconds": 1.14364841603674,
+    "text": "The task is image captioning: generating a sentence describing what is in a photo. Among the candidates, **wraps/moondream-caption** is the most direct match because its model card explicitly says it is fine-tuned for image caption generation and image description capabilities. It is also smaller than the general multimodal models, which makes it a focused fit for this use case.\n\nANSWER: wraps/moondream-caption"
+  },
+  "d63eda1d6e82118520f2851853939f347d7f38303127eb0cc285407a7859ea0a": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2110,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 84,
+    "seconds": 1.381557833054103,
+    "text": "The request is for the tiny Grounding DINO release from IDEA Research, and the best exact match in the candidates is the tiny variant from IDEA-Research. It is explicitly labeled as the tiny Grounding DINO model, with the matching zero-shot object detection task and the original IDEA-Research model card.\n\nANSWER: IDEA-Research/grounding-dino-tiny"
+  },
+  "d74ae9dfd77f111b8af8dd447a4f6ac9339f7438caadd00f61810e93ab604297": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2492,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 79,
+    "seconds": 1.1829191249562427,
+    "text": "The best match is the cased DistilBERT SQuAD question-answering checkpoint that matches the queried model name and task exactly. It is an English QA model with Apache-2.0 license and the model card says it is fine-tuned on SQuAD v1.1.\n\nANSWER: distilbert/distilbert-base-cased-distilled-squad"
+  },
+  "da84840ce96cd80a65b4ae43f346bf6de0644c9dfe3bd719edb8dd476dd73ea7": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1853,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 106,
+    "seconds": 1.2035990000003949,
+    "text": "The task is to score each query and candidate passage together and reorder passages, which is exactly what a text-ranking cross-encoder is for. Among the candidates, **cross-encoder/ms-marco-electra-base** best matches the IR reranking use case, with a model card explicitly saying it was trained on MS Marco Passage Ranking and can be used to sort passages for a query. It is also an English model and Apache-2.0 licensed.\n\nANSWER: cross-encoder/ms-marco-electra-base"
+  },
+  "db5be61baefba59533fe5daa75b4e6df53ab2ad0111d42dbcc2a32e8629fca54": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2072,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 59,
+    "seconds": 1.0482559580123052,
+    "text": "The best match is a dedicated financial sentiment classifier with the exact labels needed for scoring headlines as negative, neutral, or positive. It is fine-tuned for financial sentiment analysis and explicitly lists those three target labels.\n\nANSWER: Bencode92/tradepulse-finbert-sentiment"
+  },
+  "dba3cfb49b58211e0290cf2f184a36bbde0d2d9b34bd890b7743c876991969b6": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2903,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 64,
+    "seconds": 1.124818000011146,
+    "text": "The best match is an OCR model specifically aimed at Japanese manga, and its card explicitly says it handles both vertical and horizontal text, furigana, overlays, and low-quality pages. That directly fits turning Japanese comics into editable text, including vertical writing.\n\nANSWER: kha-white/manga-ocr-base"
+  },
+  "de9e73290926bcdc4a0390661d430cd6dfc387b739a05224d9da65c3aff0fac3": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2425,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 121,
+    "seconds": 1.2962819170206785,
+    "text": "The best match is the document parsing model that can take a text prompt and return bounding boxes/spatial annotations for document elements. Among the candidates, **NVIDIA Nemotron Parse 2.0** is the closest fit because it explicitly supports “given an image and a task prompt” and produces structured outputs with bounding boxes, which aligns best with “give the pixels belonging to an object that I describe with text.” It’s not a perfect segmentation model, but it is the closest candidate for text-conditioned localization.\n\nANSWER: nvidia/NVIDIA-Nemotron-Parse-2.0"
+  },
+  "e080b45affdf00bbdc84e02e1c2a9a60d067909a4d33fe34211fecbeb4c32ecf": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2465,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 164,
+    "seconds": 1.6795261249644682,
+    "text": "The closest match is **Prior-Labs/TabPFN-v2-reg** because it is explicitly a **tabular-regression** model and is described as a tabular foundation model for regression. However, the retrieved information does not provide its parameter count, so I can’t verify the “30M or fewer” constraint from the candidates; among the options, this is the best direct regression match and it is under a permissive-ish non-restrictive license noted as “Prior Labs License (Apache 2.0 with additional attribution requirement),” which is closer to MIT than the other regression candidates that are clearly Apache-2.0 but exceed 30M or are not license-MIT either.\n\nANSWER: Prior-Labs/TabPFN-v2-reg"
+  },
+  "e38e09d2846ec5d4046f3e1b70b448648ca83c983d5970b5879cb4e7d513044e": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1921,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 60,
+    "seconds": 0.8545727499295026,
+    "text": "The best match is the table structure recognition model, since it is explicitly described as detecting the structure “like rows, columns” in table images. It is a pre-trained Table Transformer with object-detection support and MIT license.\n\nANSWER: microsoft/table-transformer-structure-recognition"
+  },
+  "e41873fdcccc273b22ed03ef5ec4c17cba634189f26a8201ea7426e6b6ec4575": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1399,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 57,
+    "seconds": 0.8369594159303233,
+    "text": "The task is to get a speaking/silence signal from a recording, which matches voice activity detection. Among the candidates, the ONNX-format VAD model is the best fit for that purpose.\n\nANSWER: istupakov/silero-vad-onnx"
+  },
+  "e6fe5fcd8f5a6fb93a98ce2932e072f515dda456000604b4d9c527148baf738c": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2715,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 69,
+    "seconds": 0.8673135420540348,
+    "text": "The best match is the Amazon-hosted model `amazon/chronos-bolt-small`, which is exactly the Small Chronos Bolt model from the Amazon repo and is a time-series-forecasting pretrained model with 47.7M parameters and Apache-2.0 license.\n\nANSWER: amazon/chronos-bolt-small"
+  },
+  "e84ad551017b9bc1657839eaa2dcfa60d9a48cdfbd465b49490a5527b4f0a781": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2606,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 114,
+    "seconds": 1.4442703749518842,
+    "text": "The best match for a visual document retriever with English metadata is **jinaai/jina-embeddings-v4-vllm-retrieval**: it is explicitly tagged for **visual-document-retrieval** and **Text-to-Visual Document retrieval**, and its model card says it is for **multimodal multilingual retrieval**. While it is multilingual rather than English-only, it is the only candidate directly aligned with retrieval rather than OCR/document parsing.\n\nANSWER: jinaai/jina-embeddings-v4-vllm-retrieval"
+  },
+  "e9e791c0da7457af666609e1cec8740dc104ce50ec7c3f55615b1eb3cfb95f3f": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2415,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 107,
+    "seconds": 1.3684291660320014,
+    "text": "The query asks for an MIT tabular regression model with 30M or fewer parameters. Among the candidates, the only regression model that is clearly close on size and task is **Prior-Labs/TabPFN-v2-reg**, but it does not indicate an MIT license and its parameter count is unknown, so it’s the closest available match rather than a perfect one. It is explicitly a tabular regression foundation model.\n\nANSWER: Prior-Labs/TabPFN-v2-reg"
+  },
+  "eae6dac23928e08074a21d2ef9dee40c61e9b75cb5360776bd7e58ef35d807c8": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1923,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 90,
+    "seconds": 1.1200268330285326,
+    "text": "The task is image captioning / visual description, so the best match is a multimodal image-text-to-text model. Among the candidates, **moonshotai/Kimi-VL-A3B-Thinking** is a strong general-purpose vision-language model for image understanding and conversational response, and it supports generating text from images.  \nANSWER: moonshotai/Kimi-VL-A3B-Thinking"
+  },
+  "edf0a71b62e92f17807890f9e46e1a62cd81b80ca22bd743198e3ea718dfe842": {
+    "cached_input_tokens": 0,
+    "input_tokens": 3513,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 108,
+    "seconds": 1.3601159170502797,
+    "text": "The query asks for “CLIPSeg RD64 refined by CIDAS,” which is a CLIP-style model, but none of the candidates are CLIPSeg or segmentation models of that exact kind. The closest match among the provided options is the TinyCLIP CLIP model, and the most directly fitting one is the larger of the two TinyCLIP candidates.\n\nANSWER: wkcn/TinyCLIP-ViT-39M-16-Text-19M-YFCC15M"
+  },
+  "ee3f2b10071a811ab49be183d736ddd9d67b8f1cb84d22e6ceca03e022817c9c": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2578,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 83,
+    "seconds": 1.0004457499599084,
+    "text": "The best match is the only candidate explicitly fine-tuned for the **table-question-answering** task: it’s the TAPEX model on WikiSQL. However, its license is **MIT**, not Apache-2.0, so it does not satisfy the license constraint; it is still the closest available option among the candidates.\n\nANSWER: microsoft/tapex-base-finetuned-wikisql"
+  },
+  "ee6b7c69ee70d19078325891bfd30ec6407eaa8c5c446e509b85297697d4985b": {
+    "cached_input_tokens": 0,
+    "input_tokens": 3145,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 96,
+    "seconds": 1.1031629169592634,
+    "text": "The requested exact model is **Qwen/Qwen2.5-7B-Instruct-AWQ**, but it is not among the candidates. The closest match here is the quantized Qwen model from the same family, though it is a different architecture/task and quantization format than the exact 7B AWQ checkpoint requested.\n\nANSWER: RedHatAI/Qwen2.5-VL-3B-Instruct-quantized.w8a8"
+  },
+  "effe08d2e67835531fb558b4c3d9189ca20e485427e3af3e7dc5ddef1ff2052a": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2548,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 110,
+    "seconds": 1.686550832935609,
+    "text": "The query asks for an MIT table question answering model with English listed. None of the candidates are explicitly a table QA model, but the closest match by having English listed and being a strong QA model is the English extractive QA model from deepset. Among the candidates, **deepset/minilm-uncased-squad2** is the best fit because it is task=question-answering, lists language=en, and is a compact English QA model.\n\nANSWER: deepset/minilm-uncased-squad2"
+  },
+  "f31a5d2f0d8889dbe0a3ab36d6a88dda8685a5defbbea3f73ddc64992eb232b6": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2375,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 111,
+    "seconds": 1.6210009169299155,
+    "text": "The query asks for an Apache-2.0 open-vocabulary object detector under 180M parameters. None of the candidates match that task well: the object-detection candidate is AGPL and domain-specific, while the Apache-2.0 candidate is a document parser with 35.1B parameters. The closest fit by license is the Apache-2.0 model, but it is not an object detector and is far over the size limit.\n\nANSWER: infly/Infinity-Parser2-Pro"
+  },
+  "f3fb384e999140968623e65f185dd71421d9dbde93ee75868131fb3e40d58387": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1931,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 55,
+    "seconds": 0.8966017910279334,
+    "text": "The best match is the original Facebook DINOv2 small checkpoint: it is explicitly the small-sized DINOv2 vision model from Facebook, with task image-feature-extraction and Apache-2.0 license.\n\nANSWER: facebook/dinov2-small"
+  },
+  "f7c78b937b130975c3a97894968412e88e9c39d8f152a99068216747a405ef63": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1956,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 99,
+    "seconds": 1.006996666896157,
+    "text": "The requested model is **TinyLlama/TinyLlama-1.1B-Chat-v1.0-GGUF**, but that exact GGUF variant is not among the candidates. The closest match by owner and base chat model name is the standard chat model **TinyLlama/TinyLlama-1.1B-Chat-v1.0**.\n\nANSWER: TinyLlama/TinyLlama-1.1B-Chat-v1.0"
+  },
+  "f7faed53b23774d5f0b06ef71d3d1f703df8795129c2514d97950885733f0b50": {
+    "cached_input_tokens": 0,
+    "input_tokens": 1851,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 74,
+    "seconds": 1.273357041995041,
+    "text": "The best match is a voice activity detection model with MIT license and English language support. Among the candidates, **FluidInference/silero-vad-coreml** explicitly lists `voice-activity-detection`, `License: mit`, and `Languages: en`, so it matches the query best.\n\nANSWER: FluidInference/silero-vad-coreml"
+  },
+  "f93d5fd1763bdc6a6ca8f2d3d431a3ecee1b904f2b41c04a83272a1833e32153": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2187,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 134,
+    "seconds": 1.669909790973179,
+    "text": "The closest match is **hotchpotch/japanese-reranker-cross-encoder-xsmall-v1**: it is a reranker/text-ranking model and has a small parameter count at **107.0M**, but it does **not** meet your English or Apache-2.0 constraints since it is **Japanese-only** and licensed **MIT**. Among the provided candidates, the others are either far above the 25M ceiling or have non-matching licenses/languages, so this is the nearest fit available.\n\nANSWER: hotchpotch/japanese-reranker-cross-encoder-xsmall-v1"
+  },
+  "fd16d0cbe82d544574bbafbf6b1c33c001594e15d15f55580b80ddc56ad984ae": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2314,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 65,
+    "seconds": 0.8418920419644564,
+    "text": "The best match is **FluidInference/silero-vad-coreml** because it is explicitly a **voice-activity-detection** model, has **MIT** license, and is tagged/labeled for **English** (`Languages: en`).  \nANSWER: FluidInference/silero-vad-coreml"
+  },
+  "fdc4287eb51cb3239c433b121871be119834c5eb3730330a407da3202ac87665": {
+    "cached_input_tokens": 0,
+    "input_tokens": 3334,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 114,
+    "seconds": 1.104726625024341,
+    "text": "The best match is **hotchpotch/bekko-embedding-v1-a25m**: it is a sentence-similarity / embedding model, supports English among 100+ languages, and is very small at 25M active parameters, which fits the “at most 30M parameters” constraint. However, its listed license is **MIT**, not Apache-2.0, so it is the closest available candidate rather than an exact license match.\n\nANSWER: hotchpotch/bekko-embedding-v1-a25m"
+  },
+  "fe3273ee59334abf691a553e496afd6042def4f5efd8c9880b754470ca75b350": {
+    "cached_input_tokens": 0,
+    "input_tokens": 2802,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 78,
+    "seconds": 1.1435242081061006,
+    "text": "The best match is a pretrained zero-shot time-series forecasting model that can predict future values without training on your own data. Among the candidates, **NX-AI/TiRex** is explicitly described as “Zero-Shot Forecasting” and says you can “download and use it” without training on your data.  \nANSWER: NX-AI/TiRex"
+  }
+}

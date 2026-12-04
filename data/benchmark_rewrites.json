@@ -1,0 +1,2882 @@
+{
+  "0053ce597a3be514da59b6365d5f1d1bdff3aa34114b12df10e4e16c6595844a": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.8485443330137059,
+    "text": "text-to-image generation LoRA NSFW content"
+  },
+  "0079fdfca2d96bae1abf42cc0d7f9689ff79cb49aa5d06b08c629586ae4ccab7": {
+    "cached_input_tokens": 0,
+    "input_tokens": 146,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 9,
+    "seconds": 0.6298477499512956,
+    "text": "image classification facial emotion recognition"
+  },
+  "01c5908895e8f2205f900d2656f645dcaa4c395b325aeff998453ccd3d12e201": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 17,
+    "seconds": 1.02680487500038,
+    "text": "long-context causal language model for chat, reasoning, and code generation"
+  },
+  "0256cb2a3f9fc6e6c06bcfc4e7b6b335205b0cb19b876790ecb41ebc57774619": {
+    "cached_input_tokens": 0,
+    "input_tokens": 150,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 14,
+    "seconds": 0.7021631670650095,
+    "text": "software engineering chat model 3B active parameter count"
+  },
+  "026d15a250f3fb87126d365123bdb8d39586e51bb38fc774077e35cffd29ea73": {
+    "cached_input_tokens": 0,
+    "input_tokens": 154,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 14,
+    "seconds": 0.8344914170447737,
+    "text": "table structure recognition row and column detection from table images"
+  },
+  "030b686ce7df50157c67e88cbea90e18d998cf9c7c3865e11e5dfe44f9d0638a": {
+    "cached_input_tokens": 0,
+    "input_tokens": 156,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 18,
+    "seconds": 0.9961674590595067,
+    "text": "open vocabulary object detection Apache-2.0 under 180M parameters"
+  },
+  "03329da19b7c8b5a6b1c52830ef7c90f49e3c213d642bdbab4e7dbb0b24cab57": {
+    "cached_input_tokens": 0,
+    "input_tokens": 150,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 15,
+    "seconds": 0.5631490420782939,
+    "text": "single image to 3D mesh generation, fast inference"
+  },
+  "039b1e26860a42375196ba71474b3282108d0871c879c8bd05e50358bd7ac775": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 18,
+    "seconds": 0.9216577080078423,
+    "text": "multilingual reranking / passage ranking model CPU-friendly query-passage ranking"
+  },
+  "04d85357cb9d20d2a93eae151a90af64c96cafde783d81742367d414bf63ad39": {
+    "cached_input_tokens": 0,
+    "input_tokens": 150,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 16,
+    "seconds": 0.9148672500159591,
+    "text": "Amazon Chronos Bolt Small time series forecasting model, Amazon repository"
+  },
+  "04db98a290ed644c3477bec9c834e5c56f8ed9f647537379952bb8c8476da4d8": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 16,
+    "seconds": 0.6039910420076922,
+    "text": "open-source large language model for multi-step reasoning and workflow automation"
+  },
+  "062523477c5e96ff54a1052586556a888178f6bebe681ea0e49263d78f125466": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 1.1044752500019968,
+    "text": "financial sentiment analysis positive neutral negative headlines"
+  },
+  "07095e99deef67fb07810ac39eae875cb339973b2f20512baec7b84d0d679ae4": {
+    "cached_input_tokens": 0,
+    "input_tokens": 146,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 10,
+    "seconds": 0.4187425420386717,
+    "text": "Russian sentence embeddings for semantic search"
+  },
+  "09251aa2671869661573e342370ed125785a451e26b62f5987b6e7f5f9304ba4": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 10,
+    "seconds": 0.7426088750362396,
+    "text": "English text generation small model research"
+  },
+  "093cc857ccdc58318687d39af4616e3adc5d99f92f92ff65072a5691751748f5": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.7310807500034571,
+    "text": "Bengali automatic speech recognition high accuracy"
+  },
+  "0aa20915306cca65d286bdafec78ee7ccb8d6d716a7312b5e891ab1bac67261b": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.6560337499249727,
+    "text": "multilingual text generation for reasoning tasks"
+  },
+  "0baf0e4cda9adf286e610ae8069fdf39d4c0a8618fca0f89cedd3f0ef5593751": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.6372042919974774,
+    "text": "polish text retrieval embeddings for semantic search"
+  },
+  "0be95a886a19d5933925ac07c702775b99827d618f82eb893f3fc2bf01b65df6": {
+    "cached_input_tokens": 0,
+    "input_tokens": 167,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 33,
+    "seconds": 1.0528554589254782,
+    "text": "TinyLlama/TinyLlama-1.1B-Chat-v1.0-GGUF GGUF causal language model chat open weights"
+  },
+  "0c406500c6ce065ee438b366c18acd443e41edf48542aee170333c96a68259bf": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.9231963329948485,
+    "text": "text classification / toxicity detection English moderation"
+  },
+  "0ced366b74c9981647bb794c9bd663816a6f4e7a41167261971fc7971be9e7b6": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.7060664159944281,
+    "text": "image to 3d asset generation"
+  },
+  "0d88a95849d85ebf71b5ccb278a4d2e3ae8618073673577db0bc4890fe71b80f": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 14,
+    "seconds": 0.9156411669682711,
+    "text": "document retrieval from page screenshots, English, compact model"
+  },
+  "0dbd707dc6bdf8bd70f319d7fb96071b12b5d5c828e5b3ffcbea63b0d15fdc92": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.7009572919923812,
+    "text": "synthetic text detection from language model outputs"
+  },
+  "0e45174b261e0ad8cd57c5e756b819d9f54baebe70f8b4d1a5833ebb70207e0a": {
+    "cached_input_tokens": 0,
+    "input_tokens": 151,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 15,
+    "seconds": 0.9956439170055091,
+    "text": "DNA sequence masking model for genomics, multi-species"
+  },
+  "0e7cf31134979a7248a7cfe91cb28e2d6728bced81dd278be9cfaf4164953709": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 17,
+    "seconds": 0.9318444579839706,
+    "text": "medical visual question answering and radiology report generation from x-ray images"
+  },
+  "0f8496c3c22a152237374d4e58b7848e4707ef7f478c264208b0313c93fbf080": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 8,
+    "seconds": 0.6514536249451339,
+    "text": "table question answering English"
+  },
+  "0f93238686ba700eedebfb0b63ae1b6c9ad74392a62f4010216a8a8646925e0d": {
+    "cached_input_tokens": 0,
+    "input_tokens": 160,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 14,
+    "seconds": 0.8730683750472963,
+    "text": "question answering distilbert base cased distilled squad"
+  },
+  "1233fd84d8fb8a663d683f875ebdd9719e78e82b2ec862c4dacd91fb157d8974": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 10,
+    "seconds": 0.9266183750005439,
+    "text": "object detection on COCO images"
+  },
+  "12a6fce656dd50e995582d6614e51b43f969289f158b6e065b287ffdb2469a69": {
+    "cached_input_tokens": 0,
+    "input_tokens": 158,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 17,
+    "seconds": 0.5348879169905558,
+    "text": "tabular regression Apache-2.0 max 77M parameters"
+  },
+  "13ebe9c8d7367c2cd4b61d9dabe1d2f975f5d839f165539ee7f08cdbef96f5b2": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.8208758330438286,
+    "text": "interpretable small language model for learning dynamics"
+  },
+  "1400c584102ffee08b2ff7d2c139cd05aeec44f6f1eaa495cfb2c26d307f7a33": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 14,
+    "seconds": 1.0088280419586226,
+    "text": "multilingual token classification / named entity recognition lightweight model"
+  },
+  "148514fcfe0f13f56972273965a4912877900347bf394f8303eef449a935cf04": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 16,
+    "seconds": 0.9601677909959108,
+    "text": "Vietnamese masked language modeling model for Vietnamese text, fast inference"
+  },
+  "18ac0561bfa18ba76f7c604c4ca00546cecfcaac560f2f73ee72eea00b9f0cf3": {
+    "cached_input_tokens": 0,
+    "input_tokens": 153,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.7775350830052048,
+    "text": "voice activity detection Finnish Apache-2.0"
+  },
+  "1a24c5fa69c543c0640306b336e319df0f1777f8362b4f9c533accf8b6c2e833": {
+    "cached_input_tokens": 0,
+    "input_tokens": 157,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 17,
+    "seconds": 0.6743209579726681,
+    "text": "video question answering Apache-2.0 under 10M parameters"
+  },
+  "1aaa00f8a0a6eac50d09436df670f2cb100d18def43ab02967e24bc74db9bf89": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.5237009170232341,
+    "text": "Japanese conversational language model for chatbot replies"
+  },
+  "1b5b9294e965b04f949fa794fb6f32dbde27c494b40c347e7120a010b58c4c96": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 9,
+    "seconds": 0.6632319169584662,
+    "text": "German text generation transformer model"
+  },
+  "1c60ac810133b8d9ae3649a37af435a8157acbcbd5ce55ac09d8d3c95811cf46": {
+    "cached_input_tokens": 0,
+    "input_tokens": 155,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 16,
+    "seconds": 0.6839813339756802,
+    "text": "image feature extraction Apache-2.0 ≤25M parameters"
+  },
+  "1c8f60dfd970de2593219d8c64f511f7bc3f033fa68e897231e696d092584737": {
+    "cached_input_tokens": 0,
+    "input_tokens": 150,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.9294640000443906,
+    "text": "text-to-image portrait LoRA with trigger words"
+  },
+  "1d4fb8f3ea422f3f220bb1fbfae61faf5b494214097cc87452965453614521e2": {
+    "cached_input_tokens": 0,
+    "input_tokens": 146,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 9,
+    "seconds": 0.8672666249331087,
+    "text": "English Chinese image animation model"
+  },
+  "1d82624e5093651dba7da9de7df528044591833d74ecac6e8392220e55a90c7c": {
+    "cached_input_tokens": 0,
+    "input_tokens": 150,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.9971344999503344,
+    "text": "turn detection for real-time conversational speech agents"
+  },
+  "1df123da69ad1d4cb222d10040a9c27bcb8e538e18670e1f81bdc75a58ce9074": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.7052644579671323,
+    "text": "English extractive question answering fast lightweight"
+  },
+  "1f02820192f3a37415387d1f285ad3960a1484bfad32eda9556b96863c7f5b64": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.7609045419376343,
+    "text": "text classification for AI-generated text detection in English"
+  },
+  "1fe741bf6b52521bf41bc8bdacfbe2b8e9b8d474cb325f9c9592e08a0a93809d": {
+    "cached_input_tokens": 0,
+    "input_tokens": 146,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 14,
+    "seconds": 0.9947056669043377,
+    "text": "text-to-image generation fast photorealistic images"
+  },
+  "206f0269a2e3a33e5917a6e3c23277918be0459702377dafea9efb94999870e0": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 14,
+    "seconds": 0.633684542030096,
+    "text": "multilingual long-document text summarization for business chat"
+  },
+  "213529c88e6d6295bce5e68d1dba4fc0f00e56b61c26f9195ac6e49961a73277": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.8598127089207992,
+    "text": "image classification natural photos lightweight fast model"
+  },
+  "215a05e311c7c3401ce21681ba2d034736253ee75888a2f2121656eb5b0cc668": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.6558481249958277,
+    "text": "Vietnamese sentence similarity embeddings for semantic search"
+  },
+  "219a141f80e22674b4719900c0380eb7b12cdabd91cdf725da215f57830088a2": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.6404919170308858,
+    "text": "English sentence similarity embeddings fast small model"
+  },
+  "21ad362f702752a044527f18133321373bdba650179f5a2919b78d7e21a4f188": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.7303762501105666,
+    "text": "natural language inference text classification for fact checking"
+  },
+  "21c53fa8da85bf68b6f6eea08c69f496d5fd056a8fdb28bbfeaf430d651e5136": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 6.534622542094439,
+    "text": "small fast text generation model English French"
+  },
+  "21d3c7ac665fa82dfd5830144cbcb3053e2bf4e2dc6f163cc6ec50f9d321a0c5": {
+    "cached_input_tokens": 0,
+    "input_tokens": 146,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.6647291659610346,
+    "text": "Chinese sentence embeddings for text clustering and classification"
+  },
+  "227c192a49ff0a9360bb71a6b635c36c02f90b6ed45bb42601e374d116c38832": {
+    "cached_input_tokens": 0,
+    "input_tokens": 153,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 9,
+    "seconds": 1.2842480420367792,
+    "text": "english sentence embeddings retrieval model"
+  },
+  "23fe958b1c2e88c234f861ae25a648f7efd111c92684b70e27ef8662b5400ec9": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 15,
+    "seconds": 1.873172958032228,
+    "text": "English text generation decoder-only model 11M parameters lightweight"
+  },
+  "24030b72b113b0e4ae78977cc5abd358d6c86de93317f307fede10cbbe32d4ff": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 10,
+    "seconds": 1.6298055830411613,
+    "text": "image chat model for screenshot analysis"
+  },
+  "2457d85215e28b0e89a468912ced63a3bf2ca9426de42443ea3347f12e060f01": {
+    "cached_input_tokens": 0,
+    "input_tokens": 152,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 15,
+    "seconds": 0.7086647920077667,
+    "text": "sentence similarity embeddings multilingual 12 languages 107M parameters"
+  },
+  "251fa5bb0e5898fbefa6500411b8e7fb01be5ea5d8a066d27bd5701f786b6420": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.6344858329975978,
+    "text": "natural language inference sentence pair classification reasoning"
+  },
+  "2650aa019612fd59133df510447897e724ec6f5ae2ae1e64bcea5d0a9bbb1de4": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.6079842500621453,
+    "text": "image matching fast local feature matching model"
+  },
+  "29148406468d4e8d2a8a51991a92ac8d4de61ba081af66be62307dc62dd1be93": {
+    "cached_input_tokens": 0,
+    "input_tokens": 153,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 16,
+    "seconds": 0.8848585000960156,
+    "text": "tokenizer compatible with Qwen2.5 and DeepSeek"
+  },
+  "291fd28bed10aeadf2b5874bfdae3e2a7894ca4915430922a813521e2dfca9e9": {
+    "cached_input_tokens": 0,
+    "input_tokens": 146,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.9008938340703025,
+    "text": "English masked language modeling text infilling model"
+  },
+  "29b48d63f9011b8a0d62c2cbddacfb6e3e0ffbad7340a9d0530513af45c23faa": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.6357580000767484,
+    "text": "automatic speech recognition multilingual audio fast CPU deployment"
+  },
+  "2a4175ad52a4a9b293e2b63f1f65181eac5a6414836a42f4c1290d30aaec5458": {
+    "cached_input_tokens": 0,
+    "input_tokens": 150,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.7127236250089481,
+    "text": "Japanese document question answering Apache-2.0"
+  },
+  "2ade23deed62a3b7313f4ca135eab0692ec290c8f2eaa14fcb4e7a1b536f5e68": {
+    "cached_input_tokens": 0,
+    "input_tokens": 152,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 18,
+    "seconds": 0.5237081659724936,
+    "text": "Norwegian fill-mask language model for Bokmål and Nynorsk text"
+  },
+  "2b9ab85e4d3f08381efa18b5833ccf1715db54ecf7501985e1158ffab49b0693": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.9390200419584289,
+    "text": "multilingual text classification toxicity detection social media comments"
+  },
+  "2cccd43613f327320338e3b40efa33c11a834cef372bf2591cb018c2cdaee3b8": {
+    "cached_input_tokens": 0,
+    "input_tokens": 146,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 9,
+    "seconds": 0.657480499939993,
+    "text": "relative depth estimation lightweight model"
+  },
+  "2dc957e38eba07426fe35244ffe82b1c360a56f43ecdef5d9ec7b0d5c326ffb1": {
+    "cached_input_tokens": 0,
+    "input_tokens": 151,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 15,
+    "seconds": 0.8520209580892697,
+    "text": "English Chinese instruction-tuned assistant for legal and medical domains"
+  },
+  "2de7f7e7d4b26394d2466a9bd46ba1691b74ecdc25fc727781b8751ce5e2f068": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.8271405840059742,
+    "text": "zero-shot image classification for product photos"
+  },
+  "2e2b634f2b0a15410c9458a06dcb8de1ce81fbd78ff1d72b6c58df168d1c98f6": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.973956957925111,
+    "text": "text-to-image generation anime illustrations girls"
+  },
+  "2ec79f3241a8f1bc8947920325b372241d715bed9a4b1ba40c1a301776e09ddf": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 15,
+    "seconds": 0.7699991249246523,
+    "text": "long-form audio summarization with timestamps, audio event localization"
+  },
+  "2f79e83904883956f42cb0a86bdeccf3778c5d4483cfd89285cd69aefd639a53": {
+    "cached_input_tokens": 0,
+    "input_tokens": 151,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 15,
+    "seconds": 0.9695976669900119,
+    "text": "medical text generation for histopathology and fundus reports"
+  },
+  "3125637a5736bc746f940e0749c5597783617932071ea095c2b8012e31c5fc73": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.9045354169793427,
+    "text": "Chinese English conversational AI customer support chat model"
+  },
+  "3168e241f97c67e2e619e4290b1b985e7260df2b745b07064df5cd21d930c663": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.6612100409111008,
+    "text": "conversational response generation English chat model"
+  },
+  "317aaf00b80f9a4409587bfc670ca041c04f82e56362534c6443e5bf52dbab8a": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 15,
+    "seconds": 0.7226792080327868,
+    "text": "multilingual open-weight model for 1000+ languages"
+  },
+  "323d9854f2b8b3e8bebde7e54af5e1a4b95f8db6aca2890f790af2c540615602": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.7240077500464395,
+    "text": "multimodal chat visual reasoning English multiple images"
+  },
+  "3362e1ed641af4689da4a3efc28ecbd444c5438aeefe6122f374870d8554e645": {
+    "cached_input_tokens": 0,
+    "input_tokens": 150,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 16,
+    "seconds": 0.8051563750486821,
+    "text": "image-to-image photorealistic photo restoration flux LoRA"
+  },
+  "346df856e47b2e619e867216c51f1d5ed63e3c0ccf37b117f5ea4c87af30d6c5": {
+    "cached_input_tokens": 0,
+    "input_tokens": 150,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 14,
+    "seconds": 1.3353844169760123,
+    "text": "text-to-image generation stylized girl portraits fast inference"
+  },
+  "35409c10eeb9cecfcec9e8260910c63b06bec777f3c3e4b4908026c1f57b1c52": {
+    "cached_input_tokens": 0,
+    "input_tokens": 146,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 10,
+    "seconds": 0.6588294999673963,
+    "text": "image-to-video generation high quality"
+  },
+  "362d093346194f80841dc65739edfa9e4834a9826de62976656a47c00e71c233": {
+    "cached_input_tokens": 0,
+    "input_tokens": 150,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 17,
+    "seconds": 0.7581531249452382,
+    "text": "low-latency instruction-tuned text generation for math and logic"
+  },
+  "367ff177816f5596bf14cc2e23e129f4457ba15bacf5e6b9518b3a8f484ff0d5": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.6593157090246677,
+    "text": "no-reference image quality assessment batch images fast inference"
+  },
+  "3766e511c4cf387f02d3e76e860d1ea61313d05b7ad14b105336ba7fd2da2c37": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.8681541660334915,
+    "text": "code search embeddings for Python and Java projects"
+  },
+  "376b444d7df6f31afc2fd7783510af44d0da3f0193c065eea49146069754cb78": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 9,
+    "seconds": 0.7154859999427572,
+    "text": "Italian fill-mask language modeling"
+  },
+  "38f4d1537f01a4172bcb2cc683ed3b88c23c71a4d74faece59d6286926cac9bd": {
+    "cached_input_tokens": 0,
+    "input_tokens": 146,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 10,
+    "seconds": 0.6957973330281675,
+    "text": "Chinese sentence embeddings for semantic search"
+  },
+  "39efc43b20c8b639ea6bf01f6a9aa1eb5b582a424087f979da075287ec24ce72": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 9,
+    "seconds": 0.6681188340298831,
+    "text": "finance domain text classification English"
+  },
+  "3a495b7e4c5cd108612b9c949aa2578456baf7d38ae53ff5ea04cbec7d338f54": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.8810699579771608,
+    "text": "multilingual visual question answering for documents and charts"
+  },
+  "3aa6e4f6377313c8b8adcc0c59bbdf075e5e3f3012de6323b93e44f1d1bccc46": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 14,
+    "seconds": 0.9048333329847082,
+    "text": "few-shot time-series classification and time-series imputation"
+  },
+  "3b4603634676f09319135e86293e26ce6ac17fbf9c61f3f78efab80d46660c1a": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.656717750011012,
+    "text": "masked language modeling 512-token sequences"
+  },
+  "3d313ace1ebce254648f5373946a8bee6c33bb9a2836cc036d7071835e3345e1": {
+    "cached_input_tokens": 0,
+    "input_tokens": 154,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 16,
+    "seconds": 0.8589904170949012,
+    "text": "image classification Apache-2.0 under 5M parameters"
+  },
+  "3eb08c0ca6c738d13f298069e41142d8dfebe238f5b524f285152ebe2fe21775": {
+    "cached_input_tokens": 0,
+    "input_tokens": 151,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 10,
+    "seconds": 0.6551784999901429,
+    "text": "machine translation Dutch to English checkpoint"
+  },
+  "3fd6d497605c3bd95b335ab4370bd18460a3ecf8b2d2fbf8d44d10a14bfe2faf": {
+    "cached_input_tokens": 0,
+    "input_tokens": 150,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 1.3753444170579314,
+    "text": "multilingual image captioning Japanese Korean"
+  },
+  "416b4d7fd355dfec57ca8a174b25ad013203e29cd9426f80903459f3bef03c82": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.9214296670397744,
+    "text": "single image to 3D mesh generation fast"
+  },
+  "416c0ef1166e065139e85e0d9c88dda662b52fd0661e78dea04165b94c0e4ae4": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 10,
+    "seconds": 0.5925337920198217,
+    "text": "audio question answering multilingual Russian English"
+  },
+  "41d90513c1aad339ce7506fffed2c6220019fbf694ab114827c36aa7704f4012": {
+    "cached_input_tokens": 0,
+    "input_tokens": 151,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 9,
+    "seconds": 0.8713582078926265,
+    "text": "Japanese manga OCR text recognition"
+  },
+  "4237f2d5bc12f4346e255845f08e157f6be47559eda2900c18a12bf0e881af0c": {
+    "cached_input_tokens": 0,
+    "input_tokens": 152,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 15,
+    "seconds": 0.5973240409512073,
+    "text": "multimodal tool-calling model on RNGD card"
+  },
+  "42fa9ab024a6866f47dfd00d675ad23afe69af86d68b39e6899c51a8c00b006d": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 14,
+    "seconds": 0.771445958991535,
+    "text": "text-to-image generation photorealistic fast"
+  },
+  "434db7e8f00f68d382b6dba9209f92289cf50b2f289f2f2e2c29ed4c40948052": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 14,
+    "seconds": 0.7182572080055252,
+    "text": "image restoration / photo restoration diffusion model, GPU inference"
+  },
+  "43771c12f6e077ebba377bac26f7e4e523e2d2922be27a075036899f66a992ee": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.7940021250396967,
+    "text": "passage embedding model for open-domain question answering"
+  },
+  "43c7a6f0a415f00195ec7e691c11b52a6c6fc01257436281613a03de1209f41f": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 10,
+    "seconds": 0.5842209169641137,
+    "text": "Japanese English conversational text generation model"
+  },
+  "4496d7e45adaa57886dbc0e8a52ecabc7bb5249ec751de74d7f3661f5f2ecdfe": {
+    "cached_input_tokens": 0,
+    "input_tokens": 150,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.7247321249451488,
+    "text": "agentic reasoning, long-context tool-use model"
+  },
+  "45de66c431418b72cb683aff0f98bc1b2b5d68364bad83d5f653aad36c95b2d3": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.6784703329904005,
+    "text": "monocular depth estimation for images fast inference"
+  },
+  "45f12f57e82c5bdfb728e9c6bfb1dce1f7283f62b8fc8e9821647a6d1797f4c6": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.7889548749662936,
+    "text": "Russian text feature extraction cased model"
+  },
+  "4626a40010ef69c40bfdcdc9b36ea566a000ab53707a2469bfceb7b09690f8e0": {
+    "cached_input_tokens": 0,
+    "input_tokens": 145,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 9,
+    "seconds": 0.822769624995999,
+    "text": "dense passage retrieval wikipedia embeddings"
+  },
+  "4682749d96b4244edd40b2112fc73b027fa60bb777f57abde97f2c498c694afe": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.7410009170416743,
+    "text": "Vietnamese masked language model for text infilling"
+  },
+  "46906a714f36a6791f29aea956553167c3d8d2d5bc6568edcdf1239d538e1e3f": {
+    "cached_input_tokens": 0,
+    "input_tokens": 158,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 18,
+    "seconds": 1.0373558750143275,
+    "text": "monocular depth estimation Apache-2.0 under 30M parameters"
+  },
+  "472c7f6856b9e8ea306c69f92d975cb8cc22de0e7e1f39a741986702620fdb87": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.43330550007522106,
+    "text": "multilingual text embeddings for search and retrieval"
+  },
+  "473b37c50f6799e270bb8b5f780cabd998ccfa7454a083ce0f588d8847cf0de8": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 1.0569803329417482,
+    "text": "automatic speech recognition Chinese English Japanese transcription"
+  },
+  "474d958f23ed452b72586e433ba3f8e9974544e561bc9d97b1398d481d847079": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 9,
+    "seconds": 0.6979662500089034,
+    "text": "English instruction following chat model"
+  },
+  "485446a6bfeebac38e321ddc41c739e6c0b0d5f34c627ec323ac9ad48b670841": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 16,
+    "seconds": 0.9177762500476092,
+    "text": "protein structure prediction from amino acid sequence to 3Di structure"
+  },
+  "485d4b2220e374a90e7112544e45e0d63aa7a85e333ebc8e337d62e1c149c8e5": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.7625025830930099,
+    "text": "English masked language modeling transformer uncased"
+  },
+  "48dc9be9ee3fea5ae28f82b27e3e0808d2bc407a4574b1d119c45608d3e0761e": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.5876362500712276,
+    "text": "vision-language question answering long context fp8"
+  },
+  "4a9804d5cbc1e8ddec05acf29154904409ae7d27e2ede1492b4b2797a0bb5ade": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 15,
+    "seconds": 1.1219044169411063,
+    "text": "multilingual spoken turn detection for voice assistants, CPU inference"
+  },
+  "4b53b0036ac804e47ecc6cd63cd2c91b3edb4940f8febfc966003c43908d56fa": {
+    "cached_input_tokens": 0,
+    "input_tokens": 152,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.6668602080317214,
+    "text": "small image backbone feature extraction 25M parameters"
+  },
+  "4baa35312528a198b824cb01f9b9e93afe309dae70e8cc8f200a0f4deae5207b": {
+    "cached_input_tokens": 0,
+    "input_tokens": 152,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.7481195419095457,
+    "text": "music generation English Chinese 24GB GPU"
+  },
+  "4bc55e999a55cf4868abe84cc5ccf9b9bd61176e20faa3875f86903c4820a9ef": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 14,
+    "seconds": 0.6541586250532418,
+    "text": "quantized text generation reasoning model for math and science"
+  },
+  "4d8c9f6d83e4855c69a391e2aa86b64af3cbd438ac86343138712df1893ffe03": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 1.0082111250376329,
+    "text": "image-to-text content moderation assistant sensitive content analysis"
+  },
+  "4dac92ce689ac62834034cddb6d2d6d6fa0e6c6461644d84c49643eed939bf50": {
+    "cached_input_tokens": 0,
+    "input_tokens": 146,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 10,
+    "seconds": 0.6545169170713052,
+    "text": "Italian masked language modeling cased"
+  },
+  "4f2e9922c7acb566e6cd016bbc4af6a7d5b6694e371aa67f1d9d26c79fd6bc94": {
+    "cached_input_tokens": 0,
+    "input_tokens": 151,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 15,
+    "seconds": 0.5434156249975786,
+    "text": "text-to-speech Kokoro 82M hexgrad"
+  },
+  "4f37fb50d664f187056f3f394dde888637f0206e1a61839fa69f31438edcfc11": {
+    "cached_input_tokens": 0,
+    "input_tokens": 150,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 16,
+    "seconds": 1.449363834108226,
+    "text": "token classification / named entity recognition multilingual text open-ended NER"
+  },
+  "4f92b428d3076b8dd1d7ad1ecf7e635e9857758ab90935d27606bfafb7314eff": {
+    "cached_input_tokens": 0,
+    "input_tokens": 146,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 10,
+    "seconds": 0.8572104159975424,
+    "text": "Japanese automatic speech recognition for Transformers"
+  },
+  "502a6d9e3751c3f3dc20cdc8ee5a4b307b886e0a43e9063ceb22c63c359b1942": {
+    "cached_input_tokens": 0,
+    "input_tokens": 154,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 16,
+    "seconds": 0.787314458983019,
+    "text": "hf-internal-testing/tiny-random-bert test checkpoint"
+  },
+  "505c40c0dc67fb58f390af005f68d28c7396ef4220a7d89fd303b71515b4d707": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.7440553749911487,
+    "text": "English conversational assistant chat template transformer model open source"
+  },
+  "50f5e13404297fe39f136624a6e2bc8a7ac0450739d7d1eb0c618da144eb786b": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 14,
+    "seconds": 0.6891075830208138,
+    "text": "conversational assistant long-context mathematical reasoning code generation"
+  },
+  "52f1f9a7845d86e9ac91e0acacb41075068257dee20dc947faeefa5cc0daec6a": {
+    "cached_input_tokens": 0,
+    "input_tokens": 154,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 10,
+    "seconds": 0.5551227920223027,
+    "text": "object detection for image bounding boxes"
+  },
+  "544909faab6cda6f473f4bf360dc3ba0c6abf46a41351d8eaed3d492ce1bec62": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.857075750012882,
+    "text": "multimodal text generation with small kv cache"
+  },
+  "54a7e754a5285ff849089c3e6c9d820d3fa6348e5ffd28c27f2e26a7e8f4cd6e": {
+    "cached_input_tokens": 0,
+    "input_tokens": 151,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 16,
+    "seconds": 0.6833413749700412,
+    "text": "English sentence embeddings for RAG and reranking, memory efficient"
+  },
+  "5512ee6cd7bd83cbf176eb8270ea8f8e7bcee62438a48c842585b3c7b02b0e47": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.7205520829884335,
+    "text": "Japanese text generation small fast language model"
+  },
+  "55323265a48d41bfbdde630dbffab06c0cc1cc79249cd01cb9d8e5d30ff0067b": {
+    "cached_input_tokens": 0,
+    "input_tokens": 146,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 10,
+    "seconds": 0.9953883750131354,
+    "text": "automatic speech recognition Basque language"
+  },
+  "563a0eea3bb5c468368c5f115c4f2140ba5f32cb9095f047b6d8bb09936aa716": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.6658796659903601,
+    "text": "multilingual text ranking model for CPU deployment"
+  },
+  "569f9904e834c68b1f9a62782404bde8dbdcf1ffa619f57c3e77eaa3182e30bb": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.6402172079542652,
+    "text": "text-to-image generation English illustrated character portraits detailed"
+  },
+  "56af79f8d4af8902ac097e446dfdfb8ffaa88dc8d4cb111b7c0da2d9f1b9bdf1": {
+    "cached_input_tokens": 0,
+    "input_tokens": 153,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 18,
+    "seconds": 0.5783182920422405,
+    "text": "quantized image-to-text generation assistant, English and Chinese, long context"
+  },
+  "56fb21b62717dd4a617d265d2cf4d9dfc10a069e0335da1370c1499662236e5c": {
+    "cached_input_tokens": 0,
+    "input_tokens": 156,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 22,
+    "seconds": 0.8180406669853255,
+    "text": "Qwen2.5 0.5B Instruct causal language model generator official release"
+  },
+  "5759f011348643aec3b739fae5086daf9e050bb91c987017a648735d62094e49": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.8762056670384482,
+    "text": "image classification model for custom labels, fast inference"
+  },
+  "5844f01a877fe2311e97a48c6bae70dbfbb0fab79ed29d86b23fea7cd24a844f": {
+    "cached_input_tokens": 0,
+    "input_tokens": 158,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 20,
+    "seconds": 0.6796309580095112,
+    "text": "English reranker, under 25M parameters, Apache-2.0 license"
+  },
+  "59c64f24bd9f6cd3839289b89fde04bb9659cc3b00e2067f5a617a335c58b87b": {
+    "cached_input_tokens": 0,
+    "input_tokens": 146,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 9,
+    "seconds": 0.9020128750707954,
+    "text": "code generation for terminal tasks"
+  },
+  "59cbc351b4841d0ab43a66653741de20f3dd904022a27fbefe218fee233b38bc": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.8880331669934094,
+    "text": "music generation from prompts and score edits"
+  },
+  "5a559ba20b21809134a8e42cb4fd7da10bd4d9a71fff1101089fa7ff74211329": {
+    "cached_input_tokens": 0,
+    "input_tokens": 150,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 15,
+    "seconds": 0.9682931250426918,
+    "text": "Japanese automatic speech recognition with speaker diarization for meeting recordings"
+  },
+  "5a922c72763691963f5392277a879e18fa93e732d005165d9fa618488f2155ce": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 14,
+    "seconds": 1.046907708980143,
+    "text": "multi-view depth estimation and camera pose estimation for images"
+  },
+  "5b36930f99635cb0497e051ce52daece03e85a338da1b3bc1edefea0b1c6abcc": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.8234556670067832,
+    "text": "local chat language model for mobile inference"
+  },
+  "5bd4ea0c80e4f9f2f520fd6d82a400dc9b856a20ad888c7fb9d74803293f166f": {
+    "cached_input_tokens": 0,
+    "input_tokens": 146,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.46212441695388407,
+    "text": "zero-shot image classification model for research"
+  },
+  "5bf4276f83340ae9739ea8a2cdfe3527176a3de7c0a56fa65408fa470514d48f": {
+    "cached_input_tokens": 0,
+    "input_tokens": 146,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 9,
+    "seconds": 0.7120741659309715,
+    "text": "Chinese sentence similarity embeddings model"
+  },
+  "5ce7049f70ddd7b43ff033016681b6c9db9548941e70a9d578b0e3c2d07d82f7": {
+    "cached_input_tokens": 0,
+    "input_tokens": 152,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 18,
+    "seconds": 0.7129315419588238,
+    "text": "text-to-music generation, commercial use, fast inference on consumer GPU"
+  },
+  "5d73cb7f2c2e928b14388b5fd11aefaeed7267ffb098275dbba8f1dc7a8140bc": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.8402800840558484,
+    "text": "open weights code generation for agent workflows"
+  },
+  "5e9910e1f466932fd7a4763f895ae05d826dcfd7d09d05156b5e5dd7ccd5117f": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 1.0083535830490291,
+    "text": "protein sequence embeddings from raw amino acid sequences"
+  },
+  "5f85818f3205f506fadd588e0806381ca047e63e826015be25417eb38f24c80f": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 1.3391497919801623,
+    "text": "8B vision-language chatbot, no refusal behavior"
+  },
+  "5fc5d9159e3ce1d3e289d92f5550c28fd707aba7b15c129ac9f724e920c0c432": {
+    "cached_input_tokens": 0,
+    "input_tokens": 150,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 16,
+    "seconds": 1.0963830839609727,
+    "text": "text generation model for code and research, INT4 quantized"
+  },
+  "614c65475a5e28247aefb309f17fb99e74e2df3507d88a562f4306a1d54e4635": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 1.1295428330777213,
+    "text": "speech enhancement English audio fast pretrained model"
+  },
+  "6167a44e8ee23c3394fd57c7dc1723a260a2e17b0c4b124146f1bc5c6477a80e": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.6867390839615837,
+    "text": "multimodal speech understanding for conversational speech"
+  },
+  "61b281dbaddf186870e4274c6953b5861d916668ebd77fd322f35a676caa2bdc": {
+    "cached_input_tokens": 0,
+    "input_tokens": 151,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 1.0936102089472115,
+    "text": "OCR chart understanding multimodal chatbot Furiosa hardware"
+  },
+  "61f3967d367876b03cd742cfbcc89496f4ab0d26c894bd1074fdd05554bca1fe": {
+    "cached_input_tokens": 0,
+    "input_tokens": 151,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 14,
+    "seconds": 0.5164939169771969,
+    "text": "keypoint detection and local descriptor matching for image pairs"
+  },
+  "620a9b5cb67484ed0266eb05689397781b68f8e42e5a05213c351dda95db4319": {
+    "cached_input_tokens": 0,
+    "input_tokens": 151,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.6122135419864208,
+    "text": "table question answering Apache-2.0 licensed"
+  },
+  "62bc0c31a26f84103284a4b8e61c5b6e7063b15fb0c55c592d29e7feb7146754": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.7756029169540852,
+    "text": "fast tokenizer for robotics and RAG retrieval augmentation"
+  },
+  "63493e6100465b178a5d9955e9fa9921148e9dc4dffdfa02fd1977e50e03fc3a": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.6745303330244496,
+    "text": "conversational text generation 8B model"
+  },
+  "636003ccae5d00719d57fcf3424f7cdc49005b7aa947b48c9791b7b0a479d088": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 15,
+    "seconds": 0.6212812080048025,
+    "text": "video question answering, multi-image question answering, text generation"
+  },
+  "640c19c304b18a6f141b69760fee50c856dcaf00bf9f4bbfdd55f325f7ab034a": {
+    "cached_input_tokens": 0,
+    "input_tokens": 155,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 20,
+    "seconds": 0.6539558749645948,
+    "text": "automatic speech recognition English multilingual openai/whisper-large-v3-turbo repository"
+  },
+  "642f5f4e36d4aab11a9b7150a61b373289c39971b673f3604d0bac1df62355c0": {
+    "cached_input_tokens": 0,
+    "input_tokens": 153,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 19,
+    "seconds": 0.7188141669612378,
+    "text": "English text generation, conversational, low-bit quantized, AMD MI350 deployment"
+  },
+  "64421f3f7582454fd47eee2b95695250da7bdda3834e6e83b9a7c394c1e8867b": {
+    "cached_input_tokens": 0,
+    "input_tokens": 152,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.7586207500426099,
+    "text": "speech enhancement single-speaker denoising"
+  },
+  "649924912179f0bbce2b0f1e608bad9f4ed40b8dc4706bd5abee27a579d85a5d": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 16,
+    "seconds": 0.8991848749574274,
+    "text": "protein sequence to structure prediction and structure to sequence generation in biology"
+  },
+  "656a1d99ae266ef2d48685d698761be2dd8bfdc9678c6f08c12a048926eb2f81": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.7597826250130311,
+    "text": "zero-shot text classification English commercial-friendly fast"
+  },
+  "65b6efbc731a6b54f658b88102d3ed90c67907411fe4d701c465a59fd3744b44": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.7958001249935478,
+    "text": "English text generation reasoning chatbot CPU-only deployment"
+  },
+  "67282dd053cc29929bd09ba745e19bf562fc393cdc5f4821a1fff712817e90e9": {
+    "cached_input_tokens": 0,
+    "input_tokens": 146,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.7866457910276949,
+    "text": "English toxic comment classification for content moderation"
+  },
+  "6732a93ce73cec38fa2c9282def22afb60aaa6dc1dfcd4fd2397690ef9ee7bcd": {
+    "cached_input_tokens": 0,
+    "input_tokens": 160,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 18,
+    "seconds": 1.0144439159194008,
+    "text": "text generation chatbot GGUF llama-2 7B chat model repository"
+  },
+  "6aa1ff4e984115c0daeb59a53cc84693c0e39014d3f70db2a3be7432293258c8": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 16,
+    "seconds": 0.8099815000314265,
+    "text": "instruction-tuned large language model for tool use and function calling"
+  },
+  "6b9d4d1a2a33121e89daa15ce318a4bd65e674f1094b533526e9588553216564": {
+    "cached_input_tokens": 0,
+    "input_tokens": 151,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 15,
+    "seconds": 0.779267624951899,
+    "text": "tiny Grounding DINO object detection model from IDEA Research"
+  },
+  "6bedbe28e765e8e78a678c30196478d358047cb76b74cb13ea2d0b2bb42fbfa7": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 10,
+    "seconds": 0.6367320000426844,
+    "text": "facial emotion recognition from images"
+  },
+  "6bef31fd2e183f63971abd4716638ddc917bfe4f3bb40a022d0fa547a644b9a4": {
+    "cached_input_tokens": 0,
+    "input_tokens": 154,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 14,
+    "seconds": 0.9094415419967845,
+    "text": "text generation 1.4B English research experimentation"
+  },
+  "6d3f882ce00431b1db6515dc5c927d4c19d17a9d1706cbb78976c33cc88c01bf": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 10,
+    "seconds": 0.5537325839977711,
+    "text": "voice activity detection English MIT license"
+  },
+  "6fa2e3b22cbe684690baa8b596e907217142dddcc83ad49d3d57553889857280": {
+    "cached_input_tokens": 0,
+    "input_tokens": 146,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 1.1833890839479864,
+    "text": "sentence similarity / semantic textual similarity, PyTorch"
+  },
+  "70189748d9942f3cf1d7f697053cc06fcfaac3308088f368ac902de6d05a0fc3": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.6657682090299204,
+    "text": "natural language inference claim verification entailment contradiction model"
+  },
+  "70d8152461574098b146ed7519769bacdbdbfb08f10d993749d77762b6ae6ad8": {
+    "cached_input_tokens": 0,
+    "input_tokens": 151,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 16,
+    "seconds": 0.9595340000232682,
+    "text": "multilingual text generation language model Apache 2.0 licensed"
+  },
+  "715dfed9fc1fe1f1feb839f3996ec458278731af170b5d05a28cd57f811eb8b8": {
+    "cached_input_tokens": 0,
+    "input_tokens": 151,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.6836912499275059,
+    "text": "image generation LoRA nsfw trigger word"
+  },
+  "718f315adbd4b7e5a7b8298c626dba1fc4bee72c5f4fc2188556bc39bf4633c3": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.8442509999731556,
+    "text": "portrait generation LoRA women Apache license"
+  },
+  "719e7e7728b166c17941d94fd31326b5b85f817ff245fa63f1b07daa44cfea46": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.5136682079173625,
+    "text": "masked language modeling for long document text generation"
+  },
+  "72324f2d2315aea9902988975498ccebf010c02251165d86a4adee52df1f724e": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.642117292038165,
+    "text": "image-to-video generation 720p output"
+  },
+  "72e595bb5f68b9d3fb8f98846b5c0cd8153457c7ec9d628aefa699d8ebfb47cd": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.8273435829905793,
+    "text": "multimodal chat model for local edge deployment"
+  },
+  "731fe0254e8830b88b27a511fd4e26b1530c7eeca3df2c1326e81ef326e16990": {
+    "cached_input_tokens": 0,
+    "input_tokens": 146,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 9,
+    "seconds": 0.7296974159544334,
+    "text": "long-context conversational reasoning assistant"
+  },
+  "7352fc51be7de0657dc2c20aa3d7e1e49abc2cc29a6b61cfe216b59871d6acdf": {
+    "cached_input_tokens": 0,
+    "input_tokens": 151,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 15,
+    "seconds": 0.8568117920076475,
+    "text": "DINOv2 small checkpoint Facebook original pretrained vision transformer"
+  },
+  "73f8edd4b053bc926fdbf523184a4e58854f3dd5b2fac32842908c515cea50d1": {
+    "cached_input_tokens": 0,
+    "input_tokens": 146,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 17,
+    "seconds": 0.8526423330185935,
+    "text": "token classification / named entity recognition for chemical entity extraction in biomedical text"
+  },
+  "75b1cdee43d5f692a16f69cba1671b3ebb4bb7101e9087b5a63a7ddcbfef91bf": {
+    "cached_input_tokens": 0,
+    "input_tokens": 145,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 8,
+    "seconds": 0.649137333035469,
+    "text": "Chinese sentence similarity model"
+  },
+  "76e9da8601f281a90f95a957faf69d5837182d474a7b0c79dfb88954f3cfea5e": {
+    "cached_input_tokens": 0,
+    "input_tokens": 151,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 1.160548459040001,
+    "text": "text-to-image generation adapter for NSFW images"
+  },
+  "770097e7f89821860e212b44b45a1bcd0b5de0030bff996c18fae0aded6b9616": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 8,
+    "seconds": 0.8059358750469983,
+    "text": "math reasoning code assistant"
+  },
+  "7843c2e3f572a103b9b93a27fa49942900c9803f0373312199eb4bb390768bcc": {
+    "cached_input_tokens": 0,
+    "input_tokens": 150,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.692474375013262,
+    "text": "zero-shot object detection image model fast tiny"
+  },
+  "7a1745130894e9a4ed812c201be5df10f49f4fc86ef9c8bbe0a15c741459d108": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.9058219579746947,
+    "text": "text generation for question answering and code generation"
+  },
+  "7bb13aeb0376483ae713f6754f4cb43032d130e91a371ef4e8d4d090de8e76f0": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 20,
+    "seconds": 0.8322774160187691,
+    "text": "chatbot with tool use, 70B parameters, text generation, deployable"
+  },
+  "7bb6b8ec7e266ad852436b16ab6fc04e5737145f6c4c86a127d93299d9cf09d0": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.8640368330525234,
+    "text": "lightweight text generation reasoning code assistant"
+  },
+  "7ca598db33be1e861b654b3c85f927c0a442af3bb93bd7d5d6337a2dd747a1b4": {
+    "cached_input_tokens": 0,
+    "input_tokens": 146,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.6058052919106558,
+    "text": "protein sequence to protein structure prediction model"
+  },
+  "7cda93ca2d4d4577421d4f5570f2f5c1d50cdcf05833cc2195e464625c10b458": {
+    "cached_input_tokens": 0,
+    "input_tokens": 150,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.6839409579988569,
+    "text": "Italian fill-mask transformer model large language model"
+  },
+  "7d2a2d4d97c0c85b4a8a337d1bdd48867ac96060438fefbbc70eddc711d09adf": {
+    "cached_input_tokens": 0,
+    "input_tokens": 153,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 8,
+    "seconds": 1.5346615000162274,
+    "text": "extractive question answering"
+  },
+  "7daacb0dd288928d4f53c6152d331e028080d8ac02ee1026adbf4676cc0fa822": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.8375409579603001,
+    "text": "sentence similarity embeddings Polish query optimization fast inference"
+  },
+  "7dbc040934197c2f316eb0f5d9d46edce6eb0ba7ac53ba677ed24b45f5500cd0": {
+    "cached_input_tokens": 0,
+    "input_tokens": 146,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 1.0606412090128288,
+    "text": "masked language modeling on human genome sequences"
+  },
+  "7dd6690a328f58547a0ac180b8f3aa09f24f3b10999a780df1db224bc04fa261": {
+    "cached_input_tokens": 0,
+    "input_tokens": 150,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 14,
+    "seconds": 0.8077781249303371,
+    "text": "reasoning code generation model with low hallucination rate"
+  },
+  "7e2704b63f3375e3cc2d9f2f61d7a7bd9d08ecdd1f06f306750d4e69e4a53a96": {
+    "cached_input_tokens": 0,
+    "input_tokens": 150,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 14,
+    "seconds": 0.7353661669185385,
+    "text": "multilingual code retrieval model for JavaScript and Go"
+  },
+  "7f123bd861d330eb440cd31a0732a9a3d0ef17a451f3dc458ce8a7ca7cca7594": {
+    "cached_input_tokens": 0,
+    "input_tokens": 152,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.7140546659938991,
+    "text": "table structure recognition model repository Microsoft Table Transformer checkpoint"
+  },
+  "7f4428d684e8080948c0c084690d48fd64562ad08d4d3ddf39cef2e1d4c6ba6d": {
+    "cached_input_tokens": 0,
+    "input_tokens": 152,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 16,
+    "seconds": 1.0217465419555083,
+    "text": "text-to-image anime model safetensors ComfyUI-compatible"
+  },
+  "7f4c9b63d24dbd4442807ce9796929460e06b788ec34d6cb0039a3c7b17d9d18": {
+    "cached_input_tokens": 0,
+    "input_tokens": 150,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 2.950783332926221,
+    "text": "vision-language object detection bounding boxes small model"
+  },
+  "7f9100b659d5b2609490f8da7374557424327f62e11a0cef7e53da1f5b68d902": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 14,
+    "seconds": 0.8364063749322668,
+    "text": "English conversational language model for reasoning and structured JSON generation"
+  },
+  "82a5320868b9fe93011954589e8362363b03d43b876f249b60ceb154bb7cef56": {
+    "cached_input_tokens": 0,
+    "input_tokens": 150,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 14,
+    "seconds": 0.7682712919777259,
+    "text": "Vietnamese sentence embeddings for clustering and paraphrase mining"
+  },
+  "83bc157209676a3507d2018489d58857769e83ce25f3b404f71c3680706ee146": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.8034390830434859,
+    "text": "int4 text generation code instruction model"
+  },
+  "85a6004c14d1d1ddccd74584ebaaa204a3cf929d9344dd098381d93ba2e2099d": {
+    "cached_input_tokens": 0,
+    "input_tokens": 151,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 10,
+    "seconds": 0.5174783749971539,
+    "text": "summarization from meeting transcripts"
+  },
+  "86d5e7557d2e6657ee5708db1bda1ca57a3e2441f4a451af98ce8cbe4b9384ef": {
+    "cached_input_tokens": 0,
+    "input_tokens": 154,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 14,
+    "seconds": 0.7291212499840185,
+    "text": "token classification named entity recognition token spans people organizations sentence"
+  },
+  "895dcd80b7e3b7b0637f81086b50927dad917755c0bc34c5fb56a156426a1539": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.9768313750391826,
+    "text": "zero-shot image classification from text prompts"
+  },
+  "8a59baadfc1faf14e767fa0a8c8bcd3ff03201510cfdaa519e0ac1604077695e": {
+    "cached_input_tokens": 0,
+    "input_tokens": 150,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 14,
+    "seconds": 0.7461781670572236,
+    "text": "4B vision-language model for document and video analysis"
+  },
+  "8b2b7f75ca95fb4bdb49b38311dbcdebb17b9b3374ae13e2767209294c8b64ac": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.8801015829667449,
+    "text": "English conversational text generation preference-trained model"
+  },
+  "8b4dcef28e8a4585a01553a2187ac6c0932da2b79da349235131a5e19d20f8fd": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.6827521669911221,
+    "text": "Chinese text retrieval embeddings and reranking"
+  },
+  "8c99fdb7b858bc3f8be032f2a99eb2ebf6761ea834ffc36e07f74de4e691ef34": {
+    "cached_input_tokens": 0,
+    "input_tokens": 152,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.6706799580715597,
+    "text": "zero-shot text classification ONNX lightweight"
+  },
+  "8ccc2337ed80f2df9168ab14c78832dcfd361109d879ec66f1e49273980d5e03": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.8257912080734968,
+    "text": "chat generation model 64k context uncensored"
+  },
+  "8ce717afba8debfcf676f7084372f0740b446d6a5c6710362f37f53f3836f0d9": {
+    "cached_input_tokens": 0,
+    "input_tokens": 154,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 17,
+    "seconds": 0.7640269999392331,
+    "text": "sentence embeddings nomic-ai nomic embed text v1.5"
+  },
+  "8f00c38d6a72f482bacce09182fa7f0deeade921df637f93c8affddf6dba89e5": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.8060135409468785,
+    "text": "text classification sentiment analysis stock news positive negative neutral"
+  },
+  "8f8ac8fd41319d5844831afcaa0c6390ece6bfb18452556ba97586125697d653": {
+    "cached_input_tokens": 0,
+    "input_tokens": 150,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.7556048330152407,
+    "text": "bilingual text generation English Chinese open-source model"
+  },
+  "8fc4110db6dd5db050ee74d02a166774b7006d079499e29a51fafb8ac54f7413": {
+    "cached_input_tokens": 0,
+    "input_tokens": 152,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 8,
+    "seconds": 0.8178915419848636,
+    "text": "text-conditioned image segmentation"
+  },
+  "90e2cdb50ece52f20f3d31c7484289aa3568aba50cfddf5e012bfd1536f3ddaa": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.7885014589410275,
+    "text": "Norwegian masked language modeling for documents general-purpose"
+  },
+  "9280bbbcb9194663cfe1bbb743a262c1ef994266cca0ae26411331bf064f3221": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 10,
+    "seconds": 0.8413787910249084,
+    "text": "text classification toxicity harmful content moderation"
+  },
+  "93b3ec3bc590b761aa840ec9466cbe3c3292cab259f8633dcfc7e8f8b1759f43": {
+    "cached_input_tokens": 0,
+    "input_tokens": 152,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.7665346669964492,
+    "text": "computed tomography volumetric ink detection self-distilled"
+  },
+  "951b5b9e26194c5f854339be3f9488386ed029dd1c00e5459a3c20dd38076a8d": {
+    "cached_input_tokens": 0,
+    "input_tokens": 150,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.7032347499625757,
+    "text": "monocular depth estimation 3D Gaussian output"
+  },
+  "95312d14aedd91514e30b2dc9b19ebec81fe0e0bd74c2ff3a9fa0d373a53fe4b": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.795364125049673,
+    "text": "real-time object detection prompt-based class prediction"
+  },
+  "961ca4478001d6e3b017c3efce16df73d869d9f9a6a473c6e9a1ae80e3ad3286": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.5111766250338405,
+    "text": "financial sentiment analysis for news and tweets"
+  },
+  "980eb397dbd095de8d1958dde2504c7f9a2bd590bf149c7ae2d27d00b9a292dd": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.7212926669744775,
+    "text": "object detection vision model lightweight bounding boxes"
+  },
+  "9897df0be91910abae99835cbd202c2601991ce464a5567647d087c587c2a7dd": {
+    "cached_input_tokens": 0,
+    "input_tokens": 152,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 19,
+    "seconds": 0.5991508750012144,
+    "text": "conversational text generation for science tasks, Apache 2.0 license"
+  },
+  "99cad2fcba818f45b756786a47b8d0e7c0e09a7daeead38a6a660ae84983b9c3": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 10,
+    "seconds": 0.6358182079857215,
+    "text": "zero-shot text classification English CPU"
+  },
+  "9ac0155bf49a25ebde41e4c3792036b8764d28f73918d84a889617d195e31367": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.7181301669916138,
+    "text": "probabilistic time series forecasting with uncertainty estimation"
+  },
+  "9b87467b825d6851a8e01fb8a38dbb3260fd9794bc4ca4590ab101c648c4d33d": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 1.030553042073734,
+    "text": "automatic speech recognition Bengali fast offline deployment"
+  },
+  "9cc2bc02902bb684d5b2f93f2692166c128b4a4bea6c9f2ca9145210f12a41d5": {
+    "cached_input_tokens": 0,
+    "input_tokens": 150,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 15,
+    "seconds": 0.9496027500135824,
+    "text": "multimodal medical image reasoning for CT and MRI scans"
+  },
+  "9cef4e3732a489be229e7bcd030256a637ef5b9aef2aaf949a250f0529544d7b": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.8655067080399022,
+    "text": "text classification for text quality scoring lightweight transformer"
+  },
+  "9d248b01a7ed473e5642d8ae127ee636b17aec32635ceca88850b46bfa8b9fa4": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 10,
+    "seconds": 0.9156802089419216,
+    "text": "zero-shot time series anomaly detection"
+  },
+  "9dcb3f31fd63d88d2781767e35e309d8a956f365888e558062183802fd83cc5d": {
+    "cached_input_tokens": 0,
+    "input_tokens": 153,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 15,
+    "seconds": 0.8071791660040617,
+    "text": "vision-language chat model English Chinese int4 quantized fast"
+  },
+  "9fb386dacf88daae67d92db594e934c30bbdec2fb804b550761ce5117b18f698": {
+    "cached_input_tokens": 0,
+    "input_tokens": 151,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 14,
+    "seconds": 0.7716353749856353,
+    "text": "text-to-image generation realistic images sfw nsfw"
+  },
+  "a06ea6ac8c171857abcf67646579d6be8d4019548f9926290ceb768281ba3285": {
+    "cached_input_tokens": 0,
+    "input_tokens": 154,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 20,
+    "seconds": 0.5887403339147568,
+    "text": "cross-encoder reranking sentence similarity MS MARCO MiniLM-L6-v2"
+  },
+  "a10d36d3caa80edfb464de170cf28113a0a645f1d64959af511806ad92acc5ae": {
+    "cached_input_tokens": 0,
+    "input_tokens": 151,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.7180641249287874,
+    "text": "image-to-text generation 7B GPU deployment"
+  },
+  "a184a5f790fad6c86708d285be9e84281f62c61ce86d38ee3e145092b53deb97": {
+    "cached_input_tokens": 0,
+    "input_tokens": 152,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 17,
+    "seconds": 0.8313653749646619,
+    "text": "Apache-licensed image classification model trained on ImageNet for image embeddings"
+  },
+  "a1b6d0a086a4f4d1115fea9ff32d26c0b59ad6d6303570ddd14ac0ae6f864b32": {
+    "cached_input_tokens": 0,
+    "input_tokens": 150,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 16,
+    "seconds": 0.8540355829754844,
+    "text": "long-context instruction following 2B parameter model for mobile deployment"
+  },
+  "a2a92b072e5df6b0762f73af9ed7e751eb2b88163031d2813529617abf6f375a": {
+    "cached_input_tokens": 0,
+    "input_tokens": 162,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 31,
+    "seconds": 0.7504616250516847,
+    "text": "text generation, instruction-tuned LLM, exact repo mlx-community/Llama-3.2-1B-Instruct-4bit"
+  },
+  "a44967ca421784463d8eef2b3082d0b2acb61b133218c2a1a5166fc775a1df6b": {
+    "cached_input_tokens": 0,
+    "input_tokens": 154,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.536526249954477,
+    "text": "document question answering invoice OCR total extraction"
+  },
+  "a52bccd5053130cdb9a418fccef8a5179ea89ba08b81aadaf8a4d1d62e22f9ae": {
+    "cached_input_tokens": 0,
+    "input_tokens": 145,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.6804215419106185,
+    "text": "English financial sentiment classification for stock market text"
+  },
+  "a5628508e0b05d39a37b4eac98d4a47708c1009bdc588ba516cc0e6289c31b67": {
+    "cached_input_tokens": 0,
+    "input_tokens": 146,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 10,
+    "seconds": 0.6370043330825865,
+    "text": "text classification abusive language detection English"
+  },
+  "a7eeea4ecaa71ff70f64a45afb8f5585e224252f6a6ff70a6baf3d2c79f4c5e8": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.7233677089679986,
+    "text": "English extractive question answering, fast lightweight model"
+  },
+  "a8466f2aa84ea09c09b544b8b97e4f47edc6cc01c713fbca26e556b86d94a5a4": {
+    "cached_input_tokens": 0,
+    "input_tokens": 146,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 8,
+    "seconds": 0.6634798330487683,
+    "text": "text generation evaluation model"
+  },
+  "a88d48d0ba28ba02c2d66d59bda428e8ee1ac8effad39800ff70c5e11f94bc11": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.7396084589418024,
+    "text": "French English machine translation, MIT licensed"
+  },
+  "aaef066ed070da3a1c9e26e8ab3db3ae99523686be201b642a6e967f78e76d26": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 1.128957042004913,
+    "text": "text-to-image generation anime character illustration detailed style"
+  },
+  "abf45bd96851c850123bf70514d2a971e64746f0285acaf521059802faf579a3": {
+    "cached_input_tokens": 0,
+    "input_tokens": 152,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 14,
+    "seconds": 0.6875569999683648,
+    "text": "Vietnamese sentence embeddings 768-dim for classification"
+  },
+  "ac46b632b60dfa9cc4e3750f27f2c73d99741645f382ab0896e958a942d87142": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 9,
+    "seconds": 0.6170910419896245,
+    "text": "image classification small pretrained model"
+  },
+  "ac4ae531db21bd6c68c12a935c41679877ffce46366f682f030469a549ddab2f": {
+    "cached_input_tokens": 0,
+    "input_tokens": 151,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 16,
+    "seconds": 0.9046057920204476,
+    "text": "causal language modeling text generation chat Apache-2.0"
+  },
+  "ad00a4393e34a49d8ab75c42bf70a1e20c0603e5e31639b04fd5b29ad4d8f0c8": {
+    "cached_input_tokens": 0,
+    "input_tokens": 156,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 17,
+    "seconds": 1.0345173330279067,
+    "text": "time series forecasting Apache-2.0 under 10M parameters"
+  },
+  "ad8802b69fd386c3b6eb02f5741af6223c1015f7c2ef695bfa232f025d539bef": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.677957292064093,
+    "text": "English fill-mask language model for sentence completion"
+  },
+  "ae1ab44f5bb0e5d8844a5041f9b05874440eb426d71abf637611e1f577b6683e": {
+    "cached_input_tokens": 0,
+    "input_tokens": 151,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 15,
+    "seconds": 0.7084449999965727,
+    "text": "int8 cross-encoder reranking for information retrieval search"
+  },
+  "ae6bca1516d0b179829790428e79a096d1e621a4ee4c66cfd0cbd6f58ca503ad": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.7686693749856204,
+    "text": "automatic speech recognition Chinese dialects end-to-end"
+  },
+  "aec301e804848e07e83ebeb0cccf321b5a1ab48044e7ab37dfcd79640c445489": {
+    "cached_input_tokens": 0,
+    "input_tokens": 152,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 16,
+    "seconds": 0.6851106249960139,
+    "text": "apache-2.0 causal language model for English and Chinese"
+  },
+  "b01dcc7fefdef7bedfd772afe70a7d4d71d5af969e526eae105332f3a5de34b9": {
+    "cached_input_tokens": 0,
+    "input_tokens": 154,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 9,
+    "seconds": 0.8628188750008121,
+    "text": "time series forecasting zero-shot"
+  },
+  "b06fdc66e21a0d16418320c2913b17413e294122743e89c4d89608d6ff2a2bfe": {
+    "cached_input_tokens": 0,
+    "input_tokens": 152,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.8991594580002129,
+    "text": "tabular regression model under 30M parameters"
+  },
+  "b262ea359ee134c3763d7d60e63f3509035b4be27301356bf229d1eaf96945d9": {
+    "cached_input_tokens": 0,
+    "input_tokens": 151,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 14,
+    "seconds": 1.2078162080142647,
+    "text": "large 4-expert text generation model leaderboard tasks"
+  },
+  "b273266f4be3e56777a867623da4523d1cf358564be6dc028ba8ffce129d0bcb": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.5202676670160145,
+    "text": "multimodal visual question answering model small size"
+  },
+  "b2f9e87789c76f6577ab1c164e9b1c1d82dfef8452a03ae363b40d7ce004e474": {
+    "cached_input_tokens": 0,
+    "input_tokens": 157,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 18,
+    "seconds": 0.776131417020224,
+    "text": "sentence similarity embeddings English Apache-2.0 under 30M parameters"
+  },
+  "b32dcce503dee73b068de81784e63b7288189d7452cefad61b08428b354d0f50": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 18,
+    "seconds": 0.6496177499648184,
+    "text": "document image question answering long-context multimodal reasoning 1M token context"
+  },
+  "b33303ac9ebe57efdb2ee7fd2707f44e6a4d3d569a9282d4c122a4fab055f609": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.7055183330085129,
+    "text": "sentence embeddings semantic search multilingual English German Spanish"
+  },
+  "b4b2b86c373d1dbdd6ce91518950e0327bd28ea004f024d94bd94c38ec78bb48": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.4730131250107661,
+    "text": "text generation model with optimized CUDA kernels"
+  },
+  "b699928cde0e3d5b4635591fed8887b69782d4a1b0030f977f0542becc7c2426": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.8160734169650823,
+    "text": "open-vocabulary object detection for batched images"
+  },
+  "b83724568ac07772b01e21cb9fabca9746f1730908631cfd613e444988faa0d3": {
+    "cached_input_tokens": 0,
+    "input_tokens": 150,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 1.0896160000702366,
+    "text": "homography estimation image pairs lightweight fast"
+  },
+  "b9cff13549a784aa892f6aa2a484e589272f0e3ff18d4b593196c5628082a33c": {
+    "cached_input_tokens": 0,
+    "input_tokens": 152,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 16,
+    "seconds": 0.652704207925126,
+    "text": "T5 Small checkpoint Google pre-trained text-to-text generation model"
+  },
+  "bb50a3f11971f4724f4a1a5e598abb1c454f88116affc1da3c22fe2937f9de68": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 14,
+    "seconds": 0.6986163330730051,
+    "text": "small transformer for fine-tuning, float32 precision"
+  },
+  "bb75ef0ea5c3a410e8154459c2c9ba9b429c6c01846c09cf8741ca2c7b32d4b3": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.46781658299732953,
+    "text": "chat model for data analysis and creative writing"
+  },
+  "bb96e3f71a9d44ea553ef02a9d8660718dd0656e9dde8c9bfcc98e55cb31d8e0": {
+    "cached_input_tokens": 0,
+    "input_tokens": 153,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 16,
+    "seconds": 0.7551711249398068,
+    "text": "end-of-utterance classification for speech, English and Spanish"
+  },
+  "bcf83d6ddad472696a0cbe745b96e7e83296d1663e63af8a77498540497e5b93": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 14,
+    "seconds": 0.9964747499907389,
+    "text": "instruction-tuned tool-use text generation 20B"
+  },
+  "bdf02bad25ccbdfbd0bbfe6e3bdb548ca54c26d0372f74340c46422570d8c175": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.6477459170855582,
+    "text": "Vietnamese masked language modeling for NLP tasks"
+  },
+  "c1569eeb3215a46212615a13bcc48dc7d266fe2707f631b02aebc36369cfb43f": {
+    "cached_input_tokens": 0,
+    "input_tokens": 151,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 1.311438542092219,
+    "text": "speech enhancement 16kHz mono English"
+  },
+  "c18e0dd717117a26dc4cdfb05000c8e7fd92b42fd2ea6300fa36c56ede8a31c3": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 16,
+    "seconds": 0.7183599999407306,
+    "text": "conversational text generation diffusion decoding 8B parameter model"
+  },
+  "c1bcbde35e0d92e0a7160c3fa8d0ecb9033223decffaad68ee673b2d0f7f6305": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 14,
+    "seconds": 0.5471187080256641,
+    "text": "multilingual scene text OCR and text understanding from images"
+  },
+  "c23a1648d39e239f2f6ff2e74205847e6432a6c55b4239a04602c81fb8a6aa91": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.6180153340101242,
+    "text": "English dialogue model for helpful harmless responses"
+  },
+  "c32a5b197592990f4b4b584516d63e61a442cd5166b161acab6cb24cd5c107b5": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.8113834999967366,
+    "text": "fill-mask long-context transformer efficient model"
+  },
+  "c35804591fbecaabab5ad6619289595d8e009471806b3c8c5ca9f5bb244b37d2": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.8261176249943674,
+    "text": "Polish sentence similarity embeddings semantic search encoder"
+  },
+  "c3bf644d2f0c9381106a4832538b6a841a649d98dbfc016fcf36f0d061d5d6b5": {
+    "cached_input_tokens": 0,
+    "input_tokens": 152,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 15,
+    "seconds": 0.5876489171059802,
+    "text": "text-to-music generation and music continuation, open-source"
+  },
+  "c695abe6d2e274737508181a7665d36f8162aa3195a21702ebe5aca629f7118b": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.8177078330190852,
+    "text": "small edge text generation model with function calling"
+  },
+  "c697a50e8106e40f9f93d14f30584ad7424790380bed40f708ef6078cdf6569d": {
+    "cached_input_tokens": 0,
+    "input_tokens": 152,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 14,
+    "seconds": 0.6929933340288699,
+    "text": "Japanese automatic speech recognition Apache-2.0 licensed"
+  },
+  "c6dfc1f8cb2a131817aac0f75029d5808f5dcadac5fa687852a738c1a92eca47": {
+    "cached_input_tokens": 0,
+    "input_tokens": 151,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 1.0162339580710977,
+    "text": "text generation preference-tuned personalized replies English"
+  },
+  "c6ecbe68681842974beff9768881bf4fe46a86f1384f3ced5be0ec7a3630eda6": {
+    "cached_input_tokens": 0,
+    "input_tokens": 156,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 18,
+    "seconds": 0.5987100419588387,
+    "text": "text generation English causal language model interpretability 1.4B parameters"
+  },
+  "c7346fb142a50daf57e3922126a729a7307518fecf8a8e903882af1141de48c4": {
+    "cached_input_tokens": 0,
+    "input_tokens": 150,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 2.22541008295957,
+    "text": "genomics sequence modeling multi-species fast inference"
+  },
+  "c73f3bb940fbaf60fcf4cadcb3cd461831b17cfc154a7e4a11805b5c0cbbd9ca": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 20,
+    "seconds": 0.7396447500213981,
+    "text": "English-Japanese text generation model, Apache 2.0 license, complex prompts"
+  },
+  "c7a8c8adcb8b6f8612556157976e8952cd1086b462f6c651e2ce387c37023150": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.831055958988145,
+    "text": "text-to-image LoRA portrait generation celebrities"
+  },
+  "c9ec16c9a6b43a22c949e3e43efd299d5c6e41a4f5f232f8598274f719db009b": {
+    "cached_input_tokens": 0,
+    "input_tokens": 154,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 19,
+    "seconds": 0.7811846249969676,
+    "text": "3D image segmentation for Herculaneum papyrus ink, fast inference"
+  },
+  "ca8a5a3f9546f8d36ebb36337276812e7b2be79e381406a72be2a0d1a3a0a890": {
+    "cached_input_tokens": 0,
+    "input_tokens": 145,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 10,
+    "seconds": 0.621848416980356,
+    "text": "English AI-generated text detection model"
+  },
+  "caf4eab980da04338a4be95262571844af1111a19062ec3414524065c2de4129": {
+    "cached_input_tokens": 0,
+    "input_tokens": 155,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 25,
+    "seconds": 1.128507542074658,
+    "text": "causal language model chat, Linux, SGLang or vLLM, AMD MI355 GPU deployment"
+  },
+  "cb6392cab5e9e26681d133db402206d858c2c20134dc662dd7716d95276e3065": {
+    "cached_input_tokens": 0,
+    "input_tokens": 146,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.5474592079408467,
+    "text": "bilingual conversational assistant text generation model"
+  },
+  "cc9024e89f98a3971231a3fd621b22e5b9771af2274bc78d836d771a8e48b470": {
+    "cached_input_tokens": 0,
+    "input_tokens": 151,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 14,
+    "seconds": 0.5796522910241038,
+    "text": "Bengali automatic speech recognition model for audio transcription"
+  },
+  "cd81fd244030190814ee3d12aaf68324e6c942d7cc8cf02146658803c63381c9": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 10,
+    "seconds": 0.753776291036047,
+    "text": "multilingual long-context text generation"
+  },
+  "cdb95d052739127e3185d9db05b5819b85545e5eba63649cca7d6ad0b6aa42b2": {
+    "cached_input_tokens": 0,
+    "input_tokens": 155,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 21,
+    "seconds": 0.8195314999902621,
+    "text": "multilingual text-to-music generation, local inference, under 4GB VRAM"
+  },
+  "ce2fa850ebfcfcae79982c68d479a40f444042c940b1e192d17973b724509e6b": {
+    "cached_input_tokens": 0,
+    "input_tokens": 150,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 15,
+    "seconds": 0.7415732919471338,
+    "text": "Japanese automatic speech recognition with speaker diarization and punctuation restoration"
+  },
+  "ce3c54406918f1a283087e68adb668177af30d2b3c3009841117cdd09d4edc17": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.8188698330195621,
+    "text": "question answering cased English documents small model"
+  },
+  "ce581b3684cd88458eeb47a7c619c87dfe22671e20889bbfe6ac3adc47180a5f": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 14,
+    "seconds": 1.0524245830019936,
+    "text": "causal language model 370M parameters text generation"
+  },
+  "cf0740685b769ea959c98db545e1de259d8eedb6ab175457a52dd334e4d0f969": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 10,
+    "seconds": 0.6733673749258742,
+    "text": "text generation large merged expert model"
+  },
+  "cf2d785cc403dd8b500354463cf6305e15794864d57f0a96b9096110fe241365": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 10,
+    "seconds": 0.6736119999550283,
+    "text": "German text generation small GPT model"
+  },
+  "d2512731067e11cbd13396806b6e7e25a38fd518f7303bcd4380622b7a5f7187": {
+    "cached_input_tokens": 0,
+    "input_tokens": 152,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 15,
+    "seconds": 0.8310846249805763,
+    "text": "zero-shot text classification, 2M parameters or fewer"
+  },
+  "d356609a1fde52c08787de2ddd8ca46eb38be6fe5aaed37815776dce99794a63": {
+    "cached_input_tokens": 0,
+    "input_tokens": 151,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 9,
+    "seconds": 0.7649402080569416,
+    "text": "speech enhancement English PyTorch"
+  },
+  "d455d89f11b1cc9c6a09a7583c6671b42147a27d6c58e847edc16553dce1597d": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 15,
+    "seconds": 0.8101035830331966,
+    "text": "token classification / named entity recognition chemical mentions clinical records fast"
+  },
+  "d4b405b3e1faf9ab056e94b59a56ff1d731fafa9ca3452fcb32636e0e65ba5a8": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 10,
+    "seconds": 0.6910895840264857,
+    "text": "time series forecasting pretrained foundation model"
+  },
+  "d5942ec741668a01d54f1d1995b79d556c5acfa6d6711595822f72bfaee7c12c": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.7226447080029175,
+    "text": "English sentence embeddings for semantic search on long documents"
+  },
+  "d6b75b0840ea55cb653cc21cf9a1ff4262372a1bcca8a5b21c6a17d4b278be09": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 6.602195917046629,
+    "text": "masked language modeling protein sequence uppercase amino acids"
+  },
+  "d711a635f90f79992a3e30421c169dbbfe157eecde0a0ba0091e07f4c088ff45": {
+    "cached_input_tokens": 0,
+    "input_tokens": 152,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 1.1363702089292929,
+    "text": "Japanese OCR for comics vertical text recognition"
+  },
+  "d73592a2567987b621a4c0c61c635bee2676162fb3d0e7e9ab29a38f19c99603": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 15,
+    "seconds": 0.735950208036229,
+    "text": "zero-shot time series forecasting for sparse high-dimensional time series"
+  },
+  "d7f27ee5a8bbcf65c7bd186887f028f8e70af277be71b86be73c6b471a35a0bb": {
+    "cached_input_tokens": 0,
+    "input_tokens": 155,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 14,
+    "seconds": 0.7621939170639962,
+    "text": "voice activity detection on audio recording for ONNX deployment"
+  },
+  "d833e8d23d86b7896c58e477a18932296f6d35893d78fd9765d2c4543f863f95": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.562543582986109,
+    "text": "scientific reasoning chat model fast inference"
+  },
+  "d863cb0a85520e5ea9efe5dcf57741c04b668acb95270f539597a086cf0e07ac": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 9,
+    "seconds": 0.7860096249496564,
+    "text": "Japanese text generation lightweight transformer"
+  },
+  "da247177f46aa443cbf7f235f5537421453a764113ec9bd084b454405bae4bf7": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.8347855410538614,
+    "text": "protein language model fine-tuning for downstream tasks"
+  },
+  "dbf4d56114d73065b127612e3bef5ed6cadb34a96d17400f7ba671acd069cc12": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.6797706669894978,
+    "text": "English monocular depth estimation with fine detail"
+  },
+  "dc400cf1791bab34c38f7dea3e4a1a2bb602bb74d9a91dc8ac6f9bf64fb8d103": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 10,
+    "seconds": 0.668430416029878,
+    "text": "question answering embeddings for Wikipedia corpus"
+  },
+  "dc7297acbb0f2b156df203189144374d9ebc82004be0f373f1687380fffe4b1d": {
+    "cached_input_tokens": 0,
+    "input_tokens": 154,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 18,
+    "seconds": 0.5194995000492781,
+    "text": "multilingual vision-language model, 4-bit quantized, lightweight deployment"
+  },
+  "dc892c0a22ed7c3e8db68ffd5c595bc9009421fd7642befa118e214314a1c52c": {
+    "cached_input_tokens": 0,
+    "input_tokens": 155,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 7,
+    "seconds": 0.8259052499197423,
+    "text": "image captioning"
+  },
+  "de2f1bf1bd1b4bf4f8be2f0dbd4a57a9e2e5fd70cba1dfcbaa4bcd320f9b641b": {
+    "cached_input_tokens": 0,
+    "input_tokens": 154,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.6899539589649066,
+    "text": "zero-shot text classification Apache 2.0"
+  },
+  "de9c46683532145baf4654072b586c7dc05c49af1ce4ab377b429a3c47f5e039": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.9775427090935409,
+    "text": "image quality assessment model English non-reasoning"
+  },
+  "dfa91e6af6ecb9988e42c5db5cd368cd2c3717fca38fe22d7b88f916808b3fbc": {
+    "cached_input_tokens": 0,
+    "input_tokens": 157,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.7597074579680339,
+    "text": "text reranking query-passage relevance reranker"
+  },
+  "e01086219b4ee164b3a9a6e97dcbd981c05baa7b045b59a52c2341dfb791a55a": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.593550540972501,
+    "text": "sentiment analysis for crypto and macroeconomic text"
+  },
+  "e02a44f7f04a98f6cfd6c39dd088b8d976ea15a4ed080b519ea82efb36bf0f6a": {
+    "cached_input_tokens": 0,
+    "input_tokens": 153,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 16,
+    "seconds": 0.7461504579987377,
+    "text": "text generation bilingual 7B 4-bit quantized model"
+  },
+  "e080e4d6fffa87924cb3a3fe3c161c6a1a346b84851fc4d8b7bcaf71fba38733": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 17,
+    "seconds": 0.5839795829961076,
+    "text": "multilingual instruction-following chat model with function calling English German Spanish"
+  },
+  "e2d140494f9eb6adee4088fe37b4f869e9d02328dea1339f3892f693acf89a17": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 16,
+    "seconds": 0.8590442920103669,
+    "text": "multilingual vision-language model for optical character recognition and chart understanding"
+  },
+  "e2f0f37e4460c9ba1f22ca97c40d6bf721a4e5b1d12f0fe0ec65fada00231a7e": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.7507062089862302,
+    "text": "text classification toxic language detection English chat"
+  },
+  "e42f1a196c43985ad2095db9821b0ce25587c8ff9edadadf5509932ab54c036b": {
+    "cached_input_tokens": 0,
+    "input_tokens": 146,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 10,
+    "seconds": 0.8310794590506703,
+    "text": "open source image-text retrieval model"
+  },
+  "e4a8d7c5d674d7f2ae94e7bcc49db46c93967b22780188510d12a0bab4e03807": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.6999791659181938,
+    "text": "image question answering conversational vision-language model"
+  },
+  "e4b5af770874ffcfa9c2454e43f0d4aae22e2efbdf5b2c50fef01a7fb371c81e": {
+    "cached_input_tokens": 0,
+    "input_tokens": 151,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.6540317920735106,
+    "text": "unconditional image generation, <5M parameters"
+  },
+  "e4ba6f71c6f8cce5f40208e2b86a85da7b4afd98ffcb5e09ef4096a543f2a1f8": {
+    "cached_input_tokens": 0,
+    "input_tokens": 151,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 15,
+    "seconds": 0.8765461670700461,
+    "text": "self-supervised vision backbone for 518x518 images"
+  },
+  "e534c5cb2e236b7afb9b824e950fd2c6e978023b7a961574867477c41583ab1d": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.8657195830019191,
+    "text": "Basque automatic speech recognition, no language model"
+  },
+  "e698769b0c6586894a3699e8e86692b0b0bd26d06f6ebe78b9e8d61d8060ec39": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 1.1009278339333832,
+    "text": "code similarity embeddings open-source search 7B"
+  },
+  "e6b70e42e4f9fef48f0daeccf54956f34ed7118f09d440cdd4a44791456b4c50": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 14,
+    "seconds": 0.9515384170226753,
+    "text": "instruction-tuned conversational LLM with function calling"
+  },
+  "e6ce5ef979a121829d8ababd7e0cc1d7d2e783497f4f2291aa829f748a681345": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.6531510000349954,
+    "text": "German text generation fine-tuning model"
+  },
+  "e71da8ef8a39863f1118435f0d27b0199114b123677d7ba80e9c7f403da558d2": {
+    "cached_input_tokens": 0,
+    "input_tokens": 146,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 9,
+    "seconds": 0.8422742080874741,
+    "text": "financial sentiment analysis English text"
+  },
+  "e7c272a9180577706bf45bef3a5c216c1dbc1b42659ae7aa223c18395d099582": {
+    "cached_input_tokens": 0,
+    "input_tokens": 163,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 21,
+    "seconds": 1.4372125840745866,
+    "text": "Qwen2.5-7B-Instruct AWQ quantized causal language model"
+  },
+  "e8eb69a56ac3ec3cd09b8e820c73a047176654376b91a6d2ef1f84d9448ee4ce": {
+    "cached_input_tokens": 0,
+    "input_tokens": 156,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 17,
+    "seconds": 0.8045203749788925,
+    "text": "English text summarization Apache-2.0 <=70M parameters"
+  },
+  "e9d89d4e3ced0ecdc9d9440e98824ab240eeffa3a5658c94190afc0903ce6366": {
+    "cached_input_tokens": 0,
+    "input_tokens": 151,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 14,
+    "seconds": 0.9953216249123216,
+    "text": "3D segmentation for micro-CT papyrus scans"
+  },
+  "ea3b5dab01800bb3922b0e36e5ee15312bf778ccebd87753f7faaaac75863dcc": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.6883854160550982,
+    "text": "7B conversational language model with system prompt control"
+  },
+  "ea851505ab626e9d89a3aa039aa0d9bcbce7c75f1b99ecec6037aa583772c4a5": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 1.013050084002316,
+    "text": "DNA sequence embeddings genomics sequence-to-vector representation"
+  },
+  "ea8f8d429817bf2569d8e6e4e08fd6f4fe6e68bc70c59ca728935c4d69e94cc2": {
+    "cached_input_tokens": 0,
+    "input_tokens": 150,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.7517281250329688,
+    "text": "image classification 224x224 fast inference"
+  },
+  "ead0c09b81284b4da3cddb5236965017a3c37d8f26a3e4b096a73594efbd36f7": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 16,
+    "seconds": 0.6766516249626875,
+    "text": "34B parameter conversational text generation model for reasoning and question answering"
+  },
+  "eafb1169537d8ce48750c4d2fb28d644a960f953d676f5d96e2fb79a165884d4": {
+    "cached_input_tokens": 0,
+    "input_tokens": 146,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.8745449159760028,
+    "text": "masked language modeling for human DNA sequences"
+  },
+  "ebe3fd45b90c207b9606f73e137aebe6cbcbf608aca70e79b851362fa1ca628b": {
+    "cached_input_tokens": 0,
+    "input_tokens": 160,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 20,
+    "seconds": 0.5912965839961544,
+    "text": "Meta-Llama-3.1-8B-Instruct GGUF chat model"
+  },
+  "ec04fc404e4d742779e8c2b921a837e308a22a656d9b572ebf842bf18ceb8d76": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 14,
+    "seconds": 0.7154532499844208,
+    "text": "computer vision camera pose estimation and depth prediction non-commercial"
+  },
+  "ec8e846206cae3480194ceb9f4968ca58d79fd3185ce577ebc5dd3b3411f52fa": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 10,
+    "seconds": 0.9898116249823943,
+    "text": "image feature extraction for image classification"
+  },
+  "ec96f4c12d6f4d2565f5e2217c2added668e1403d10ea042fc52007321d82ec8": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.5788188750157133,
+    "text": "object detection for images, fast inference"
+  },
+  "ef47f35e75270b901e91f66a5663db6efc78ad213e2ae0d6f64332c7a40ff245": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.7455204159487039,
+    "text": "image-to-text image quality assessment reasoning from photos"
+  },
+  "f006949b602c8c27838091f4302b9458d42e89228e96180ec4b92e6357fb58a4": {
+    "cached_input_tokens": 0,
+    "input_tokens": 155,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 19,
+    "seconds": 0.7286214170744643,
+    "text": "causal language model English Apache-2.0 deduplicated training data"
+  },
+  "f00b074cca9ed46be9f4ffaa6a1dbee99473c38ac3d2ab13bfbac19fbdb0c06a": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.6729872910073027,
+    "text": "Basque automatic speech recognition for audio clips"
+  },
+  "f0ff9f3229d893abf33fd566274c1bbb9e034c19e871e68da8ae9c6df671ebdb": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 14,
+    "seconds": 0.7706783330067992,
+    "text": "multi-vector document retrieval from images fast image embedding search"
+  },
+  "f120ddb83c0051da0a2f59c584c880c59009f983d2e68289d0fa758254b40859": {
+    "cached_input_tokens": 0,
+    "input_tokens": 150,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.8544203330529854,
+    "text": "zero-shot text classification ONNX fast deployment"
+  },
+  "f1fd046b1a884b210bc9cc9b563888cc183b1414d9c49a41d6c77e2a925d97e4": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.9368217500159517,
+    "text": "multilingual tokenization for robotics tool calling"
+  },
+  "f21e616e890f36438568be6ece6b9262ac4e140f40267cd4175ecf118b22fbab": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.6147128329612315,
+    "text": "image keypoint detection for pose estimation"
+  },
+  "f2da25746430f6b13e37085ac073aceff885b4d2175fd047da27b08fbaa46319": {
+    "cached_input_tokens": 0,
+    "input_tokens": 146,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 9,
+    "seconds": 0.6298269579419866,
+    "text": "image classification facial expression recognition"
+  },
+  "f30f15f31b56b1fd645c97f90581c8383ae06e5fb6f1058affdfe44b22d1adc4": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 9,
+    "seconds": 0.7422514170175418,
+    "text": "visual document retrieval English metadata"
+  },
+  "f3e608f8a6c034c13e92514436095ea749454cf0ea7c71005409e45500e80456": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 10,
+    "seconds": 0.7946249159285799,
+    "text": "image restoration colorization old photographs"
+  },
+  "f493bfe31000216eaa61ff65f1db42b691b5b9f1a7fed157ff036e7813f7b3e2": {
+    "cached_input_tokens": 0,
+    "input_tokens": 162,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 30,
+    "seconds": 0.9503195839934051,
+    "text": "text generation model card for unsloth/Meta-Llama-3.1-8B-Instruct-bnb-4bit"
+  },
+  "f4e1b513d64598337a748f68abec93deffcf33a9e293c359fd09e60d5a44e325": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 9,
+    "seconds": 0.8129833750426769,
+    "text": "vision-language model English Chinese"
+  },
+  "f571bd14c0b18b799f2e5abc859c708a40a3ad0f18dc608ec637fff24a61c59a": {
+    "cached_input_tokens": 0,
+    "input_tokens": 151,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 17,
+    "seconds": 0.7484737089835107,
+    "text": "chatbot text generation 55B active parameters vLLM deployment"
+  },
+  "f5b15feaded51492bd579a9eaa759cf544259f906e924cf4e422329f6c0c1d9c": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 1.01578845793847,
+    "text": "text-to-song generation editable chords lyrics"
+  },
+  "f6727d02af6637cf57d122a5335b1874f51eabe738979a9b2a85f28f25a012cc": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.7364305830560625,
+    "text": "English biomedical named entity recognition drug discovery"
+  },
+  "f685456ea3bc76271c035b768c073b3382111b61167be439f951a8c4fb841e8e": {
+    "cached_input_tokens": 0,
+    "input_tokens": 146,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 10,
+    "seconds": 0.6957013750215992,
+    "text": "Chinese sentence similarity embeddings for retrieval"
+  },
+  "f73940faa8922996d838056d315807dfd6f90b3d8a9d65d79050410ea826a43b": {
+    "cached_input_tokens": 0,
+    "input_tokens": 153,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 16,
+    "seconds": 0.644469959079288,
+    "text": "image embeddings for ImageNet-style photos, 28M parameters"
+  },
+  "f78b601cdb76345e2b83013defb95188d5d487b0afed6ea66bb89878d5cbe624": {
+    "cached_input_tokens": 0,
+    "input_tokens": 151,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 15,
+    "seconds": 0.6708725419593975,
+    "text": "image embeddings for object retrieval, unsupervised feature extraction"
+  },
+  "f9acc0e5c30767b91921064aa5f60bef44c247b6aa901e455e98796c91133136": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 14,
+    "seconds": 3.9552152500255033,
+    "text": "multilingual token classification / named entity recognition custom labels"
+  },
+  "f9bfddd0d205f2aaf78230e12f25f4d53cfc3f3d55b472ffefc3fe8b72b84d09": {
+    "cached_input_tokens": 0,
+    "input_tokens": 150,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 17,
+    "seconds": 0.6728709579911083,
+    "text": "Norwegian masked language model for fill-in-the-blank text completion"
+  },
+  "fa3cef2d1fcff07e3006e4e471e8d1e9522ecff61087da319aa89e2e3dff7d3c": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 13,
+    "seconds": 0.6662932090694085,
+    "text": "multivariate time series forecasting for observability metrics"
+  },
+  "fa870a6bec6a7331513ce7f08b95db0db2b2e24918cdd9ebf3a6d62deeb69eee": {
+    "cached_input_tokens": 0,
+    "input_tokens": 154,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 16,
+    "seconds": 1.1667309999465942,
+    "text": "English speech enhancement audio-to-audio BSD 3-Clause license"
+  },
+  "fb0b3eb1d02239f5daee14c23f21e6bf8d4724b1e0c1858e86512e28c39262b8": {
+    "cached_input_tokens": 0,
+    "input_tokens": 149,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 21,
+    "seconds": 0.7954418329754844,
+    "text": "image segmentation from text prompts, CLIPSeg, refined on RD64/CIDAS"
+  },
+  "fb234205e3d8549bc2098c358f130ef3a65e4184be8df11b6dc1fb0bd20878eb": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 10,
+    "seconds": 0.6626379999797791,
+    "text": "zero-shot text classification English documents"
+  },
+  "fb3a606f803631ac5a6758beae394472577984a948a35da15633570854d5f932": {
+    "cached_input_tokens": 0,
+    "input_tokens": 151,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 16,
+    "seconds": 0.7175317079527304,
+    "text": "text generation causal language model roleplay chat 8B fast"
+  },
+  "fc00ba6380466995244a044267fdd11a5e987bf9326c5b1a5db069268690f751": {
+    "cached_input_tokens": 0,
+    "input_tokens": 158,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 20,
+    "seconds": 0.9067664579488337,
+    "text": "extractive question answering English under 70M parameters Apache-2.0 license"
+  },
+  "fc16a90ae63b14e8e54b962a0ce33ed9143d0a7a857802ca5b6e25a747ab1821": {
+    "cached_input_tokens": 0,
+    "input_tokens": 151,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 14,
+    "seconds": 0.9559657910140231,
+    "text": "english conversational instruction following causal language model 8B"
+  },
+  "fde03aef7f24f42042c3a91d3369431d1faa0908bb6c8a21f269cdb0b1656163": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 11,
+    "seconds": 0.6583070419728756,
+    "text": "Russian sentence embeddings news Wikipedia fast"
+  },
+  "fe3de3a9b1d3d1ec325d5193e2017fdd5e1ee0a282902fd8da8a3bce9feb6740": {
+    "cached_input_tokens": 0,
+    "input_tokens": 152,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 16,
+    "seconds": 0.7565566669218242,
+    "text": "English text generation assistant MXFP4 weights and activations model"
+  },
+  "fef6ec0ceaf2e4e52297edb36da5e15c8310c23a7496b5869ed94576d39d97e8": {
+    "cached_input_tokens": 0,
+    "input_tokens": 147,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 16,
+    "seconds": 0.7210090000880882,
+    "text": "English visual document retrieval for PDFs, multimodal document retrieval model"
+  },
+  "ff24cf8aa71547683c697c8e627ac72e8280bdc1dd007a594a691d329b2907d3": {
+    "cached_input_tokens": 0,
+    "input_tokens": 152,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 15,
+    "seconds": 0.9066798749845475,
+    "text": "fill-mask on DNA sequences small 100M parameter model"
+  },
+  "ff51b8f0e291bb40ef1c28a86788af23fa2c67c4312815fe729ed7292b961635": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 10,
+    "seconds": 0.851772041991353,
+    "text": "image-text retrieval open model fast"
+  },
+  "ffe7e55f7f1281cf90c927573b93ac08536a6b36c51e4d37b8ef6c77de58dffb": {
+    "cached_input_tokens": 0,
+    "input_tokens": 148,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "output_tokens": 12,
+    "seconds": 0.941115333000198,
+    "text": "text-to-image anime art generation vibrant colors"
+  }
+}

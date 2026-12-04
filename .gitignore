@@ -10,6 +10,9 @@ data_sample_random.json
 data/*
 !data/ground_truth.csv
 !data/retrieval_holdout.jsonl
+!data/benchmark_rewrites.json
+!data/benchmark_answers.json
+!data/benchmark_finalists.json
 models/
 PLAN.md
 REPOSITIONING_PLAN.md

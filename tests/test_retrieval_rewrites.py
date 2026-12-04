@@ -51,3 +51,20 @@ def test_response_cache_resumes_and_keys_by_full_request(tmp_path):
     assert collect_responses([first], path, fake, workers=1) == cached
     collect_responses([second], path, fake, workers=1)
     assert calls == [first, second]
+
+
+def test_frozen_rewrite_cache_covers_both_benchmarks():
+    import csv
+    from pathlib import Path
+
+    from retrieval_holdout import HOLDOUT_PATH, load_cases
+    from retrieval_rewrites import EVAL_MODEL, rewrite_request
+
+    with Path("data/ground_truth.csv").open(encoding="utf-8", newline="") as source:
+        queries = [row["question"] for row in csv.DictReader(source)]
+    queries += [case["query"] for case in load_cases(HOLDOUT_PATH)]
+    requests = [rewrite_request(query) for query in queries]
+    cache = collect_responses(requests, Path("data/benchmark_rewrites.json"), call=None)
+
+    assert len(cache) == 360
+    assert all(row["model"] == EVAL_MODEL for row in cache.values())

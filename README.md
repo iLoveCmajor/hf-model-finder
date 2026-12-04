@@ -88,7 +88,7 @@ The corpus is a **curated snapshot of popular models**, not the whole Hub:
 
 ## Evaluation
 
-Experiments A–E below document the September 2026 pipeline and its original answer prompt.
+The [retrieval follow-up](docs/retrieval-results.md) covers embedding width, vector-first hybrid, query rewriting, the hand-labeled holdout, and the Minikube check. Experiments A–E below document the September 2026 pipeline and its original answer prompt.
 
 All numbers come from `evaluation.ipynb`, run on the 2026-09-24 corpus published as [`ilovecmajor/hf-model-finder-snapshot`](https://huggingface.co/datasets/ilovecmajor/hf-model-finder-snapshot). They were produced fresh for this dataset: results from the anime version of this project were not carried over. To reproduce them, download that corpus with `uv run python ingest.py --from-snapshot` instead of running a fresh ingest. The retrieval numbers then come out exactly the same; the judge and rewrite numbers call an LLM, so they vary slightly between runs.
 

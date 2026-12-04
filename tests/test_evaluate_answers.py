@@ -17,3 +17,30 @@ def test_paired_outcomes_count_only_answerable_cases():
     baseline = {"a": "miss", "b": "match", "c": "forced_pick", "d": "match"}
     trial = {"a": "match", "b": "miss", "c": "declined", "d": "match"}
     assert compare_decisions(["a", "b", "d"], baseline, trial) == {"wins": 1, "losses": 1, "ties": 1}
+
+
+def test_frozen_answers_and_finalists_cover_all_evaluation_cases():
+    import json
+    from pathlib import Path
+
+    from evaluate_answers import prepare_setting
+    from retrieval_holdout import HOLDOUT_PATH, load_cases
+    from retrieval_rewrites import EVAL_MODEL
+
+    cases = load_cases(HOLDOUT_PATH)
+    rankings = Path("data/benchmark_finalists.json")
+    model_ids = {
+        model_id
+        for settings in json.loads(rankings.read_text())["holdout_rankings"].values()
+        for candidates in settings.values()
+        for model_id in candidates
+    }
+    docs = {model_id: {"id": model_id, "pipeline_tag": "test", "card_text": ""} for model_id in model_ids}
+    for method in ("shipped", "minilm-card", "hybrid"):
+        setting = prepare_setting(rankings, method, cases, docs)
+        assert len(setting) == 60
+        assert all(0 < len(row["candidates"]) <= 5 for row in setting.values())
+
+    cache = json.loads(Path("data/benchmark_answers.json").read_text())
+    assert len(cache) == 180
+    assert all(row["model"] == EVAL_MODEL and row["output_tokens"] > 0 for row in cache.values())
