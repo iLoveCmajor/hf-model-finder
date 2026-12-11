@@ -6,7 +6,7 @@ Describe the ML task you want to solve in plain English and get matched to a pre
 
 - **A resumable, 5-stage ingestion pipeline for the Hub.** It narrows 10,000 models to 3,613, with a drop count for every filter ([details](#ingestion-ingestpy)).
 - **An embedding design built for a 128-token embedder.** Each model gets a dedicated `embed_text` that beats the raw card ([why](#why-a-separate-embed_text)). Longer inputs and BGE encoders were tested too ([follow-up](docs/retrieval-results.md#embedding-width-and-input-text)).
-- **Evaluation end to end, not just retrieval.** Search methods, embeddings, query rewriting and prompts are compared on 300 generated queries and a hand-labelled holdout ([results](#evaluation)).
+- **Evaluation end to end, not just retrieval.** Search methods, embeddings, query rewriting and prompts are compared on 300 generated queries and an agent-labelled holdout ([results](#evaluation)).
 - **Guardrails and operations:** hard metadata filters, an answer that can say "no match", a monitoring dashboard, Docker Compose, a Minikube deployment, and tests with CI.
 
 Built on material from [LLM Zoomcamp](https://github.com/DataTalksClub/llm-zoomcamp): the [minsearch](https://github.com/alexeygrigorev/minsearch) search library, the `evaluation_utils.py` helpers, and the basic RAG flow (search → prompt → LLM). Everything else here is original work. The project started as the course capstone ([certificate](https://certificate.datatalks.club/llm-zoomcamp/2026/c801ec8726a46df0b42db6cdc36764e07ece803d.pdf)), on a different subject (finding anime from a half-remembered plot), and was then repositioned to model search. The data source, prompts and every evaluation result were redone for it.
@@ -69,7 +69,7 @@ Kept: **3,613 of 10,000**, across 54 tasks. The largest are text generation (912
 
 The embedding model (`all-MiniLM-L6-v2`) truncates input at **128 tokens**, about 70 words of a typical model card. Those first 70 words are usually a title, badges and links, so embedding the raw card mostly embeds noise. `embed_text` packs the signal into that window instead: a plain-language description of the task, then library, languages, up to 8 topic tags, and the card's first real prose paragraph.
 
-The window is a trade-off, not free. Header plus card excerpt at 256 tokens finds the exact model in 107 of 300 top-five lists vs 89 for `embed_text`, because the details that tell similar models apart sit further down the card. But on the hand-labelled holdout it produced fewer verified answers (19 vs 25 of 45), so `embed_text` ships. See the [follow-up](docs/retrieval-results.md#embedding-width-and-input-text).
+The window is a trade-off, not free. Header plus card excerpt at 256 tokens finds the exact model in 107 of 300 top-five lists vs 89 for `embed_text`, because the details that tell similar models apart sit further down the card. But on the holdout it produced fewer verified answers (19 vs 25 of 45), so `embed_text` ships. See the [follow-up](docs/retrieval-results.md#embedding-width-and-input-text).
 
 The task description matters more than it looks. Bare tag names embed almost identically when they share words, so before this was added, "transcribe English speech to text" retrieved only text-to-speech models. Descriptions that spell out the direction ("transcribes spoken audio into written text", "reads written text aloud") fixed it. Experiment C below measures this.
 
@@ -91,9 +91,9 @@ The corpus is a **curated snapshot of popular models**, not the whole Hub:
 
 ## Evaluation
 
-Two rounds. **September 2026**: experiments A–E below built the first pipeline (vector search, single-pick prompt). **December 2026**: a [follow-up](docs/retrieval-results.md) added a hand-labelled holdout and changed what ships. The December results first:
+Two rounds. **September 2026**: experiments A–E below built the first pipeline (vector search, single-pick prompt). **December 2026**: a [follow-up](docs/retrieval-results.md) added a holdout generated and labelled by a coding agent and changed what ships. The December results first:
 
-- **Search: vector-first hybrid now ships.** On 45 hand-labelled queries, with the September answer prompt, it gave 32 card-verified answers vs 25 for vector search. That is 9 wins and 2 losses on the same queries: suggestive, not conclusive (sign test p ≈ 0.07). Its clear win is named-repository queries: 15 of 15 in the top five vs 8.
+- **Search: vector-first hybrid now ships.** On 45 labelled holdout queries, with the September answer prompt, it gave 32 card-verified answers vs 25 for vector search. That is 9 wins and 2 losses on the same queries: suggestive, not conclusive (sign test p ≈ 0.07). Its clear win is named-repository queries: 15 of 15 in the top five vs 8.
 - **Answer: a stricter structured prompt** (`model_finder.py`) can return "no match". Checked separately on the holdout: it declined all 15 requests for models not in the corpus, satisfied 15 of 15 hard-constraint and 15 of 15 named queries, and matched the labels on 6 of 15 natural-language ones (of the other 9: 3 verified alternatives, 2 unverified picks, 4 declines).
 - **Embeddings: the short `embed_text` stays.** Longer card input and BGE encoders find more exact models (MiniLM card 107, BGE-base card 118 vs 89 of 300). Only longer MiniLM input was answer-tested, and it gave fewer verified answers (19 vs 25), so it isn't shipped. BGE was compared on retrieval only.
 
@@ -158,7 +158,7 @@ An offline LLM judge (`judge.py`) checks whether the final answer recommends the
 | **Forced single pick + vector (September pick)** | **68%** | $0.117 |
 | Forced single pick + hybrid | **68%** | $0.112 |
 
-- **Vector vs hybrid: a tie** at 34/50, so the September version shipped the simpler vector search. The [follow-up](docs/retrieval-results.md#answer-outcomes) changed this: with vector-first tie-breaking, hybrid won 9 and lost 2 on 45 hand-labelled queries, and it ships now (see above).
+- **Vector vs hybrid: a tie** at 34/50, so the September version shipped the simpler vector search. The [follow-up](docs/retrieval-results.md#answer-outcomes) changed this: with vector-first tie-breaking, hybrid won 9 and lost 2 on 45 holdout queries, and it ships now (see above).
 - **Within noise: the forced single pick is 3 answers ahead of the open-ended prompt** (the band is ±7). It ships on practical grounds: ~27% cheaper, and its parseable `ANSWER:` line feeds the dashboard's "most recommended model" chart.
 - **Exact-id hit rate understates quality.** At least 4 of that configuration's 34 "good" verdicts were equally valid alternatives to the ground-truth model, such as another English financial-sentiment classifier.
 
@@ -206,7 +206,7 @@ The Docker image bakes in `data/` and `models/` at build time, so containers sta
 
 ### With Kubernetes
 
-The same app runs on Minikube from 8 hand-written manifests in [`k8s/`](k8s/), with no Helm or Kustomize so each primitive stays visible:
+The same app runs on Minikube from 8 plain manifests in [`k8s/`](k8s/), with no Helm or Kustomize so each primitive stays visible:
 - Namespace and ConfigMap
 - Secret (created imperatively from `.env`, never committed)
 - PVC
@@ -244,7 +244,7 @@ judge.py                          - offline LLM-as-judge for end-to-end answer q
 evaluation.ipynb                   - experiments A-E: ground truth, retrieval, embed text,
                                       prompt/retrieval judging, query rewriting
 retrieval_*.py, evaluate_answers.py - follow-up: offline retrieval eval, encoder trials, rewrites,
-                                      hand-labelled holdout, answer replay (docs/retrieval-results.md)
+                                      labelled holdout, answer replay (docs/retrieval-results.md)
 app.py                              - the Streamlit app
 auth.py                             - optional password gate for the app
 dashboard.py                         - the monitoring dashboard

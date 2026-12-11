@@ -1,6 +1,6 @@
 # Kubernetes deployment
 
-A local Minikube deployment of hf-model-finder, written as plain hand-written manifests (no Helm/Kustomize) so each Kubernetes primitive stays visible. This mirrors `docker-compose.yml`'s shape: two Deployments (app, dashboard) built from the same image, differing only in which Streamlit script they run, sharing one SQLite file for the monitoring data.
+A local Minikube deployment of hf-model-finder, written as plain manifests (no Helm/Kustomize) so each Kubernetes primitive stays visible. This mirrors `docker-compose.yml`'s shape: two Deployments (app, dashboard) built from the same image, differing only in which Streamlit script they run, sharing one SQLite file for the monitoring data.
 
 ## What's deployed
 

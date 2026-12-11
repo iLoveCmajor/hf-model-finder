@@ -1,7 +1,7 @@
 # HF Model Finder retrieval follow-up
 
 December 2026 follow-up to the September experiments in the README, run on the same
-pinned 3,613-model snapshot. It adds a hand-labelled holdout (`data/retrieval_holdout.jsonl`:
+pinned 3,613-model snapshot. It adds a holdout generated and labelled by a coding agent (`data/retrieval_holdout.jsonl`:
 15 natural-language, 15 named-repository, 15 hard-constraint and 15 absent-model queries)
 and compares encoders, fusion, rewrites and answer prompts.
 
@@ -134,7 +134,7 @@ backend and explicit metadata filters for the constraint cases. It verified
 absent cases. Eight had no eligible candidates and needed no API request.
 On the natural-language slice, 6 of 15 queries returned a frozen-label match.
 Each of the other nine ranked lists lacked a frozen-label match. Three selected
-alternatives had independently verified card evidence, two more remained
+alternatives were supported by their card excerpts, two more remained
 unverified, and four answers declined.
 
 ## Minikube validation

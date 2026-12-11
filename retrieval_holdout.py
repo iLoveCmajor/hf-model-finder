@@ -1,4 +1,4 @@
-"""Check hand-written HF queries against the pinned snapshot."""
+"""Check holdout HF queries against the pinned snapshot."""
 
 import argparse
 import json
