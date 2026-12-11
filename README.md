@@ -1,12 +1,12 @@
 # HF Model Finder
 
-Describe the ML task you want to solve in plain English and get matched to a pretrained model on the Hugging Face Hub. An LLM explains why the model fits and gives its exact id, ready for `from_pretrained(...)`.
+Describe the ML task you want to solve in plain English and get matched to a pretrained model on the Hugging Face Hub. An LLM explains why the model fits and gives its exact id, ready for `from_pretrained(...)`, or says so when nothing in the index fits.
 
 **What's in it:**
 
 - **A resumable, 5-stage ingestion pipeline for the Hub.** It narrows 10,000 models to 3,613, with a drop count for every filter ([details](#ingestion-ingestpy)).
-- **An embedding design built around the embedder's 128-token limit.** Each model gets a dedicated `embed_text`, and an ablation shows it beats embedding the raw card ([why](#why-a-separate-embed_text), [Experiment C](#what-to-embed-experiment-c)).
-- **Evaluation end to end, not just retrieval.** Keyword, vector and hybrid search, query rewriting and prompt variants are compared, and an LLM judge accepts equally valid alternative models ([results](#evaluation)).
+- **An embedding design tested against the embedder's 128-token limit.** Each model gets a dedicated `embed_text`, which beats the first 128 tokens of the raw card ([why](#why-a-separate-embed_text), [Experiment C](#what-to-embed-experiment-c)). A follow-up tried longer inputs and larger BGE encoders: they retrieve more exact models but gave fewer verified answers, so the short text stays ([follow-up](docs/retrieval-results.md)).
+- **Evaluation end to end, not just retrieval.** Keyword, vector and hybrid search, query rewriting and prompt variants are compared, and an LLM judge accepts equally valid alternative models ([results](#evaluation)). A hand-labelled holdout of 45 queries then decided the shipped search: vector-first hybrid, 32 verified answers vs 25 for vector alone.
 - **Operations:** a monitoring dashboard, Docker Compose, a Minikube deployment, and tests with CI.
 
 Built on material from [LLM Zoomcamp](https://github.com/DataTalksClub/llm-zoomcamp): the [minsearch](https://github.com/alexeygrigorev/minsearch) search library, the `evaluation_utils.py` helpers, and the basic RAG flow (search → prompt → LLM). Everything else here is original work. The project started as the course capstone, on a different subject (finding anime from a half-remembered plot), and was then repositioned to model search. The data source, prompts and every evaluation result were redone for it.
@@ -68,6 +68,8 @@ Kept: **3,613 of 10,000**, across 54 tasks. The largest are text generation (912
 
 The embedding model (`all-MiniLM-L6-v2`) truncates input at **128 tokens**, about 70 words of a typical model card. Those first 70 words are usually a title, badges and links, so embedding the raw card mostly embeds noise. `embed_text` packs the signal into that window instead: a plain-language description of the task, then library, languages, up to 8 topic tags, and the card's first real prose paragraph.
 
+The window is a trade-off, not free. Header plus card excerpt at 256 tokens finds the exact model in 107 of 300 top-five lists vs 89 for `embed_text`, because the details that tell similar models apart sit further down the card. But on the hand-labelled holdout it produced fewer verified answers (19 vs 25 of 45), so `embed_text` ships. See the [follow-up](docs/retrieval-results.md#embedding-width-and-input-text).
+
 The task description matters more than it looks. Bare tag names embed almost identically when they share words, so before this was added, "transcribe English speech to text" retrieved only text-to-speech models. Descriptions that spell out the direction ("transcribes spoken audio into written text", "reads written text aloud") fixed it. Experiment C below measures this.
 
 ### The rest of the pipeline
@@ -121,7 +123,7 @@ For 100 randomly sampled models, an LLM wrote 3 search queries each that someone
 | Method | Hit rate | MRR | Task hit | Task@1 |
 |---|---|---|---|---|
 | Keyword | 0.270 | 0.178 | 0.663 | 0.490 |
-| **Vector (shipped)** | 0.297 | 0.195 | **0.897** | **0.763** |
+| **Vector (September pick)** | 0.297 | 0.195 | **0.897** | **0.763** |
 | Hybrid (RRF) | **0.337** | **0.221** | 0.863 | 0.583 |
 
 - **Beyond noise: vector puts a model of the right task first far more often** than hybrid (task@1 0.763 vs 0.583, 54 queries). Keyword matches drag wrong-task models into the top ranks. Keyword alone is also clearly worse at getting the right task into the top 5.
@@ -151,12 +153,12 @@ An offline LLM judge (`judge.py`) checks whether the final answer recommends the
 | Configuration | Good (n=50) | Cost for 50 answers |
 |---|---|---|
 | Open-ended prompt (may list several) + vector | 62% | $0.162 |
-| **Forced single pick + vector (shipped)** | **68%** | $0.117 |
+| **Forced single pick + vector (September pick)** | **68%** | $0.117 |
 | Forced single pick + hybrid | **68%** | $0.112 |
 
-- **Vector vs hybrid: a tie** at 34/50, so the simpler vector search ships, with no keyword index in the app.
+- **Vector vs hybrid: a tie** at 34/50, so the September version shipped the simpler vector search. The [follow-up](docs/retrieval-results.md#answer-outcomes) changed this: with vector-first tie-breaking, hybrid won 9 and lost 2 of 45 hand-labelled queries, and it ships now.
 - **Within noise: the forced single pick is 3 answers ahead of the open-ended prompt** (the band is ±7). It ships on practical grounds: ~27% cheaper, and its parseable `ANSWER:` line feeds the dashboard's "most recommended model" chart.
-- **Exact-id hit rate understates quality.** At least 4 of the shipped configuration's 34 "good" verdicts were equally valid alternatives to the ground-truth model, such as another English financial-sentiment classifier.
+- **Exact-id hit rate understates quality.** At least 4 of that configuration's 34 "good" verdicts were equally valid alternatives to the ground-truth model, such as another English financial-sentiment classifier.
 
 ### Query rewriting: evaluated, not shipped (Experiment E)
 
@@ -164,12 +166,12 @@ An offline LLM judge (`judge.py`) checks whether the final answer recommends the
 
 | Method | Hit rate | MRR | Task hit | Task@1 |
 |---|---|---|---|---|
-| **Vector (shipped)** | **0.297** | **0.195** | **0.897** | 0.763 |
+| **Vector (September pick)** | **0.297** | **0.195** | **0.897** | 0.763 |
 | Vector + rewrite | 0.270 | 0.175 | 0.867 | **0.770** |
 | Hybrid | 0.337 | 0.221 | 0.863 | 0.583 |
 | Hybrid + rewrite | 0.300 | 0.204 | 0.857 | 0.677 |
 
-**No gain for the shipped setup, and an extra LLM call per query.** For vector search every gap is within noise, so rewriting has no measurable effect there. It does lift hybrid's task@1 beyond noise (0.583 → 0.677, 28 queries), because the rewritten phrase uses the cards' task vocabulary. But hybrid + rewrite still ranks the right task first less often than plain vector (0.763), which needs no LLM call. Since rewriting adds an LLM round trip, and its latency, before retrieval starts, it isn't shipped. An earlier run, before `embed_text` carried task descriptions, showed rewriting ahead on task@1 (+11 queries). That was also within noise, so it's at most a hint that index-side task descriptions and query rewriting overlap.
+**No gain for the September setup, and an extra LLM call per query.** For vector search every gap is within noise, so rewriting has no measurable effect there. It does lift hybrid's task@1 beyond noise (0.583 → 0.677, 28 queries), because the rewritten phrase uses the cards' task vocabulary. But hybrid + rewrite still ranks the right task first less often than plain vector (0.763), which needs no LLM call. Since rewriting adds an LLM round trip, and its latency, before retrieval starts, it isn't shipped. An earlier run, before `embed_text` carried task descriptions, showed rewriting ahead on task@1 (+11 queries). That was also within noise, so it's at most a hint that index-side task descriptions and query rewriting overlap.
 
 ## Running it
 
@@ -231,13 +233,16 @@ scripts/pull_sample.py  - quick HF Hub pilot pull used to explore the data befor
 download.py              - fetches the ONNX embedding model
 embedder.py               - ONNX embedding wrapper (encode/encode_batch)
 rag_helper.py              - RAGBase: search -> build_context -> build_prompt -> llm -> rag
-search_backends.py          - adapts VectorSearch to RAGBase's search() interface
+search_backends.py          - keyword + vector indexes, vector-first RRF fusion, metadata filters
+model_finder.py              - structured recommendation or no-match over the filtered candidates
 query_rewrite.py              - LLM query rewriting + RewritingVectorIndexAdapter
                                  (evaluated, not shipped)
 evaluation_utils.py             - structured-output + parallel-eval helpers (from the course)
 judge.py                          - offline LLM-as-judge for end-to-end answer quality
 evaluation.ipynb                   - experiments A-E: ground truth, retrieval, embed text,
                                       prompt/retrieval judging, query rewriting
+retrieval_*.py, evaluate_answers.py - follow-up: offline retrieval eval, encoder trials, rewrites,
+                                      hand-labelled holdout, answer replay (docs/retrieval-results.md)
 app.py                              - the Streamlit app
 dashboard.py                         - the monitoring dashboard
 db.py                                 - SQLite: conversations + feedback
@@ -251,7 +256,7 @@ k8s/                                   - Minikube manifests + design notes
 | Problem it solves | This README, "The problem" |
 | Retrieval + generation flow | "How it works": knowledge base + LLM |
 | Ingestion pipeline | `ingest.py`; "Ingestion" above, with drop counts per filter |
-| Retrieval evaluation | "Evaluation": Experiments B and C, with the best configuration shipped |
+| Retrieval evaluation | "Evaluation": Experiments B and C, then the follow-up's holdout decided the shipped configuration |
 | LLM output evaluation | "Evaluation": Experiment D, prompt variants judged end to end |
 | Interface | Streamlit app (`app.py`) |
 | Monitoring | `db.py` + `dashboard.py`: user feedback collected, dashboard with 5 charts |
