@@ -1,6 +1,11 @@
 # HF Model Finder retrieval follow-up
 
-The branch keeps the compact MiniLM encoder and uses vector-first reciprocal
+December 2026 follow-up to the September experiments in the README, run on the same
+pinned 3,613-model snapshot. It adds a hand-labelled holdout (`data/retrieval_holdout.jsonl`:
+15 natural-language, 15 named-repository, 15 hard-constraint and 15 absent-model queries)
+and compares encoders, fusion, rewrites and answer prompts.
+
+The app keeps the compact MiniLM encoder and uses vector-first reciprocal
 rank fusion. On the frozen 45 answerable queries, the original answer prompt
 produced 32 card-verified recommendations with this hybrid search, compared
 with 25 for vector-only search. The largest gain came from queries that asked
@@ -86,8 +91,11 @@ named-model queries, vector-first hybrid put the exact model in the top five
 Keeping the original query alongside a rewrite improved held-out top-five
 coverage in several settings. For the selected encoder and fusion policy it
 added four hits. The 360 rewrites added 0.76 s at p50 and 1.16 s at p95, with
-an estimated total cost of $0.062. The best 768d rewrite variant reached 32 of 45 held-out top-five matches. Short MiniLM reached 33 with raw plus rewrite and 29 with the raw query alone. The branch uses the raw query with short MiniLM hybrid, the configuration selected by the paired answer comparison.
-[OpenAI GPT-5.4 mini rates](https://developers.openai.com/api/docs/models/gpt-5.4-mini)
+an estimated total cost of $0.062. The best 768d rewrite variant reached 32 of 45 held-out top-five matches.
+Short MiniLM reached 33 with raw plus rewrite and 29 with the raw query alone.
+The app uses the raw query with short MiniLM hybrid, the configuration selected
+by the paired answer comparison. Costs use the
+[OpenAI GPT-5.4 mini rates](https://developers.openai.com/api/docs/models/gpt-5.4-mini).
 
 ## Answer outcomes
 
@@ -120,7 +128,7 @@ unverified.
 Compared with vector, hybrid won 9 queries and lost 2 after card review. The
 180 answer calls had an estimated total cost of $0.387.
 
-The branch's structured flow was checked separately with the selected hybrid
+The app's structured flow was checked separately with the selected hybrid
 backend and explicit metadata filters for the constraint cases. It verified
 15 of 15 named cases and 15 of 15 hard-constraint cases. It declined all 15
 absent cases. Eight had no eligible candidates and needed no API request.

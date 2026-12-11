@@ -5,9 +5,9 @@ Describe the ML task you want to solve in plain English and get matched to a pre
 **What's in it:**
 
 - **A resumable, 5-stage ingestion pipeline for the Hub.** It narrows 10,000 models to 3,613, with a drop count for every filter ([details](#ingestion-ingestpy)).
-- **An embedding design tested against the embedder's 128-token limit.** Each model gets a dedicated `embed_text`, which beats the first 128 tokens of the raw card ([why](#why-a-separate-embed_text), [Experiment C](#what-to-embed-experiment-c)). A follow-up tried longer inputs and larger BGE encoders: they retrieve more exact models but gave fewer verified answers, so the short text stays ([follow-up](docs/retrieval-results.md)).
-- **Evaluation end to end, not just retrieval.** Keyword, vector and hybrid search, query rewriting and prompt variants are compared, and an LLM judge accepts equally valid alternative models ([results](#evaluation)). A hand-labelled holdout of 45 queries then decided the shipped search: vector-first hybrid, 32 verified answers vs 25 for vector alone.
-- **Operations:** a monitoring dashboard, Docker Compose, a Minikube deployment, and tests with CI.
+- **An embedding design built for a 128-token embedder.** Each model gets a dedicated `embed_text` that beats the raw card ([why](#why-a-separate-embed_text)). Longer inputs and BGE encoders were tested too ([follow-up](docs/retrieval-results.md#embedding-width-and-input-text)).
+- **Evaluation end to end, not just retrieval.** Search methods, embeddings, query rewriting and prompts are compared on 300 generated queries and a hand-labelled holdout ([results](#evaluation)).
+- **Guardrails and operations:** hard metadata filters, an answer that can say "no match", a monitoring dashboard, Docker Compose, a Minikube deployment, and tests with CI.
 
 Built on material from [LLM Zoomcamp](https://github.com/DataTalksClub/llm-zoomcamp): the [minsearch](https://github.com/alexeygrigorev/minsearch) search library, the `evaluation_utils.py` helpers, and the basic RAG flow (search → prompt → LLM). Everything else here is original work. The project started as the course capstone, on a different subject (finding anime from a half-remembered plot), and was then repositioned to model search. The data source, prompts and every evaluation result were redone for it.
 
@@ -15,7 +15,7 @@ Built on material from [LLM Zoomcamp](https://github.com/DataTalksClub/llm-zoomc
 
 The Hugging Face Hub hosts over a million models. Its search matches on model names and filters, so it helps when you already know what you're looking for ("whisper", "bert-base-german"). It doesn't help with "transcribe German phone calls on a CPU-only server" or "spot drug and chemical names in biomedical papers". General-purpose chatbots will answer those questions, but often from stale knowledge and sometimes with model ids that don't exist.
 
-This app does semantic search over ~3,600 curated model cards, then has an LLM pick the best-matching candidate and explain the choice using only what the retrieved cards say. The answer always ends with an exact model id from the Hub snapshot.
+This app runs hybrid (keyword + vector) search over ~3,600 curated model cards, applies any hard filters (task, license, language, size), then has an LLM pick the best candidate using only what the retrieved cards say. The answer is either an exact model id from the snapshot, checked against the candidates, or an explicit "no verified match".
 
 ## How it works
 
@@ -26,12 +26,13 @@ HF Hub API  ->  ingest.py (5 stages)  ->  data/models.jsonl  (3,613 models, clea
                                         embedder.py (ONNX, local, free)
                                                  |
                                                  v
-                                   minsearch.VectorSearch  (in-memory vector index)
-                                                 |
+                          search_backends.CatalogSearch  (minsearch keyword + vector,
+                                                 |        vector-first RRF, filters)
                              query  ------------>|-------- retrieve top-5 candidates
                                                  |
                                                  v
-                                   rag_helper.RAGBase  (LLM picks one model + explains)
+                          model_finder.ModelFinder  (LLM picks one model or "no match";
+                                                 |        id checked against candidates)
                                                  |
                                                  v
                                         Streamlit app (app.py)
@@ -90,13 +91,13 @@ The corpus is a **curated snapshot of popular models**, not the whole Hub:
 
 ## Evaluation
 
-The [retrieval follow-up](docs/retrieval-results.md) covers embedding width, vector-first hybrid, query rewriting, the hand-labeled holdout, and the Minikube check. Experiments A–E below document the September 2026 pipeline and its original answer prompt.
+Two rounds. **September 2026**: experiments A–E below built the first pipeline (vector search, single-pick prompt). **December 2026**: a [follow-up](docs/retrieval-results.md) added a hand-labelled holdout and changed what ships. The December results first:
 
-All numbers come from `evaluation.ipynb`, run on the 2026-09-24 corpus published as [`ilovecmajor/hf-model-finder-snapshot`](https://huggingface.co/datasets/ilovecmajor/hf-model-finder-snapshot). They were produced fresh for this dataset: results from the anime version of this project were not carried over. To reproduce them, download that corpus with `uv run python ingest.py --from-snapshot` instead of running a fresh ingest. The retrieval numbers then come out exactly the same; the judge and rewrite numbers call an LLM, so they vary slightly between runs.
+- **Search: vector-first hybrid now ships.** On 45 hand-labelled queries, with the September answer prompt, it gave 32 card-verified answers vs 25 for vector search. That is 9 wins and 2 losses on the same queries: suggestive, not conclusive (sign test p ≈ 0.07). Its clear win is named-repository queries: 15 of 15 in the top five vs 8.
+- **Answer: a stricter structured prompt** (`model_finder.py`) can return "no match". Checked separately on the holdout: it declined all 15 requests for models not in the corpus, satisfied 15 of 15 hard-constraint and 15 of 15 named queries, and matched the labels on 6 of 15 natural-language ones (of the other 9: 3 verified alternatives, 2 unverified picks, 4 declines).
+- **Embeddings: the short `embed_text` stays.** Longer card input and BGE encoders find more exact models (MiniLM card 107, BGE-base card 118 vs 89 of 300). Only longer MiniLM input was answer-tested, and it gave fewer verified answers (19 vs 25), so it isn't shipped. BGE was compared on retrieval only.
 
-**How big a difference counts.** With 300 queries, a hit rate near 0.3 has a standard error of about 0.026, so gaps under ~0.05 (about 15 queries) are treated as noise. For the judge, with 50 answers, the band is about ±0.13 (about 7 answers). This is a rough two-standard-error rule; comparisons on the same queries are somewhat tighter, so it errs on the side of caution. Every verdict below uses it.
-
-To rerun the retrieval comparison without an API key:
+To rerun the December retrieval comparison without an API key:
 
 ```sh
 uv run python download.py
@@ -104,21 +105,22 @@ uv run python ingest.py --from-snapshot
 uv run python -m retrieval_eval --output data/retrieval_results.json
 ```
 
-The command prints the four retrieval metrics and writes the ranked model IDs
-for each query. It compares both RRF tie-breaks using the same candidate pools.
-The published notebook uses keyword-first ties. On the same 300 queries,
-vector-first ties retrieve the exact model in 105 top-five lists and rank the
-correct task first on 226 queries, versus 101 and 175 with keyword-first ties.
-Plain vector gets 89 and 229. This comparison measures retrieval.
+It reproduces the September retrieval numbers below and adds vector-first hybrid: 105 exact hits and 226 right-task-first out of 300, vs 89 and 229 for vector.
 
-### Ground truth (Experiment A)
+### September experiments
+
+All numbers in this section come from `evaluation.ipynb`, run on the 2026-09-24 corpus published as [`ilovecmajor/hf-model-finder-snapshot`](https://huggingface.co/datasets/ilovecmajor/hf-model-finder-snapshot). They were produced fresh for this dataset: results from the anime version of this project were not carried over. To reproduce them, download that corpus with `uv run python ingest.py --from-snapshot` instead of running a fresh ingest. The retrieval numbers then come out exactly the same; the judge and rewrite numbers call an LLM, so they vary slightly between runs.
+
+**How big a difference counts.** With 300 queries, a hit rate near 0.3 has a standard error of about 0.026, so gaps under ~0.05 (about 15 queries) are treated as noise. For the judge, with 50 answers, the band is about ±0.13 (about 7 answers). This is a rough two-standard-error rule; comparisons on the same queries are somewhat tighter, so it errs on the side of caution. Every verdict below uses it.
+
+#### Ground truth (Experiment A)
 
 For 100 randomly sampled models, an LLM wrote 3 search queries each that someone who needs *that* model might type, giving 300 (query, model) pairs. Generation cost $0.08.
 
 - **No name leakage.** Queries may not mention the model id, org, model family or architecture names (Qwen, BERT, Whisper, CLIP...) or dataset names. Otherwise retrieval becomes a trivial name lookup.
 - **Several right answers.** Unlike looking up one specific item, "English sentiment classifier" has many valid models. Queries combine the task with the model's distinguishing traits (domain, language, size) to keep the exact-id metric meaningful. Two task-level metrics are reported alongside it: whether a model of the right task appears in the top 5 (**task hit**), and whether the top result has the right task (**task@1**).
 
-### Retrieval: three methods compared (Experiment B)
+#### Retrieval: three methods compared (Experiment B)
 
 | Method | Hit rate | MRR | Task hit | Task@1 |
 |---|---|---|---|---|
@@ -131,7 +133,7 @@ For 100 randomly sampled models, an LLM wrote 3 search queries each that someone
 
 Vector vs hybrid was then compared end to end in Experiment D.
 
-### What to embed (Experiment C)
+#### What to embed (Experiment C)
 
 | Text embedded per model | Hit rate | MRR | Task hit | Task@1 |
 |---|---|---|---|---|
@@ -146,7 +148,7 @@ Vector vs hybrid was then compared end to end in Experiment D.
 - **Within noise, but consistent: task descriptions vs bare tag names.** They're ahead on every metric, though no single gap clears the band. They ship because they fix a concrete failure: with bare tags, "transcribe English speech to text" retrieved only text-to-speech models.
 - **Within noise: the repo name's words** (+4 queries, with a slightly lower task hit rate), so they aren't shipped.
 
-### LLM output: prompts and retrieval, judged end to end (Experiment D)
+#### LLM output: prompts and retrieval, judged end to end (Experiment D)
 
 An offline LLM judge (`judge.py`) checks whether the final answer recommends the ground-truth model, **or a different model that satisfies every constraint in the query at least as well**. The same 50 sampled queries were used for each configuration:
 
@@ -156,11 +158,11 @@ An offline LLM judge (`judge.py`) checks whether the final answer recommends the
 | **Forced single pick + vector (September pick)** | **68%** | $0.117 |
 | Forced single pick + hybrid | **68%** | $0.112 |
 
-- **Vector vs hybrid: a tie** at 34/50, so the September version shipped the simpler vector search. The [follow-up](docs/retrieval-results.md#answer-outcomes) changed this: with vector-first tie-breaking, hybrid won 9 and lost 2 of 45 hand-labelled queries, and it ships now.
+- **Vector vs hybrid: a tie** at 34/50, so the September version shipped the simpler vector search. The [follow-up](docs/retrieval-results.md#answer-outcomes) changed this: with vector-first tie-breaking, hybrid won 9 and lost 2 on 45 hand-labelled queries, and it ships now (see above).
 - **Within noise: the forced single pick is 3 answers ahead of the open-ended prompt** (the band is ±7). It ships on practical grounds: ~27% cheaper, and its parseable `ANSWER:` line feeds the dashboard's "most recommended model" chart.
 - **Exact-id hit rate understates quality.** At least 4 of that configuration's 34 "good" verdicts were equally valid alternatives to the ground-truth model, such as another English financial-sentiment classifier.
 
-### Query rewriting: evaluated, not shipped (Experiment E)
+#### Query rewriting: evaluated, not shipped (Experiment E)
 
 `query_rewrite.py` has an LLM rewrite the user's query into model-card vocabulary before retrieval: a short phrase, not a paragraph. For example, "lightweight entity extraction model for many languages" becomes "multilingual token classification / named entity recognition lightweight model".
 
@@ -232,7 +234,7 @@ ingest.py              - 5-stage HF Hub ingestion: sweep, filter, fetch cards, c
 scripts/pull_sample.py  - quick HF Hub pilot pull used to explore the data before ingest.py
 download.py              - fetches the ONNX embedding model
 embedder.py               - ONNX embedding wrapper (encode/encode_batch)
-rag_helper.py              - RAGBase: search -> build_context -> build_prompt -> llm -> rag
+rag_helper.py              - RAGBase, the September answer flow (used by the evaluation)
 search_backends.py          - keyword + vector indexes, vector-first RRF fusion, metadata filters
 model_finder.py              - structured recommendation or no-match over the filtered candidates
 query_rewrite.py              - LLM query rewriting + RewritingVectorIndexAdapter
@@ -244,6 +246,7 @@ evaluation.ipynb                   - experiments A-E: ground truth, retrieval, e
 retrieval_*.py, evaluate_answers.py - follow-up: offline retrieval eval, encoder trials, rewrites,
                                       hand-labelled holdout, answer replay (docs/retrieval-results.md)
 app.py                              - the Streamlit app
+auth.py                             - optional password gate for the app
 dashboard.py                         - the monitoring dashboard
 db.py                                 - SQLite: conversations + feedback
 k8s/                                   - Minikube manifests + design notes
