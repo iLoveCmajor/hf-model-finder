@@ -65,5 +65,8 @@ def test_f4_streamlit_applies_filters_keeps_history_and_links_verified_candidate
     prompt = json.loads(calls[0]["input"][-1]["content"])
     assert [doc["id"] for doc in prompt["candidates"]] == ["org/translator"]
     assert any("https://huggingface.co/org/translator" in item.value for item in app.markdown)
+    link = "**Recommended: [org/translator](https://huggingface.co/org/translator)**"
+    assert any(item.value == link for item in app.markdown)
+    assert not any("ANSWER:" in item.value for item in app.markdown)
     assert len(app.chat_message) == 4
     assert db.get_stats()["total"] == 2

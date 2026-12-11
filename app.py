@@ -75,6 +75,18 @@ def find_model(finder, question, filters):
     }
 
 
+def render_answer(result):
+    """The stored answer keeps its ANSWER line for the dashboard; readers get a link instead."""
+    picked = result["picked"]
+    if not picked:
+        st.write(result["answer"])
+        return
+    lines = result["answer"].rstrip().splitlines()
+    reason = "\n".join(lines[:-1]).strip() if lines and lines[-1].startswith("ANSWER:") else result["answer"]
+    st.markdown(f"**Recommended: [{picked}](https://huggingface.co/{picked})**")
+    st.write(reason)
+
+
 def render_candidates(result):
     if result["filters"]:
         st.caption(f"Filters applied · {result['filters']}")
@@ -157,7 +169,7 @@ for past in st.session_state.history:
         st.write(past["question"])
 
     with st.chat_message("assistant"):
-        st.write(past["answer"])
+        render_answer(past)
         render_candidates(past)
         render_feedback(past)
 
@@ -171,7 +183,7 @@ if question:
         with st.spinner("Searching model cards..."):
             result = find_model(finder, question, filters)
 
-        st.write(result["answer"])
+        render_answer(result)
         render_candidates(result)
         render_feedback(result)
 
