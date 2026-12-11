@@ -27,7 +27,7 @@ EMBEDDINGS_CACHE = "data/model_embeddings.npy"
 DASHBOARD_URL = os.environ.get("DASHBOARD_URL", "http://localhost:8502")
 
 EXAMPLES = [
-    "Named entity recognition for German text",
+    "Find names of people, places and organizations in German news",
     "Transcribe English speech to text",
     "Small sentence embedding model that runs fast on CPU",
     "Classify photos of plants by species",
