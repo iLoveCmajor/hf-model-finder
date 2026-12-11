@@ -11,6 +11,13 @@ notebook.ipynb
 data/monitoring.db
 data/raw_models.jsonl
 data/raw_cards.jsonl
+data/retrieval_holdout.jsonl
+data/benchmark_rewrites.json
+data/benchmark_answers.json
+data/benchmark_finalists.json
+data/retrieval_results.json
+data/trial-cache
+trial-models
 
 # Local-only files that must not end up in the image: the monitoring log and
 # any backups of it (past conversations), planning notes, caches and tests.

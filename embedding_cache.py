@@ -20,8 +20,8 @@ def cache_key(texts, model_path):
     return digest.hexdigest()
 
 
-def load_or_build(texts, embed, path, batch_size=50):
-    key = cache_key(texts, embed.path)
+def load_or_build(texts, embed, path, batch_size=50, *, identity=None):
+    key = cache_key(texts, embed.path if identity is None else identity)
     key_path = path + ".sha256"
 
     if os.path.exists(path) and os.path.exists(key_path):

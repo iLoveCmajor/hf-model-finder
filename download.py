@@ -1,3 +1,4 @@
+import filecmp
 import logging
 import os
 import shutil
@@ -28,27 +29,22 @@ def download(repo, revision, dest="models"):
     if not onnx_file:
         raise FileNotFoundError(f"No ONNX model found in {repo}")
 
-    for remote, local in [
-        ("tokenizer.json", "tokenizer.json"),
-        (onnx_file, "model.onnx"),
-    ]:
-        src = hf_hub_download(repo_id=repo, filename=remote, revision=revision)
-        dst = dest / local
-        if not dst.exists():
-            shutil.copy2(src, dst)
-            print(f"  saved {dst}")
-        else:
-            print(f"  exists {dst}")
-
+    artifacts = [("tokenizer.json", "tokenizer.json"), (onnx_file, "model.onnx")]
     onnx_ext = onnx_file + "_data"
     if onnx_ext in files:
-        src = hf_hub_download(repo_id=repo, filename=onnx_ext, revision=revision)
-        dst = dest / "model.onnx_data"
-        if not dst.exists():
-            shutil.copy2(src, dst)
-            print(f"  saved {dst}")
+        artifacts.append((onnx_ext, "model.onnx_data"))
+
+    for remote, local in artifacts:
+        src = hf_hub_download(repo_id=repo, filename=remote, revision=revision)
+        dst = dest / local
+        if dst.exists() and filecmp.cmp(src, dst, shallow=False):
+            print(f"  verified {dst}")
         else:
-            print(f"  exists {dst}")
+            staged = dst.with_suffix(dst.suffix + ".download")
+            shutil.copy2(src, staged)
+            staged.replace(dst)
+            print(f"  saved {dst}")
+
 
 if __name__ == "__main__":
     download(EMBEDDER_REPO, EMBEDDER_REVISION)

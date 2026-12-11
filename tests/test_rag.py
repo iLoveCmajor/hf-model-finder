@@ -56,6 +56,8 @@ def test_parse_answer():
     assert parse_answer("Because reasons.\n\nANSWER: org/german-ner") == "org/german-ner"
     assert parse_answer("ANSWER:   org/model  \n") == "org/model"
     assert parse_answer("no answer line here") is None
+    assert parse_answer("Quoted ANSWER: org/example") is None
+    assert parse_answer("ANSWER: org/example\nNo recommendation made.") is None
 
 
 def test_picked_candidate():

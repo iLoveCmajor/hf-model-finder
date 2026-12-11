@@ -29,7 +29,7 @@ CANDIDATE MODELS:
 
 def parse_answer(text):
     """The model id from the answer's final `ANSWER: <model id>` line, or None."""
-    match = re.search(r'ANSWER:\s*(.+)', text)
+    match = re.fullmatch(r'ANSWER:[ \t]*(.+)', text.rstrip().split('\n')[-1])
     return match.group(1).strip() if match else None
 
 

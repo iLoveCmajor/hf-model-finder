@@ -11,8 +11,9 @@ import db
 from auth import require_password
 from embedder import Embedder
 from embedding_cache import load_or_build
-from rag_helper import RAGBase, format_count, picked_candidate
-from search_backends import VectorIndexAdapter
+from model_finder import ModelFinder, filter_summary
+from rag_helper import format_count
+from search_backends import CatalogFilters, CatalogSearch, build_keyword_index
 
 st.set_page_config(page_title="HF Model Finder", page_icon="🤗", layout="centered")
 
@@ -26,7 +27,7 @@ EMBEDDINGS_CACHE = "data/model_embeddings.npy"
 DASHBOARD_URL = os.environ.get("DASHBOARD_URL", "http://localhost:8502")
 
 EXAMPLES = [
-    "Named entity recognition for German text",
+    "Find names of people, places and organizations in German news",
     "Transcribe English speech to text",
     "Small sentence embedding model that runs fast on CPU",
     "Classify photos of plants by species",
@@ -35,7 +36,7 @@ EXAMPLES = [
 
 
 @st.cache_resource(show_spinner="Loading the model index...")
-def load_rag():
+def load_finder():
     with open(DOCUMENTS_PATH) as f:
         documents = [json.loads(line) for line in f]
 
@@ -45,29 +46,53 @@ def load_rag():
     vindex = VectorSearch()
     vindex.fit(X, documents)
 
-    rag = RAGBase(index=VectorIndexAdapter(vindex, embed), llm_client=OpenAI())
-    return rag, len(documents)
+    keyword_index = build_keyword_index(documents)
+    search = CatalogSearch(vindex, embed, keyword_index=keyword_index)
+    finder = ModelFinder(index=search, llm_client=OpenAI())
+    options = {
+        "task": sorted({doc["pipeline_tag"] for doc in documents}),
+        "license": sorted({doc["license"] for doc in documents if doc.get("license")}),
+        "languages": sorted({lang for doc in documents for lang in doc.get("languages") or ()}),
+    }
+    return finder, len(documents), options
 
 
-def find_model(rag, question):
-    started = time.time()
-    answer, results = rag.rag(question)
-    elapsed = time.time() - started
+def find_model(finder, question, filters):
+    started = time.perf_counter()
+    recommendation, results = finder.find(question, filters)
+    elapsed = time.perf_counter() - started
+    answer = recommendation.as_text()
 
     conversation_id = db.save_conversation(question, answer, elapsed)
     return {
         "id": conversation_id,
         "question": question,
         "answer": answer,
+        "picked": recommendation.model_id,
+        "filters": filter_summary(filters),
         "candidates": results,
         "elapsed": elapsed,
     }
 
 
+def render_answer(result):
+    """The stored answer keeps its ANSWER line for the dashboard; readers get a link instead."""
+    picked = result["picked"]
+    if not picked:
+        st.write(result["answer"])
+        return
+    lines = result["answer"].rstrip().splitlines()
+    reason = "\n".join(lines[:-1]).strip() if lines and lines[-1].startswith("ANSWER:") else result["answer"]
+    st.markdown(f"**Recommended: [{picked}](https://huggingface.co/{picked})**")
+    st.write(reason)
+
+
 def render_candidates(result):
-    picked = picked_candidate(result["answer"], result["candidates"])
-    if picked is None:
-        st.warning("The answer doesn't name one of the retrieved models, so its model id may be wrong.")
+    if result["filters"]:
+        st.caption(f"Filters applied · {result['filters']}")
+    if not result["candidates"]:
+        return
+    picked = result["picked"]
     label = f"Retrieved candidates — {len(result['candidates'])} models, answered in {result['elapsed']:.1f}s"
 
     with st.expander(label):
@@ -100,7 +125,7 @@ def render_feedback(result):
             st.rerun()
 
 
-rag, corpus_size = load_rag()
+finder, corpus_size, filter_options = load_finder()
 
 if "history" not in st.session_state:
     st.session_state.history = []
@@ -115,6 +140,14 @@ st.caption(
 )
 
 with st.sidebar:
+    with st.expander("Search filters"):
+        filters = CatalogFilters(
+            task=st.selectbox("Task", filter_options["task"], index=None, key="filter_task"),
+            license=st.selectbox("License", filter_options["license"], index=None, key="filter_license"),
+            max_params=st.number_input("Maximum parameters", min_value=1, value=None, step=1_000_000),
+            languages=tuple(st.multiselect("Languages", filter_options["languages"])),
+        )
+
     st.subheader("Try one of these")
     for example in EXAMPLES:
         if st.button(example, width="stretch"):
@@ -128,7 +161,7 @@ with st.sidebar:
     st.divider()
     st.caption(f"Models: {corpus_size:,} from a Hugging Face Hub snapshot")
     st.caption("Embeddings: `all-MiniLM-L6-v2` (local, ONNX)")
-    st.caption(f"LLM: `{rag.model}`")
+    st.caption(f"LLM: `{finder.model}`")
     st.caption(f"Monitoring: [dashboard]({DASHBOARD_URL})")
 
 for past in st.session_state.history:
@@ -136,7 +169,7 @@ for past in st.session_state.history:
         st.write(past["question"])
 
     with st.chat_message("assistant"):
-        st.write(past["answer"])
+        render_answer(past)
         render_candidates(past)
         render_feedback(past)
 
@@ -148,9 +181,9 @@ if question:
 
     with st.chat_message("assistant"):
         with st.spinner("Searching model cards..."):
-            result = find_model(rag, question)
+            result = find_model(finder, question, filters)
 
-        st.write(result["answer"])
+        render_answer(result)
         render_candidates(result)
         render_feedback(result)
 
